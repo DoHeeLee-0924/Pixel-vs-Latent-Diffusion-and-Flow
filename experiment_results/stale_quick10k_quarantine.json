@@ -1,0 +1,246 @@
+{
+  "reason": "7/24 QUICK_MODE(max_steps=10000, n_eval=20) 결과가 100k 최종 CSV에 혼입됨",
+  "quarantined_at": "2026-08-05T12:26:43.071968",
+  "items": [
+    {
+      "file": "saved_models/gen_ddpm_ratio100_seed0_lam1p2.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio100_seed0_lam1p2.pt",
+      "mtime": "2026-07-24T12:24:07.130282",
+      "ratio": 1.0,
+      "seed": 0,
+      "model": "DDPM_Center",
+      "lambda": 1.2,
+      "accuracy_10k": 45.5
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio100_seed42_lam1p2.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio100_seed42_lam1p2.pt",
+      "mtime": "2026-07-24T12:42:52.923522",
+      "ratio": 1.0,
+      "seed": 42,
+      "model": "DDPM_Center",
+      "lambda": 1.2,
+      "accuracy_10k": 48.0
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio100_seed0_lam1p5.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio100_seed0_lam1p5.pt",
+      "mtime": "2026-07-24T12:27:56.636784",
+      "ratio": 1.0,
+      "seed": 0,
+      "model": "DDPM_Center",
+      "lambda": 1.5,
+      "accuracy_10k": 42.5
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio100_seed42_lam1p5.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio100_seed42_lam1p5.pt",
+      "mtime": "2026-07-24T12:46:42.195666",
+      "ratio": 1.0,
+      "seed": 42,
+      "model": "DDPM_Center",
+      "lambda": 1.5,
+      "accuracy_10k": 52.0
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio100_seed0_lam1p8.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio100_seed0_lam1p8.pt",
+      "mtime": "2026-07-24T12:31:45.469572",
+      "ratio": 1.0,
+      "seed": 0,
+      "model": "DDPM_Center",
+      "lambda": 1.8,
+      "accuracy_10k": 46.0
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio100_seed42_lam1p8.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio100_seed42_lam1p8.pt",
+      "mtime": "2026-07-24T12:50:33.826736",
+      "ratio": 1.0,
+      "seed": 42,
+      "model": "DDPM_Center",
+      "lambda": 1.8,
+      "accuracy_10k": 53.0
+    },
+    {
+      "file": "saved_models/gen_rf_ratio100_seed0.pt.stale10k",
+      "orig": "saved_models/gen_rf_ratio100_seed0.pt",
+      "mtime": "2026-07-24T12:20:01.919949",
+      "ratio": 1.0,
+      "seed": 0,
+      "model": "RF_NoCenter",
+      "lambda": 0.0,
+      "accuracy_10k": 75.5
+    },
+    {
+      "file": "saved_models/gen_rf_ratio100_seed42.pt.stale10k",
+      "orig": "saved_models/gen_rf_ratio100_seed42.pt",
+      "mtime": "2026-07-24T12:38:47.898106",
+      "ratio": 1.0,
+      "seed": 42,
+      "model": "RF_NoCenter",
+      "lambda": 0.0,
+      "accuracy_10k": 79.0
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio50_seed0_lam1p2.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio50_seed0_lam1p2.pt",
+      "mtime": "2026-07-24T12:58:21.294876",
+      "ratio": 0.5,
+      "seed": 0,
+      "model": "DDPM_Center",
+      "lambda": 1.2,
+      "accuracy_10k": 51.5
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio50_seed42_lam1p2.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio50_seed42_lam1p2.pt",
+      "mtime": "2026-07-24T13:13:57.959361",
+      "ratio": 0.5,
+      "seed": 42,
+      "model": "DDPM_Center",
+      "lambda": 1.2,
+      "accuracy_10k": 48.0
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio50_seed0_lam1p5.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio50_seed0_lam1p5.pt",
+      "mtime": "2026-07-24T13:02:12.673904",
+      "ratio": 0.5,
+      "seed": 0,
+      "model": "DDPM_Center",
+      "lambda": 1.5,
+      "accuracy_10k": 48.5
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio50_seed42_lam1p5.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio50_seed42_lam1p5.pt",
+      "mtime": "2026-07-24T13:17:47.613883",
+      "ratio": 0.5,
+      "seed": 42,
+      "model": "DDPM_Center",
+      "lambda": 1.5,
+      "accuracy_10k": 44.0
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio50_seed0_lam1p8.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio50_seed0_lam1p8.pt",
+      "mtime": "2026-07-24T13:06:03.503705",
+      "ratio": 0.5,
+      "seed": 0,
+      "model": "DDPM_Center",
+      "lambda": 1.8,
+      "accuracy_10k": 48.0
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio50_seed42_lam1p8.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio50_seed42_lam1p8.pt",
+      "mtime": "2026-07-24T13:21:38.518313",
+      "ratio": 0.5,
+      "seed": 42,
+      "model": "DDPM_Center",
+      "lambda": 1.8,
+      "accuracy_10k": 47.0
+    },
+    {
+      "file": "saved_models/gen_rf_ratio50_seed0.pt.stale10k",
+      "orig": "saved_models/gen_rf_ratio50_seed0.pt",
+      "mtime": "2026-07-24T12:54:17.378902",
+      "ratio": 0.5,
+      "seed": 0,
+      "model": "RF_NoCenter",
+      "lambda": 0.0,
+      "accuracy_10k": 76.0
+    },
+    {
+      "file": "saved_models/gen_rf_ratio50_seed42.pt.stale10k",
+      "orig": "saved_models/gen_rf_ratio50_seed42.pt",
+      "mtime": "2026-07-24T13:09:50.055521",
+      "ratio": 0.5,
+      "seed": 42,
+      "model": "RF_NoCenter",
+      "lambda": 0.0,
+      "accuracy_10k": 80.5
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio10_seed0_lam1p2.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio10_seed0_lam1p2.pt",
+      "mtime": "2026-07-24T13:29:29.869885",
+      "ratio": 0.1,
+      "seed": 0,
+      "model": "DDPM_Center",
+      "lambda": 1.2,
+      "accuracy_10k": 54.0
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio10_seed42_lam1p2.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio10_seed42_lam1p2.pt",
+      "mtime": "2026-07-24T13:45:17.152856",
+      "ratio": 0.1,
+      "seed": 42,
+      "model": "DDPM_Center",
+      "lambda": 1.2,
+      "accuracy_10k": 49.0
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio10_seed0_lam1p5.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio10_seed0_lam1p5.pt",
+      "mtime": "2026-07-24T13:33:24.505386",
+      "ratio": 0.1,
+      "seed": 0,
+      "model": "DDPM_Center",
+      "lambda": 1.5,
+      "accuracy_10k": 46.5
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio10_seed42_lam1p5.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio10_seed42_lam1p5.pt",
+      "mtime": "2026-07-24T13:49:05.716770",
+      "ratio": 0.1,
+      "seed": 42,
+      "model": "DDPM_Center",
+      "lambda": 1.5,
+      "accuracy_10k": 51.0
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio10_seed0_lam1p8.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio10_seed0_lam1p8.pt",
+      "mtime": "2026-07-24T13:37:18.989531",
+      "ratio": 0.1,
+      "seed": 0,
+      "model": "DDPM_Center",
+      "lambda": 1.8,
+      "accuracy_10k": 56.99999999999999
+    },
+    {
+      "file": "saved_models/gen_ddpm_ratio10_seed42_lam1p8.pt.stale10k",
+      "orig": "saved_models/gen_ddpm_ratio10_seed42_lam1p8.pt",
+      "mtime": "2026-07-24T13:52:53.534660",
+      "ratio": 0.1,
+      "seed": 42,
+      "model": "DDPM_Center",
+      "lambda": 1.8,
+      "accuracy_10k": 46.0
+    },
+    {
+      "file": "saved_models/gen_rf_ratio10_seed0.pt.stale10k",
+      "orig": "saved_models/gen_rf_ratio10_seed0.pt",
+      "mtime": "2026-07-24T13:25:22.944987",
+      "ratio": 0.1,
+      "seed": 0,
+      "model": "RF_NoCenter",
+      "lambda": 0.0,
+      "accuracy_10k": 78.5
+    },
+    {
+      "file": "saved_models/gen_rf_ratio10_seed42.pt.stale10k",
+      "orig": "saved_models/gen_rf_ratio10_seed42.pt",
+      "mtime": "2026-07-24T13:41:10.798552",
+      "ratio": 0.1,
+      "seed": 42,
+      "model": "RF_NoCenter",
+      "lambda": 0.0,
+      "accuracy_10k": 72.5
+    }
+  ]
+}

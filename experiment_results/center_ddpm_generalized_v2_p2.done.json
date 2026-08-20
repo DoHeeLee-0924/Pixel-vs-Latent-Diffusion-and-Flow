@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "completed_at": "2026-08-07T21:17:24.754680+09:00",
+  "script": "run_long_center_ddpm_v2_worker.py",
+  "experiment_root": "/home/ldh3122/SCLAB_2026FW"
+}

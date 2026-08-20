@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "completed_at": "2026-08-10T18:17:52.926645+09:00",
+  "script": "run_reduced_lambda_worker.py",
+  "experiment_root": "/home/ldh3122/SCLAB_2026FW"
+}

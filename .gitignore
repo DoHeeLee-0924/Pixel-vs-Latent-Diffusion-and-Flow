@@ -1,0 +1,14 @@
+saved_models/
+eval_cache/
+data/
+_trash_*/
+_backups/
+report_outputs/
+logs/
+__pycache__/
+*.npy
+*.joblib
+*.pt
+*.pth
+*.tar.gz
+.ipynb_checkpoints/

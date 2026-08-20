@@ -1,0 +1,2 @@
+﻿experiment_name,w_kl,tag,n_pairs,val_mse,agree_all,agree_reweighted,agree_outer_band,acc_diff,unknown_diff,agree_core,core_band_max,n_core,passed,passed_legacy
+UMAPDecoder_v2_kl,0.05,wkl0p05,66000,0.0012042785529047,91.75,93.33127199999998,85.49618320610686,-0.10000000000000009,-0.15000000000000013,98.84910485933503,0.5,782,True,False

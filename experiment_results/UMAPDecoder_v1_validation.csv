@@ -1,0 +1,2 @@
+﻿experiment_name,n_pairs,val_mse,val_psnr_db,agree_all,agree_outer_band,acc_diff,unknown_diff,speedup,passed
+UMAPDecoder_v1,66000,0.004411501809954643,23.554135382545102,82.15,66.10687022900763,-4.0000000000000036,6.25,426599.8,False
