@@ -1,0 +1,10 @@
+﻿which,steps,sampler,tstart,acc,gen_sec_per1000,latent_std,ceiling
+latent,12000,ddim100,999,13.8,3.45,164.847,92.65
+latent,12000,ddim100+clamp,999,12.8,3.45,2.032,92.65
+latent,12000,ddim100+clamp+cfg1.5,999,16.0,6.45,2.054,92.65
+latent,12000,ddim100+clamp+cfg3.0,999,20.599999999999998,6.42,2.061,92.65
+latent,12000,ddpm250+clamp,999,16.8,8.78,1.353,92.65
+latent,12000,ddpm250+clamp+cfg3.0,999,33.0,16.26,1.367,92.65
+latent,12000,ddim100+clamp+cfg3.0@t934,934,37.0,6.45,0.815,92.65
+latent,12000,ddpm250+clamp+cfg3.0@t934,934,40.0,16.35,0.851,92.65
+latent,12000,ddpm250+clamp+cfg5.0@t934,934,50.0,16.36,0.881,92.65

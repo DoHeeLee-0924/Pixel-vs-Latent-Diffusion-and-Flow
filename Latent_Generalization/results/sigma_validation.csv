@@ -1,0 +1,23 @@
+﻿dataset,run,space,method,budget,gen,eff_sigma,s0,s0.05,s0.1,s0.15,s0.2,s0.25,s0.3,s0.4,s0.5
+cifar,cifar_diffusion-lat16x8kl_seed0_s100000,AE 16x8x8+KL,diffusion,같은 step,73.98,0.25,92.51,92.17,90.59,86.7,80.44,71.94,63.42,48.59,37.45
+cifar,cifar_diffusion-lat16x8kl_seed0_tm_s390000,AE 16x8x8+KL,diffusion,같은 시간,79.74,0.2,92.51,92.17,90.59,86.7,80.44,71.94,63.42,48.59,37.45
+cifar,cifar_diffusion-lat4x16kl_seed0_s100000,AE 4x16x16+KL,diffusion,같은 step,87.69,0.2,92.8,92.7,91.96,90.16,87.24,82.41,77.02,62.65,48.7
+cifar,cifar_diffusion-lat4x16kl_seed0_tm_s250000,AE 4x16x16+KL,diffusion,같은 시간,89.77,0.15,92.8,92.7,91.96,90.16,87.24,82.41,77.02,62.65,48.7
+cifar,cifar_diffusion-pca4x8_seed0_s100000,PCA 4x8x8,diffusion,같은 step,32.87,0.05,35.48,34.07,31.29,27.82,25.08,22.36,20.41,17.92,16.31
+cifar,cifar_flow-lat16x8kl_seed0_s100000,AE 16x8x8+KL,flow,같은 step,75.16,0.25,92.51,92.17,90.59,86.7,80.44,71.94,63.42,48.59,37.45
+cifar,cifar_flow-lat16x8kl_seed0_tm_s330000,AE 16x8x8+KL,flow,같은 시간,79.29,0.2,92.51,92.17,90.59,86.7,80.44,71.94,63.42,48.59,37.45
+cifar,cifar_flow-lat4x16kl_seed0_s100000,AE 4x16x16+KL,flow,같은 step,88.09,0.2,92.8,92.7,91.96,90.16,87.24,82.41,77.02,62.65,48.7
+cifar,cifar_flow-lat4x16kl_seed0_tm_s246000,AE 4x16x16+KL,flow,같은 시간,89.96,0.15,92.8,92.7,91.96,90.16,87.24,82.41,77.02,62.65,48.7
+cifar,cifar_flow-pca4x8_seed0_s100000,PCA 4x8x8,flow,같은 step,32.74,0.05,35.48,34.07,31.29,27.82,25.08,22.36,20.41,17.92,16.31
+fashion,fashion_diffusion-lat2x8_seed0_s30000,AE 2x8x8,diffusion,같은 step,90.28,0.1,92.52,91.91,90.73,89.27,86.92,83.09,78.99,69.87,61.39
+fashion,fashion_diffusion-lat2x8kl_seed0_s30000,AE 2x8x8+KL,diffusion,같은 step,90.68,0.1,92.36,92.03,91.0,89.49,87.06,83.77,79.94,71.07,62.76
+fashion,fashion_diffusion-pca2x8_seed0_s30000,PCA 2x8x8,diffusion,같은 step,57.82,0.05,59.78,56.88,50.08,41.82,35.47,30.6,26.73,21.6,18.41
+fashion,fashion_flow-lat2x8_seed0_s30000,AE 2x8x8,flow,같은 step,90.12,0.1,92.52,91.91,90.73,89.27,86.92,83.09,78.99,69.87,61.39
+fashion,fashion_flow-lat2x8kl_seed0_s30000,AE 2x8x8+KL,flow,같은 step,90.31,0.1,92.36,92.03,91.0,89.49,87.06,83.77,79.94,71.07,62.76
+fashion,fashion_flow-pca2x8_seed0_s30000,PCA 2x8x8,flow,같은 step,57.63,0.05,59.78,56.88,50.08,41.82,35.47,30.6,26.73,21.6,18.41
+mnist,mnist_diffusion-lat2x8_seed0_s30000,AE 2x8x8,diffusion,같은 step,98.91,0.25,99.72,99.69,99.64,99.6,99.39,99.1,98.46,96.02,91.61
+mnist,mnist_diffusion-lat2x8kl_seed0_s30000,AE 2x8x8+KL,diffusion,같은 step,98.83,0.25,99.68,99.7,99.67,99.54,99.37,98.97,97.99,94.58,88.94
+mnist,mnist_diffusion-pca2x8_seed0_s30000,PCA 2x8x8,diffusion,같은 step,77.14,0.0,76.83,76.39,74.85,72.59,70.29,67.75,65.41,60.28,55.04
+mnist,mnist_flow-lat2x8_seed0_s30000,AE 2x8x8,flow,같은 step,98.84,0.25,99.72,99.69,99.64,99.6,99.39,99.1,98.46,96.02,91.61
+mnist,mnist_flow-lat2x8kl_seed0_s30000,AE 2x8x8+KL,flow,같은 step,98.69,0.25,99.68,99.7,99.67,99.54,99.37,98.97,97.99,94.58,88.94
+mnist,mnist_flow-pca2x8_seed0_s30000,PCA 2x8x8,flow,같은 step,77.04,0.0,76.83,76.39,74.85,72.59,70.29,67.75,65.41,60.28,55.04

@@ -1,0 +1,2 @@
+﻿reducer,config,dim,compression,ceiling,recon_mse,prep_sec,real_acc
+umap,umap k=2,2,1536.0,12.5,0.04745,4037.9,93.0

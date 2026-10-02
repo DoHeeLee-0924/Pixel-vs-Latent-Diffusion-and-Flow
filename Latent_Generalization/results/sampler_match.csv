@@ -1,0 +1,26 @@
+﻿dataset,space,설정,정확도,nfe
+cifar,AE 4x16x16,Diffusion 결정론(DDIM),88.15,100
+cifar,AE 4x16x16,"Diffusion 확률(DDPM, eta=1)",90.95,100
+cifar,AE 4x16x16,Flow 결정론(Euler),88.1,100
+cifar,AE 4x16x16,"Flow 확률(churn=0.613, 평균맞춤)",89.95,100
+cifar,AE 4x16x16,"Flow 확률(churn=0.76, 중앙값맞춤)",90.75,100
+cifar,AE 16x8x8,Diffusion 결정론(DDIM),73.5,100
+cifar,AE 16x8x8,"Diffusion 확률(DDPM, eta=1)",77.95,100
+cifar,AE 16x8x8,Flow 결정론(Euler),75.25,100
+cifar,AE 16x8x8,"Flow 확률(churn=0.613, 평균맞춤)",78.85,100
+cifar,AE 16x8x8,"Flow 확률(churn=0.76, 중앙값맞춤)",78.85,100
+cifar,pixel,Diffusion 결정론(DDIM),92.8,100
+cifar,pixel,"Diffusion 확률(DDPM, eta=1)",93.1,100
+cifar,pixel,Flow 결정론(Euler),91.6,100
+cifar,pixel,"Flow 확률(churn=0.613, 평균맞춤)",92.2,100
+cifar,pixel,"Flow 확률(churn=0.76, 중앙값맞춤)",92.65,100
+mnist,AE 2x8x8+KL,Diffusion 결정론(DDIM),98.8,100
+mnist,AE 2x8x8+KL,"Diffusion 확률(DDPM, eta=1)",99.25,100
+mnist,AE 2x8x8+KL,Flow 결정론(Euler),98.4,100
+mnist,AE 2x8x8+KL,"Flow 확률(churn=0.613, 평균맞춤)",99.1,100
+mnist,AE 2x8x8+KL,"Flow 확률(churn=0.76, 중앙값맞춤)",99.0,100
+fashion,AE 2x8x8+KL,Diffusion 결정론(DDIM),91.7,100
+fashion,AE 2x8x8+KL,"Diffusion 확률(DDPM, eta=1)",91.75,100
+fashion,AE 2x8x8+KL,Flow 결정론(Euler),90.8,100
+fashion,AE 2x8x8+KL,"Flow 확률(churn=0.613, 평균맞춤)",90.45,100
+fashion,AE 2x8x8+KL,"Flow 확률(churn=0.76, 중앙값맞춤)",90.75,100

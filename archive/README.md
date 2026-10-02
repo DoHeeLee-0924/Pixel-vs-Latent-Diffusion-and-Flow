@@ -30,6 +30,10 @@ os.chdir(PROJECT_ROOT)
 
 ## 최상위에 남은 정본
 
+2026-09-17 정리로 루트에 있던 노트북은 `notebooks/` 아래로 옮겨졌다 (경로 앵커 셀은 그대로 동작).
+아래 표에서 `2026.06.10.ipynb` · `Center_DDPM_Generalized_v2_results_viewer_fixed.ipynb` ·
+`INR_sine_activation.ipynb` 는 그 뒤 `archive/2026FW/04_old_notebooks/` 로 내려갔다.
+
 | 파일 | 역할 |
 |---|---|
 | `2026.06.10.ipynb` | B그룹(UMAP+DDPM/RF) 정본 |
@@ -52,4 +56,5 @@ os.chdir(PROJECT_ROOT)
 ## 함께 정리된 것
 
 - `_trash_20260805/` — 중복 노트북 6개 + 최상위 `.ipynb_checkpoints/` (64MB).
-  출력까지 상위 파일에 100% 보존됨을 셀 단위로 검증 후 격리. 문제 없으면 삭제 가능.
+  출력까지 상위 파일에 100% 보존됨을 셀 단위로 검증 후 격리.
+  **2026-09-17 삭제됨** (`docs/CLEANUP_20260917.md`).

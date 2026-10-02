@@ -1,0 +1,2 @@
+space,n_per_class,precision,recall,density,coverage,spread,gen_nn_dist,real_nn_dist,note
+real_vs_real,200,0.762,0.764,0.958,0.959,0.813,18.444,18.260,실제 사진을 둘로 나눠 잰 상한 기준선. spread 는 PCA-32 를 한쪽에 맞춰 잡아 0.81 이 동일분포 기준값이다

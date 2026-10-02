@@ -1,0 +1,10 @@
+﻿which,steps,sampler,tstart,acc,gen_sec_per1000,latent_std,ceiling
+pixel,12000,ddim100,999,11.4,16.62,67.742,93.0
+pixel,12000,ddim100+clamp,999,24.6,16.64,0.745,93.0
+pixel,12000,ddim100+clamp+cfg1.5,999,33.4,32.46,0.745,93.0
+pixel,12000,ddim100+clamp+cfg3.0,999,50.0,32.53,0.751,93.0
+pixel,12000,ddpm250+clamp,999,35.0,42.0,0.614,93.0
+pixel,12000,ddpm250+clamp+cfg3.0,999,75.8,82.14,0.633,93.0
+pixel,12000,ddim100+clamp+cfg3.0@t934,934,71.39999999999999,32.51,0.454,93.0
+pixel,12000,ddpm250+clamp+cfg3.0@t934,934,77.60000000000001,82.0,0.504,93.0
+pixel,12000,ddpm250+clamp+cfg5.0@t934,934,88.8,82.01,0.542,93.0

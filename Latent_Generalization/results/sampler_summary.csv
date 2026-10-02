@@ -1,0 +1,31 @@
+﻿데이터셋,공간,공간종류,방법,예산,압축,run,규약샘플러,결정론_정확도,결정론_unknown,확률_정확도,확률_unknown,이득,flow_c0613,천장,남은여유,회복률
+cifar,전역PCA k=1024,gpca,diffusion,같은 step,3.0,cifar_diffusion-gpca1024_seed0_s100000,eta=1 (DDPM),21.5,42.75,21.87,42.58,0.37,,92.5,71.0,0.5
+cifar,AE 16x8x8+KL,latent,diffusion,같은 step,3.0,cifar_diffusion-lat16x8kl_seed0_s100000,eta=1 (DDPM),73.98,18.61,77.55,16.6,3.57,,92.56,18.58,19.2
+cifar,AE 16x8x8+KL,latent,diffusion,같은 시간,3.0,cifar_diffusion-lat16x8kl_seed0_tm_s390000,eta=1 (DDPM),79.74,14.84,82.19,12.61,2.45,,92.56,12.82,19.1
+cifar,AE 4x16x16+KL,latent,diffusion,같은 step,3.0,cifar_diffusion-lat4x16kl_seed0_s100000,eta=1 (DDPM),87.69,8.72,90.23,6.37,2.54,,92.8,5.11,49.7
+cifar,AE 4x16x16+KL,latent,diffusion,같은 시간,3.0,cifar_diffusion-lat4x16kl_seed0_tm_s250000,eta=1 (DDPM),89.77,6.79,91.88,5.21,2.11,,92.8,3.03,69.6
+cifar,PCA 4x8x8,pca,diffusion,같은 step,12.0,cifar_diffusion-pca4x8_seed0_s100000,eta=1 (DDPM),32.87,33.2,35.48,34.17,2.61,,35.48,2.61,100.0
+cifar,pixel,pixel,diffusion,같은 step,1.0,cifar_diffusion_seed0_s100000,eta=1 (DDPM),91.12,6.18,93.2,4.7,2.08,,94.07,2.95,70.5
+cifar,전역PCA k=1024,gpca,flow,같은 step,3.0,cifar_flow-gpca1024_seed0_s100000,churn=0.760,19.6,44.01,21.07,41.85,1.47,21.25,92.5,72.9,2.0
+cifar,AE 16x8x8+KL,latent,flow,같은 step,3.0,cifar_flow-lat16x8kl_seed0_s100000,churn=0.760,75.16,18.3,78.11,15.84,2.95,77.97,92.56,17.4,17.0
+cifar,AE 16x8x8+KL,latent,flow,같은 시간,3.0,cifar_flow-lat16x8kl_seed0_tm_s330000,churn=0.760,79.29,14.85,81.99,12.74,2.7,81.98,92.56,13.27,20.3
+cifar,AE 4x16x16+KL,latent,flow,같은 step,3.0,cifar_flow-lat4x16kl_seed0_s100000,churn=0.760,88.09,8.1,90.1,6.72,2.01,89.91,92.8,4.71,42.7
+cifar,AE 4x16x16+KL,latent,flow,같은 시간,3.0,cifar_flow-lat4x16kl_seed0_tm_s246000,churn=0.760,89.96,6.77,91.61,5.73,1.65,91.16,92.8,2.84,58.1
+cifar,PCA 4x8x8,pca,flow,같은 step,12.0,cifar_flow-pca4x8_seed0_s100000,churn=0.760,32.74,32.75,34.84,34.19,2.1,34.75,35.48,2.74,76.6
+cifar,pixel,pixel,flow,같은 step,1.0,cifar_flow_seed0_s100000,churn=0.760,91.07,6.23,92.75,4.96,1.68,92.38,94.07,3.0,56.0
+fashion,AE 2x8x8,latent,diffusion,같은 step,8.0,fashion_diffusion-lat2x8_seed0_s30000,eta=1 (DDPM),90.28,9.62,91.24,9.26,0.96,,92.52,2.24,42.9
+fashion,AE 2x8x8+KL,latent,diffusion,같은 step,8.0,fashion_diffusion-lat2x8kl_seed0_s30000,eta=1 (DDPM),90.68,10.0,91.79,8.21,1.11,,92.36,1.68,66.1
+fashion,PCA 2x8x8,pca,diffusion,같은 step,8.0,fashion_diffusion-pca2x8_seed0_s30000,eta=1 (DDPM),57.82,67.24,59.49,65.9,1.67,,59.78,1.96,85.2
+fashion,pixel,pixel,diffusion,같은 step,1.0,fashion_diffusion_seed0_s30000,eta=1 (DDPM),94.15,6.2,94.75,5.5,0.6,,95.13,0.98,61.2
+fashion,AE 2x8x8,latent,flow,같은 step,8.0,fashion_flow-lat2x8_seed0_s30000,churn=0.760,90.12,10.03,90.94,9.16,0.82,90.85,92.52,2.4,34.2
+fashion,AE 2x8x8+KL,latent,flow,같은 step,8.0,fashion_flow-lat2x8kl_seed0_s30000,churn=0.760,90.31,10.1,91.22,8.54,0.91,90.97,92.36,2.05,44.4
+fashion,PCA 2x8x8,pca,flow,같은 step,8.0,fashion_flow-pca2x8_seed0_s30000,churn=0.760,57.63,67.24,58.82,66.05,1.19,58.22,59.78,2.15,55.3
+fashion,pixel,pixel,flow,같은 step,1.0,fashion_flow_seed0_s30000,churn=0.760,94.21,5.9,94.77,5.47,0.56,94.61,95.13,0.92,60.9
+mnist,AE 2x8x8,latent,diffusion,같은 step,8.0,mnist_diffusion-lat2x8_seed0_s30000,eta=1 (DDPM),98.91,5.8,99.05,4.29,0.14,,99.72,0.81,17.3
+mnist,AE 2x8x8+KL,latent,diffusion,같은 step,8.0,mnist_diffusion-lat2x8kl_seed0_s30000,eta=1 (DDPM),98.83,5.78,99.08,4.46,0.25,,99.68,0.85,29.4
+mnist,PCA 2x8x8,pca,diffusion,같은 step,8.0,mnist_diffusion-pca2x8_seed0_s30000,eta=1 (DDPM),77.14,85.74,78.96,84.79,1.82,,76.83,-0.31,천장초과/포화
+mnist,pixel,pixel,diffusion,같은 step,1.0,mnist_diffusion_seed0_s30000,eta=1 (DDPM),99.06,5.25,99.44,4.27,0.38,,99.69,0.63,60.3
+mnist,AE 2x8x8,latent,flow,같은 step,8.0,mnist_flow-lat2x8_seed0_s30000,churn=0.760,98.84,5.9,99.13,4.44,0.29,99.08,99.72,0.88,33.0
+mnist,AE 2x8x8+KL,latent,flow,같은 step,8.0,mnist_flow-lat2x8kl_seed0_s30000,churn=0.760,98.69,6.06,99.19,4.66,0.5,99.1,99.68,0.99,50.5
+mnist,PCA 2x8x8,pca,flow,같은 step,8.0,mnist_flow-pca2x8_seed0_s30000,churn=0.760,77.04,86.04,78.67,85.3,1.63,78.55,76.83,-0.21,천장초과/포화
+mnist,pixel,pixel,flow,같은 step,1.0,mnist_flow_seed0_s30000,churn=0.760,99.15,5.22,99.19,4.2,0.04,99.18,99.69,0.54,7.4

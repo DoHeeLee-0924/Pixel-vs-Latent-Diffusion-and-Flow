@@ -12,3 +12,18 @@ __pycache__/
 *.pth
 *.tar.gz
 .ipynb_checkpoints/
+
+# Generate_Model — 체크포인트/캐시/샘플은 커밋하지 않는다 (개당 158MB)
+Generate_Model/checkpoints/
+Generate_Model/eval_cache/
+Generate_Model/figures/
+Generate_Model/logs/
+Generate_Model/results/samples_*.npz
+
+# 심볼릭 링크는 뒤에 슬래시를 붙이면 매칭되지 않는다 (git 은 링크를 디렉터리로 안 본다).
+# 위의 saved_models/ · eval_cache/ · data/ 로는 아래 링크들이 안 걸려서
+# git add -A 시 깨진 절대경로 링크가 커밋된다. (2026-09-17 코드리뷰)
+/data
+/saved_models
+/eval_cache
+/Generate_Model

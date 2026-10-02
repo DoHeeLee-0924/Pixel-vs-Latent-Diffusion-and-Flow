@@ -1,0 +1,2 @@
+﻿space,seed,step,train_sec,accuracy,real_acc,ae_ceiling,gen_sec_per1000,onetime_sec
+latent,0,100000,2110.1,54.05,93.0,92.9,7.662,264.1

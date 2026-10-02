@@ -1,0 +1,2 @@
+﻿space,seed,step,train_sec,accuracy,real_acc,ae_ceiling,gen_sec_per1000,onetime_sec
+pixel,0,100000,6773.5,87.55,93.0,93.0,53.259,0.0

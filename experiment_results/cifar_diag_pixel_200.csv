@@ -1,0 +1,4 @@
+﻿which,steps,sampler,acc,gen_sec_per1000,latent_std,ceiling
+pixel,200,ddim100,10.0,16.7,32658.641,93.0
+pixel,200,ddim100+clamp,10.0,16.7,0.979,93.0
+pixel,200,ddim100+clamp+cfg3.0,10.0,32.4,0.979,93.0

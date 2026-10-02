@@ -1,0 +1,21 @@
+﻿dataset,run,space,space_kind,method,target,reached,reach_min,reach_step,reach_acc,max_min,final_acc,final_unknown,recon_acc,gen_sec_per_1000,prep_sec,startup_sec,n_ckpt_evaluated,tref_min,tref_note
+cifar,cifar_diffusion-lat16x8kl_seed0_tta,AE 16x8x8+KL,latent,diffusion,0.8937,False,,,,190.0,0.7803,0.1577,0.9252,5.819,367.4,39.3,19,190.0,둘 다 도달
+cifar,cifar_diffusion-lat4x16kl_seed0_tta,AE 4x16x16+KL,latent,diffusion,0.8937,False,,,,190.0,0.893,0.0772,0.9277,19.883499999999998,346.7,22.6,19,190.0,둘 다 도달
+cifar,cifar_diffusion-pca4x8_seed0_tta,PCA 4x8x8,pca,diffusion,0.8937,False,,,,190.0,0.3417,0.3299,0.3548,5.6594999999999995,1.6,37.1,19,190.0,둘 다 도달
+cifar,cifar_diffusion_seed0_tta,pixel,pixel,diffusion,0.8937,True,190.0,67849.0,0.8946,290.0,0.9105,0.0604,,55.45,0.0,25.8,21,190.0,둘 다 도달
+cifar,cifar_flow-lat16x8kl_seed0_tta,AE 16x8x8+KL,latent,flow,0.8937,False,,,,190.0,0.7832,0.1574,0.9252,5.8165,367.4,40.4,19,190.0,둘 다 도달
+cifar,cifar_flow-lat4x16kl_seed0_tta,AE 4x16x16+KL,latent,flow,0.8937,False,,,,190.0,0.8932,0.0774,0.9277,20.058,346.9,29.6,19,190.0,둘 다 도달
+cifar,cifar_flow-pca4x8_seed0_tta,PCA 4x8x8,pca,flow,0.8937,False,,,,190.0,0.3395,0.337,0.3548,5.6795,1.5,44.5,19,190.0,둘 다 도달
+cifar,cifar_flow_seed0_tta,pixel,pixel,flow,0.8937,True,170.0,61033.0,0.8946,290.0,0.9073,0.0638,,55.312,0.0,24.5,19,190.0,둘 다 도달
+fashion,fashion_diffusion-lat2x8kl_seed0_tta,AE 2x8x8+KL,latent,diffusion,0.9037,False,,,,8.0,0.8926,0.1137,0.924,5.704,439.1,29.6,4,8.0,둘 다 도달
+fashion,fashion_diffusion-pca2x8_seed0_tta,PCA 2x8x8,pca,diffusion,0.9037,False,,,,8.0,0.5668,0.6763,0.5978,5.634,0.7,27.6,4,8.0,둘 다 도달
+fashion,fashion_diffusion_seed0_tta,pixel,pixel,diffusion,0.9037,True,8.0,2866.0,0.9102,84.0,0.9422,0.0596,,55.3305,0.0,23.2,6,8.0,둘 다 도달
+fashion,fashion_flow-lat2x8kl_seed0_tta,AE 2x8x8+KL,latent,flow,0.9037,False,,,,8.0,0.8951,0.1143,0.924,5.656,439.3,26.0,4,8.0,둘 다 도달
+fashion,fashion_flow-pca2x8_seed0_tta,PCA 2x8x8,pca,flow,0.9037,False,,,,8.0,0.5654,0.6809,0.5978,5.586,0.7,27.2,4,8.0,둘 다 도달
+fashion,fashion_flow_seed0_tta,pixel,pixel,flow,0.9037,True,6.0,2153.0,0.9038,84.0,0.945,0.0566,,55.261,0.0,24.2,6,8.0,둘 다 도달
+mnist,mnist_diffusion-lat2x8kl_seed0_tta,AE 2x8x8+KL,latent,diffusion,0.9471,True,2.0,2981.0,0.968,4.0,0.9767,0.0974,0.9968,5.7005,435.0,26.2,2,4.0,둘 다 도달
+mnist,mnist_diffusion-pca2x8_seed0_tta,PCA 2x8x8,pca,diffusion,0.9471,False,,,,4.0,0.7604,0.866,0.7683,5.635,0.4,30.6,2,4.0,둘 다 도달
+mnist,mnist_diffusion_seed0_tta,pixel,pixel,diffusion,0.9471,True,4.0,1432.0,0.9663,84.0,0.9922,0.0495,,55.303,0.0,27.1,5,4.0,둘 다 도달
+mnist,mnist_flow-lat2x8kl_seed0_tta,AE 2x8x8+KL,latent,flow,0.9471,True,2.0,2958.0,0.9677,4.0,0.9756,0.0972,0.9968,5.6545000000000005,435.1,29.7,2,4.0,둘 다 도달
+mnist,mnist_flow-pca2x8_seed0_tta,PCA 2x8x8,pca,flow,0.9471,False,,,,4.0,0.7561,0.8637,0.7683,5.577,0.4,26.7,2,4.0,둘 다 도달
+mnist,mnist_flow_seed0_tta,pixel,pixel,flow,0.9471,True,4.0,1428.0,0.9693,84.0,0.9917,0.0523,,55.246,0.0,24.1,4,4.0,둘 다 도달
