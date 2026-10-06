@@ -98,11 +98,18 @@ class Evaluator:
         self.df = (pd.read_csv(self.path, encoding="utf-8-sig", dtype={"cls": str})
                    if os.path.exists(self.path) else pd.DataFrame())
         self.warm = False
-        sp = S.DEFAULT_SAMPLER[cfg["method"]]
+        # --protocol: 보고서와 같은 확률적 샘플러 (확산 ddpm · 흐름 euler_sde churn 0.760).
+        # 없으면 예전 기본값(ddim/euler, 결정적) — 2026-09-17 results/tta 가 이쪽이다
+        if a.protocol:
+            sp = "ddpm" if cfg["method"] == "diffusion" else "euler_sde"
+        else:
+            sp = S.DEFAULT_SAMPLER[cfg["method"]]
+        self.extra = {"churn": a.churn} if sp == "euler_sde" else {}
         self.sampler, self.steps = sp, max(1, round(a.nfe / S.ORDER[sp]))
         print(f"\n[{run}] {cfg['method']} · {self.sname} · 체크포인트 {len(self.cks)}개 "
               f"({self.cks[0][0]}~{self.cks[-1][0]})\n  목표 {self.target*100:.2f}% "
-              f"(실제 {self.real_acc*100:.2f}% × {TARGET_FRAC})  unknown 임계 {self.thr:.4f}",
+              f"(실제 {self.real_acc*100:.2f}% × {TARGET_FRAC})  unknown 임계 {self.thr:.4f}"
+              f"  샘플러 {sp}{' churn=%g' % a.churn if self.extra else ''}",
               flush=True)
 
     # ── 저장된 값 조회 ──
@@ -150,7 +157,8 @@ class Evaluator:
     def _extra(self, tag, n, step, sec, gen):
         return dict(ckpt=tag, minute=(int(tag[1:]) if tag != "-" else np.nan), n=n,
                     step=step, train_sec=round(sec, 1), train_min=round(sec / 60, 2),
-                    sec_per_1000=gen, nfe=self.a.nfe, compression=self.comp,
+                    sec_per_1000=gen, nfe=self.a.nfe, sampler=self.sampler,
+                    churn=self.extra.get("churn", np.nan), compression=self.comp,
                     thr=round(self.thr, 4), real_acc=round(self.real_acc, 4),
                     target=round(self.target, 4),
                     prep_sec=round(self.cfg.get("prep_seconds", 0.0), 1),
@@ -168,11 +176,11 @@ class Evaluator:
             # 첫 생성은 cuDNN autotune 이 섞여 느리다 → 한 번 버리고 잰다
             S.generate(self.net, self.method, self.a.batch, self.ds, steps=self.steps,
                        sampler=self.sampler, seed=123, batch=self.a.batch, device=self.dev,
-                       space=self.space)
+                       space=self.space, **self.extra)
             self.warm = True
         x, y, st = S.generate(self.net, self.method, n, self.ds, w=1.0, steps=self.steps,
                               sampler=self.sampler, seed=self.a.seed, batch=self.a.batch,
-                              device=self.dev, space=self.space)
+                              device=self.dev, space=self.space, **self.extra)
         p, c = softmax_max(self.clf, x, self.dev)
         r = self._base(score(p, c, y, self.thr), "gen",
                        self._extra(tag, n, ck["step"], ck["seconds"], st["sec_per_1000"]))
@@ -183,7 +191,7 @@ class Evaluator:
               f"정확도 {a0*100:5.2f}% {mark} unknown {u0*100:5.2f}%  "
               f"생성 {st['sec_per_1000']:.1f}s/1k", flush=True)
         if n == CONFIRM_N and self.a.save_grid:
-            S.grid_png(x, f"{HERE}/figures/tta/{self.run}_{tag}.png")
+            S.grid_png(x, f"{HERE}/figures/{os.path.basename(OUT)}/{self.run}_{tag}.png")
         return a0
 
     # ── scan → confirm ──
@@ -329,6 +337,9 @@ if __name__ == "__main__":
     p.add_argument("--nfe", type=int, default=100)
     p.add_argument("--ckdir", help="기본 Generate_Model/checkpoints/tta")
     p.add_argument("--out", help="기본 results/tta")
+    p.add_argument("--protocol", action="store_true",
+                   help="보고서 샘플러(ddpm / euler_sde). 결과는 --out 으로 따로 둘 것")
+    p.add_argument("--churn", type=float, default=0.760)
     p.add_argument("--q", type=float, default=0.05)
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--batch", type=int, default=500)
