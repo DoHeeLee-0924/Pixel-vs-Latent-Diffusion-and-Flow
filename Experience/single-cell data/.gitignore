@@ -6,3 +6,5 @@ checkpoints/
 
 results/**/*.pt
 results/**/*.npz
+
+results/**/*.joblib

@@ -1,0 +1,91 @@
+{
+  "method": "ae",
+  "dimension": 50,
+  "device": "cpu",
+  "seed": 0,
+  "scope": "validation pilot only; not equal-total-budget or final test",
+  "n_train": 21868,
+  "n_validation": 4686,
+  "n_evaluated": 500,
+  "epochs": 30,
+  "best_epoch": 8,
+  "validation_mse_standardized": 0.7281484258295988,
+  "validation_history": [
+    0.7506000753574478,
+    0.7359404025954972,
+    0.7322215075490823,
+    0.7302492514271234,
+    0.7291043934058898,
+    0.7284797401835253,
+    0.7282000606860862,
+    0.7281484258295988,
+    0.7283509506375373,
+    0.7285245045081092,
+    0.729058525394793,
+    0.7296308952198036,
+    0.7302644838014831,
+    0.7309654047628574,
+    0.7317547023380815,
+    0.7323875848604887,
+    0.7330550042680324,
+    0.7337407537078532,
+    0.73471308568742,
+    0.7352678290386256,
+    0.7359345457212975,
+    0.7368304207346351,
+    0.7374039976125694,
+    0.7381383409357661,
+    0.738845205465749,
+    0.7399556483074584,
+    0.7403294570929364,
+    0.7411377349085041,
+    0.7420136893806017,
+    0.7425463123199424
+  ],
+  "representation_seconds": 15.760623192414641,
+  "umap_fit_seconds": 0,
+  "flow_train_seconds": 30.00043959915638,
+  "flow_steps": 17342,
+  "generation_decode_seconds": 0.045161452144384384,
+  "reconstruction_W1": 56.73946533097089,
+  "reconstruction_independent_W1": 61.30278924880493,
+  "reconstruction_mse_expression": 3.249226893484901,
+  "reconstruction_spread_ratio": 0.5253354971129249,
+  "generated_W1": 62.34922829713217,
+  "generated_spread_ratio": 0.5195640078196261,
+  "generated_to_reconstruction_spread_ratio": 0.9890137077638631,
+  "reconstruction_negative_fraction": 0.018298,
+  "generated_negative_fraction": 0.019348,
+  "per_class": {
+    "EryP": {
+      "n": 115,
+      "reconstruction_spread_ratio": 0.4569805084052444
+    },
+    "HSC": {
+      "n": 182,
+      "reconstruction_spread_ratio": 0.4331824855198209
+    },
+    "MasP": {
+      "n": 56,
+      "reconstruction_spread_ratio": 0.5098498330167575
+    },
+    "MkP": {
+      "n": 45,
+      "reconstruction_spread_ratio": 0.5143136863847404
+    },
+    "MoP": {
+      "n": 4,
+      "reconstruction_spread_ratio": 0.5159496823058659
+    },
+    "NeuP": {
+      "n": 98,
+      "reconstruction_spread_ratio": 0.4635298598369985
+    }
+  },
+  "notes": [
+    "UMAP uses learned MLP decoder on real training pairs, not inverse_transform",
+    "no clipping; same source data and validation reference as PCA",
+    "best validation reconstruction checkpoint; no test access",
+    "representation fit cost not included in 30s flow budget; end-to-end timing not yet compared"
+  ]
+}
