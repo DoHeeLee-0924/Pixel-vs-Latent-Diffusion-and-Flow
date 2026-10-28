@@ -135,6 +135,10 @@ EB 5차원은 이 절차의 구현 점검용으로 적합하다. 다만 이미 �
 
 - 논문: [Metric Flow Matching for Smooth Interpolations on the Data Manifold](https://arxiv.org/abs/2405.14780)
 - [공식 구현 및 데이터 다운로드 안내](https://github.com/kkapusniak/metric-flow-matching)
-- 기존 연구 폴더: [Latent_Generalization](Latent_Generalization/)
+- 기존 연구 폴더: [Latent_Generalization](../Latent_Generalization/)
 
 공식 저장소에는 EB 및 CITE/Multi 데이터 링크와 single-cell 실행 코드가 안내되어 있다. 데이터의 실제 구성 및 전체 실험 재현 가능성은 다운로드 후 확인해야 한다.
+
+## 상세 설계
+
+실행 단계와 비교 조건은 [single-cell 실험 설계서](single-cell%20data/실험설계.md)에 정리한다.
