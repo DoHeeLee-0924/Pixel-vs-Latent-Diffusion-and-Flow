@@ -1,0 +1,49 @@
+{
+  "rare_strata_train_only": [
+    "BP|3"
+  ],
+  "rare_strata_cells": 2,
+  "n_cells": 31240,
+  "input_genes": 22050,
+  "selected_genes": 1000,
+  "split_counts": {
+    "train": 21868,
+    "validation": 4686,
+    "test": 4686
+  },
+  "donors": [
+    "32606"
+  ],
+  "cell_types": [
+    "BP",
+    "EryP",
+    "HSC",
+    "MasP",
+    "MkP",
+    "MoP",
+    "NeuP"
+  ],
+  "days": [
+    "2",
+    "3",
+    "4",
+    "7"
+  ],
+  "split_seed": 20261028,
+  "selection": "top training variance on supplied expression values; NOT scanpy HVG",
+  "normalization": "preserve supplied processed expression; no second log/normalization",
+  "pca_fit_seconds": 0.35883708484470844,
+  "pca_transform_all_seconds": 0.034893061965703964,
+  "total_preparation_seconds": 3.4643392488360405,
+  "reconstruction": {
+    "50": {
+      "validation_reconstruction_mse": 3.2120894332955654,
+      "explained_variance_ratio": 0.28182756900787354
+    },
+    "100": {
+      "validation_reconstruction_mse": 3.0271139260015807,
+      "explained_variance_ratio": 0.3332345187664032
+    }
+  },
+  "limitation": "single donor; upstream preprocessing performed before our split cannot be undone; no strict raw-data end-to-end claim"
+}

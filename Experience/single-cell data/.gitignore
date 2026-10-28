@@ -1,0 +1,8 @@
+data/
+.vendor/
+__pycache__/
+logs/
+checkpoints/
+
+results/**/*.pt
+results/**/*.npz

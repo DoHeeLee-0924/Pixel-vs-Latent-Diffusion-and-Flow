@@ -1,0 +1,126 @@
+{
+  "X/data": {
+    "shape": [
+      152622874
+    ],
+    "dtype": "float32"
+  },
+  "X/indices": {
+    "shape": [
+      152622874
+    ],
+    "dtype": "int32"
+  },
+  "X/indptr": {
+    "shape": [
+      31241
+    ],
+    "dtype": "int32"
+  },
+  "obs/cell_id": {
+    "shape": [
+      31240
+    ],
+    "dtype": "object"
+  },
+  "obs/cell_type/categories": {
+    "shape": [
+      7
+    ],
+    "dtype": "object",
+    "values": [
+      "BP",
+      "EryP",
+      "HSC",
+      "MasP",
+      "MkP",
+      "MoP",
+      "NeuP"
+    ]
+  },
+  "obs/cell_type/codes": {
+    "shape": [
+      31240
+    ],
+    "dtype": "int8"
+  },
+  "obs/day": {
+    "shape": [
+      31240
+    ],
+    "dtype": "int64"
+  },
+  "obs/donor": {
+    "shape": [
+      31240
+    ],
+    "dtype": "int64"
+  },
+  "obs/technology/categories": {
+    "shape": [
+      1
+    ],
+    "dtype": "object",
+    "values": [
+      "citeseq"
+    ]
+  },
+  "obs/technology/codes": {
+    "shape": [
+      31240
+    ],
+    "dtype": "int8"
+  },
+  "obsm/X_pca": {
+    "shape": [
+      31240,
+      100
+    ],
+    "dtype": "float32"
+  },
+  "uns/pca/params/use_highly_variable": {
+    "shape": [],
+    "dtype": "bool",
+    "values": false
+  },
+  "uns/pca/params/zero_center": {
+    "shape": [],
+    "dtype": "bool",
+    "values": true
+  },
+  "uns/pca/variance": {
+    "shape": [
+      100
+    ],
+    "dtype": "float64"
+  },
+  "uns/pca/variance_ratio": {
+    "shape": [
+      100
+    ],
+    "dtype": "float64"
+  },
+  "var/_index": {
+    "shape": [
+      22050
+    ],
+    "dtype": "object"
+  },
+  "varm/PCs": {
+    "shape": [
+      22050,
+      100
+    ],
+    "dtype": "float32"
+  },
+  "X_attrs": {
+    "encoding-type": "csr_matrix",
+    "encoding-version": "0.1.0",
+    "shape": "[31240 22050]"
+  },
+  "X_sample": {
+    "min": 3.049469232559204,
+    "max": 10.972515106201172,
+    "fraction_noninteger": 1.0
+  }
+}

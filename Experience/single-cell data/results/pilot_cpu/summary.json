@@ -1,0 +1,53 @@
+[
+  {
+    "representation": "genes1000",
+    "device": "cpu",
+    "status": "pilot_only",
+    "seed": 0,
+    "steps": 6368,
+    "train_seconds": 30.003305558115244,
+    "generation_decode_seconds": 0.15106263384222984,
+    "nfe": 100,
+    "n_samples": 500,
+    "validation_W1": 86.45001182656848,
+    "feature_spread_ratio": 1.0456512702192433,
+    "negative_fraction": 0.139108,
+    "last_loss": 1.7333049774169922,
+    "selection": "none",
+    "note": "CPU plumbing/validation pilot, not GPU benchmark or final test; no clipping"
+  },
+  {
+    "representation": "pca50",
+    "device": "cpu",
+    "status": "pilot_only",
+    "seed": 0,
+    "steps": 20204,
+    "train_seconds": 30.000092320144176,
+    "generation_decode_seconds": 0.03766855597496033,
+    "nfe": 100,
+    "n_samples": 500,
+    "validation_W1": 62.10285541355745,
+    "feature_spread_ratio": 0.512161122478485,
+    "negative_fraction": 0.017644,
+    "last_loss": 1.395451307296753,
+    "selection": "none",
+    "note": "CPU plumbing/validation pilot, not GPU benchmark or final test; no clipping"
+  },
+  {
+    "representation": "pca100",
+    "device": "cpu",
+    "status": "pilot_only",
+    "seed": 0,
+    "steps": 17072,
+    "train_seconds": 30.000744896009564,
+    "generation_decode_seconds": 0.05478406138718128,
+    "nfe": 100,
+    "n_samples": 500,
+    "validation_W1": 63.78226370170043,
+    "feature_spread_ratio": 0.5571515562055261,
+    "negative_fraction": 0.027296,
+    "last_loss": 1.558038592338562,
+    "selection": "none",
+    "note": "CPU plumbing/validation pilot, not GPU benchmark or final test; no clipping"
+  }
+]
