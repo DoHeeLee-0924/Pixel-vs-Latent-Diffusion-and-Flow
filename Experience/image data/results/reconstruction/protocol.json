@@ -1,0 +1,13 @@
+{
+  "date": "2026-10-29",
+  "scope": "20 existing image representations; frozen round-trip only; same representation shared by diffusion/flow",
+  "n_per_dataset": 1500,
+  "repeats": 3,
+  "n_per_class_per_repeat": 50,
+  "reference": "existing interior_diversity_20261027 calibration_indices, test split; model selection/training not performed",
+  "feature": "frozen ResNet9 512-D L2-normalized; within true-class mean pairwise Euclidean distance",
+  "ratio": "reconstructed/original same 50 images per class, then mean classes; not selected/random ratio",
+  "pixel_metrics": "uint8 decoded image, [0,1] MSE and PSNR; native28 crop for MNIST/Fashion,32 for CIFAR",
+  "warning": "shared classifier metric not independent biological/semantic validity; repeats are image subsets not training seeds",
+  "UMAP": "cached reducer transform, existing learned decoder; no inverse_transform or refit"
+}

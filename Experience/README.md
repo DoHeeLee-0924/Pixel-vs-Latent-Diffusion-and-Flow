@@ -7,3 +7,5 @@
 - [Single-cell 상세 실험 설계](single-cell%20data/실험설계.md)
 
 Single-cell 데이터 준비를 완료하고 파일럿 실행을 시작했다. 자세한 상태는 [진행상황](single-cell%20data/진행상황.md)을 참고한다.
+
+- [이미지 압축·복원 진단: MNIST·Fashion·CIFAR](image%20data/README.md)

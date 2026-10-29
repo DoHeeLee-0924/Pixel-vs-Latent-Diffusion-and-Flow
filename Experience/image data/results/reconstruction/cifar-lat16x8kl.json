@@ -1,0 +1,456 @@
+{
+  "dataset": "cifar",
+  "tag": "cifar-lat16x8kl",
+  "space_cfg": {
+    "space": "latent",
+    "shape": [
+      16,
+      8,
+      8
+    ],
+    "z_ch": 16,
+    "z_hw": 8,
+    "downsamples": 2,
+    "compression": 3.0,
+    "x_clip": 4.1,
+    "latent_scale": 1.0,
+    "ae_seconds": 362.6,
+    "recon_ceiling": null
+  },
+  "kl": 1e-06,
+  "artifacts": [
+    {
+      "path": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/ae_cifar_z16x8_w128_kl.pt",
+      "sha256": "e83e7aecb46d5a06aefc24026d75153fda446247e0149e8c67317725e0996ad4"
+    }
+  ],
+  "roundtrip_seconds_not_benchmark": 0.17022436670958996,
+  "summary": {
+    "spread_ratio": {
+      "mean": 1.0318201288431428,
+      "sd_across_subsets": 0.009967625605119013
+    },
+    "feature_W1": {
+      "mean": 0.11147864312683635,
+      "sd_across_subsets": 0.0008532095344461801
+    },
+    "pixel_mse": {
+      "mean": 0.0002011290829648853,
+      "sd_across_subsets": 2.6477603490453467e-06
+    },
+    "psnr_db": {
+      "mean": 37.10464596707241,
+      "sd_across_subsets": 0.06766168667673707
+    },
+    "original_accuracy": {
+      "mean": 0.9420000000000001,
+      "sd_across_subsets": 0.010583005244258351
+    },
+    "reconstruction_accuracy": {
+      "mean": 0.9273333333333335,
+      "sd_across_subsets": 0.01858314648635511
+    },
+    "prediction_agreement": {
+      "mean": 0.968,
+      "sd_across_subsets": 0.009165151389911785
+    }
+  },
+  "repeats": [
+    {
+      "repeat": 0,
+      "spread_ratio": 1.0327709611964537,
+      "feature_W1": 0.11049987538032172,
+      "pixel_mse": 0.00019810846989939767,
+      "psnr_db": 37.182774846852496,
+      "original_accuracy": 0.954,
+      "reconstruction_accuracy": 0.9480000000000001,
+      "prediction_agreement": 0.9760000000000002,
+      "classes": [
+        {
+          "class": 0,
+          "spread_ratio": 1.0545575621471779,
+          "original_pair_distance": 0.39741596075064695,
+          "reconstructed_pair_distance": 0.4190980067275808,
+          "feature_W1": 0.08823131276352897,
+          "pixel_mse": 0.00015954360502370879,
+          "psnr_db": 37.9712059892002,
+          "original_accuracy": 0.96,
+          "reconstruction_accuracy": 0.94,
+          "prediction_agreement": 0.98
+        },
+        {
+          "class": 1,
+          "spread_ratio": 1.0526941113727428,
+          "original_pair_distance": 0.3714948815872342,
+          "reconstructed_pair_distance": 0.3910704742519958,
+          "feature_W1": 0.09933386752160361,
+          "pixel_mse": 0.000319485193995899,
+          "psnr_db": 34.95549263686725,
+          "original_accuracy": 0.98,
+          "reconstruction_accuracy": 0.98,
+          "prediction_agreement": 1.0
+        },
+        {
+          "class": 2,
+          "spread_ratio": 1.056401923827974,
+          "original_pair_distance": 0.47146449346998126,
+          "reconstructed_pair_distance": 0.49805599791826954,
+          "feature_W1": 0.13272738411673968,
+          "pixel_mse": 0.00016589082324106112,
+          "psnr_db": 37.80177637640495,
+          "original_accuracy": 0.98,
+          "reconstruction_accuracy": 0.96,
+          "prediction_agreement": 0.98
+        },
+        {
+          "class": 3,
+          "spread_ratio": 1.0219469206311438,
+          "original_pair_distance": 0.4862151574817817,
+          "reconstructed_pair_distance": 0.4968860829526934,
+          "feature_W1": 0.12735543374704933,
+          "pixel_mse": 0.00014672812139561705,
+          "psnr_db": 38.3348664282667,
+          "original_accuracy": 0.94,
+          "reconstruction_accuracy": 0.92,
+          "prediction_agreement": 0.98
+        },
+        {
+          "class": 4,
+          "spread_ratio": 1.0535885004583032,
+          "original_pair_distance": 0.4660105792668811,
+          "reconstructed_pair_distance": 0.4909833874074985,
+          "feature_W1": 0.1410453868354406,
+          "pixel_mse": 0.0001653797017172882,
+          "psnr_db": 37.8151779570937,
+          "original_accuracy": 0.96,
+          "reconstruction_accuracy": 0.94,
+          "prediction_agreement": 0.98
+        },
+        {
+          "class": 5,
+          "spread_ratio": 0.9708308881034244,
+          "original_pair_distance": 0.46176600933437095,
+          "reconstructed_pair_distance": 0.4482967049380615,
+          "feature_W1": 0.11370253983806126,
+          "pixel_mse": 0.00018316602989234908,
+          "psnr_db": 37.37155067776639,
+          "original_accuracy": 0.92,
+          "reconstruction_accuracy": 0.96,
+          "prediction_agreement": 0.96
+        },
+        {
+          "class": 6,
+          "spread_ratio": 1.0899793259493653,
+          "original_pair_distance": 0.3717051038480976,
+          "reconstructed_pair_distance": 0.4051508785442882,
+          "feature_W1": 0.13509825550215654,
+          "pixel_mse": 0.00026230866733948483,
+          "psnr_db": 35.811873589882914,
+          "original_accuracy": 0.94,
+          "reconstruction_accuracy": 0.96,
+          "prediction_agreement": 0.96
+        },
+        {
+          "class": 7,
+          "spread_ratio": 0.9924670921963168,
+          "original_pair_distance": 0.42233463035284147,
+          "reconstructed_pair_distance": 0.4191532225200909,
+          "feature_W1": 0.09318057477375655,
+          "pixel_mse": 0.00018556875160194797,
+          "psnr_db": 37.31495153922148,
+          "original_accuracy": 0.96,
+          "reconstruction_accuracy": 0.96,
+          "prediction_agreement": 1.0
+        },
+        {
+          "class": 8,
+          "spread_ratio": 1.0346118045814887,
+          "original_pair_distance": 0.4206531605239341,
+          "reconstructed_pair_distance": 0.43521272551257406,
+          "feature_W1": 0.08916979569320253,
+          "pixel_mse": 0.00014425921921056004,
+          "psnr_db": 38.4085642271758,
+          "original_accuracy": 0.94,
+          "reconstruction_accuracy": 0.9,
+          "prediction_agreement": 0.96
+        },
+        {
+          "class": 9,
+          "spread_ratio": 1.0006314826965992,
+          "original_pair_distance": 0.4208018842111847,
+          "reconstructed_pair_distance": 0.4210676133197604,
+          "feature_W1": 0.08515420301167817,
+          "pixel_mse": 0.0002487545855760605,
+          "psnr_db": 36.042289046645536,
+          "original_accuracy": 0.96,
+          "reconstruction_accuracy": 0.96,
+          "prediction_agreement": 0.96
+        }
+      ]
+    },
+    {
+      "repeat": 1,
+      "spread_ratio": 1.0412782668431526,
+      "feature_W1": 0.11187067822785243,
+      "pixel_mse": 0.00020304872725233886,
+      "psnr_db": 37.065693116484354,
+      "original_accuracy": 0.9339999999999999,
+      "reconstruction_accuracy": 0.9120000000000001,
+      "prediction_agreement": 0.97,
+      "classes": [
+        {
+          "class": 0,
+          "spread_ratio": 1.0392773210378892,
+          "original_pair_distance": 0.4096514693950124,
+          "reconstructed_pair_distance": 0.42574148167208337,
+          "feature_W1": 0.10123497594513696,
+          "pixel_mse": 0.0001486659778290401,
+          "psnr_db": 38.27788408288282,
+          "original_accuracy": 1.0,
+          "reconstruction_accuracy": 0.98,
+          "prediction_agreement": 0.98
+        },
+        {
+          "class": 1,
+          "spread_ratio": 1.0777852444379543,
+          "original_pair_distance": 0.3547031180317082,
+          "reconstructed_pair_distance": 0.3822937867707092,
+          "feature_W1": 0.105435819619138,
+          "pixel_mse": 0.0002904478846277073,
+          "psnr_db": 35.36931782203278,
+          "original_accuracy": 1.0,
+          "reconstruction_accuracy": 0.98,
+          "prediction_agreement": 0.98
+        },
+        {
+          "class": 2,
+          "spread_ratio": 1.0866018702445734,
+          "original_pair_distance": 0.5490580987314934,
+          "reconstructed_pair_distance": 0.5966075569545704,
+          "feature_W1": 0.16634258188351253,
+          "pixel_mse": 0.00016821274669998718,
+          "psnr_db": 37.74141097647994,
+          "original_accuracy": 0.84,
+          "reconstruction_accuracy": 0.78,
+          "prediction_agreement": 0.88
+        },
+        {
+          "class": 3,
+          "spread_ratio": 1.01105959238779,
+          "original_pair_distance": 0.535004272572856,
+          "reconstructed_pair_distance": 0.5409212017532379,
+          "feature_W1": 0.1216692717753791,
+          "pixel_mse": 0.0002041807838331411,
+          "psnr_db": 36.89985133296752,
+          "original_accuracy": 0.86,
+          "reconstruction_accuracy": 0.82,
+          "prediction_agreement": 0.96
+        },
+        {
+          "class": 4,
+          "spread_ratio": 1.0299369389105377,
+          "original_pair_distance": 0.47116297051212297,
+          "reconstructed_pair_distance": 0.48526814757725184,
+          "feature_W1": 0.13715632066626984,
+          "pixel_mse": 0.00019415228918364728,
+          "psnr_db": 37.11857484469131,
+          "original_accuracy": 0.92,
+          "reconstruction_accuracy": 0.92,
+          "prediction_agreement": 0.98
+        },
+        {
+          "class": 5,
+          "spread_ratio": 0.9970551117969537,
+          "original_pair_distance": 0.474599448097093,
+          "reconstructed_pair_distance": 0.47320180578121956,
+          "feature_W1": 0.09480297795687358,
+          "pixel_mse": 0.00015727935169165705,
+          "psnr_db": 38.03328289677989,
+          "original_accuracy": 0.86,
+          "reconstruction_accuracy": 0.86,
+          "prediction_agreement": 1.0
+        },
+        {
+          "class": 6,
+          "spread_ratio": 1.119676635648248,
+          "original_pair_distance": 0.3697608610520456,
+          "reconstructed_pair_distance": 0.41401259689715364,
+          "feature_W1": 0.1303431243054997,
+          "pixel_mse": 0.00026232368560169165,
+          "psnr_db": 35.81162494534662,
+          "original_accuracy": 0.98,
+          "reconstruction_accuracy": 0.92,
+          "prediction_agreement": 0.94
+        },
+        {
+          "class": 7,
+          "spread_ratio": 1.0095522398867933,
+          "original_pair_distance": 0.44601966991792563,
+          "reconstructed_pair_distance": 0.45028015679921,
+          "feature_W1": 0.0885728676523621,
+          "pixel_mse": 0.00016259501553889528,
+          "psnr_db": 37.88892772131454,
+          "original_accuracy": 0.94,
+          "reconstruction_accuracy": 0.94,
+          "prediction_agreement": 1.0
+        },
+        {
+          "class": 8,
+          "spread_ratio": 1.0687609776185838,
+          "original_pair_distance": 0.35763535307534544,
+          "reconstructed_pair_distance": 0.3822267095837736,
+          "feature_W1": 0.08607082198477309,
+          "pixel_mse": 0.00015440655837498397,
+          "psnr_db": 38.11334257072981,
+          "original_accuracy": 0.98,
+          "reconstruction_accuracy": 0.96,
+          "prediction_agreement": 0.98
+        },
+        {
+          "class": 9,
+          "spread_ratio": 0.9730767364622006,
+          "original_pair_distance": 0.3795775824069071,
+          "reconstructed_pair_distance": 0.36935811512272515,
+          "feature_W1": 0.08707802048957952,
+          "pixel_mse": 0.00028822297914263745,
+          "psnr_db": 35.4027139716183,
+          "original_accuracy": 0.96,
+          "reconstruction_accuracy": 0.96,
+          "prediction_agreement": 1.0
+        }
+      ]
+    },
+    {
+      "repeat": 2,
+      "spread_ratio": 1.0214111584898218,
+      "feature_W1": 0.11206537577233489,
+      "pixel_mse": 0.00020223005174291935,
+      "psnr_db": 37.06546993788037,
+      "original_accuracy": 0.9380000000000001,
+      "reconstruction_accuracy": 0.922,
+      "prediction_agreement": 0.958,
+      "classes": [
+        {
+          "class": 0,
+          "spread_ratio": 1.0168364275593709,
+          "original_pair_distance": 0.3956926291910026,
+          "reconstructed_pair_distance": 0.40235467947815395,
+          "feature_W1": 0.08867223507076677,
+          "pixel_mse": 0.00016971587450339613,
+          "psnr_db": 37.70277533717738,
+          "original_accuracy": 0.98,
+          "reconstruction_accuracy": 0.96,
+          "prediction_agreement": 0.96
+        },
+        {
+          "class": 1,
+          "spread_ratio": 1.016638598008557,
+          "original_pair_distance": 0.371215509524205,
+          "reconstructed_pair_distance": 0.37739201516171994,
+          "feature_W1": 0.09546622070184936,
+          "pixel_mse": 0.000287993800461361,
+          "psnr_db": 35.406168610407704,
+          "original_accuracy": 0.98,
+          "reconstruction_accuracy": 0.98,
+          "prediction_agreement": 1.0
+        },
+        {
+          "class": 2,
+          "spread_ratio": 1.0485439781738355,
+          "original_pair_distance": 0.4976042233374942,
+          "reconstructed_pair_distance": 0.5217599118943979,
+          "feature_W1": 0.13807267769397527,
+          "pixel_mse": 0.00021755404571959503,
+          "psnr_db": 36.62432835987177,
+          "original_accuracy": 0.92,
+          "reconstruction_accuracy": 0.86,
+          "prediction_agreement": 0.94
+        },
+        {
+          "class": 3,
+          "spread_ratio": 1.042504590638928,
+          "original_pair_distance": 0.5177859997465936,
+          "reconstructed_pair_distance": 0.5397942817043906,
+          "feature_W1": 0.13006257906861887,
+          "pixel_mse": 0.00015459298506984492,
+          "psnr_db": 38.10810216850924,
+          "original_accuracy": 0.86,
+          "reconstruction_accuracy": 0.8,
+          "prediction_agreement": 0.88
+        },
+        {
+          "class": 4,
+          "spread_ratio": 1.0255715041693507,
+          "original_pair_distance": 0.4800206925877642,
+          "reconstructed_pair_distance": 0.49229554372964685,
+          "feature_W1": 0.13650434723578397,
+          "pixel_mse": 0.0002069730792643855,
+          "psnr_db": 36.84086139022524,
+          "original_accuracy": 0.98,
+          "reconstruction_accuracy": 0.96,
+          "prediction_agreement": 0.98
+        },
+        {
+          "class": 5,
+          "spread_ratio": 0.9969405519836605,
+          "original_pair_distance": 0.5091280714860691,
+          "reconstructed_pair_distance": 0.5075704206176983,
+          "feature_W1": 0.11524728589860857,
+          "pixel_mse": 0.0001604830473856209,
+          "psnr_db": 37.94570837500415,
+          "original_accuracy": 0.88,
+          "reconstruction_accuracy": 0.88,
+          "prediction_agreement": 0.98
+        },
+        {
+          "class": 6,
+          "spread_ratio": 1.1139790302022212,
+          "original_pair_distance": 0.36944934245940564,
+          "reconstructed_pair_distance": 0.41155882022177703,
+          "feature_W1": 0.13792310729291649,
+          "pixel_mse": 0.0002357160306933231,
+          "psnr_db": 36.27610880755664,
+          "original_accuracy": 0.94,
+          "reconstruction_accuracy": 0.92,
+          "prediction_agreement": 0.96
+        },
+        {
+          "class": 7,
+          "spread_ratio": 1.0053952861413986,
+          "original_pair_distance": 0.45405958640875754,
+          "reconstructed_pair_distance": 0.4565093678026779,
+          "feature_W1": 0.1044625940815158,
+          "pixel_mse": 0.00016962856833910035,
+          "psnr_db": 37.70501003334089,
+          "original_accuracy": 0.94,
+          "reconstruction_accuracy": 0.94,
+          "prediction_agreement": 0.96
+        },
+        {
+          "class": 8,
+          "spread_ratio": 1.012475341406922,
+          "original_pair_distance": 0.41454012215251795,
+          "reconstructed_pair_distance": 0.41971165170323776,
+          "feature_W1": 0.08589599182392652,
+          "pixel_mse": 0.00014177369681532743,
+          "psnr_db": 38.484043360611025,
+          "original_accuracy": 0.92,
+          "reconstruction_accuracy": 0.92,
+          "prediction_agreement": 0.94
+        },
+        {
+          "class": 9,
+          "spread_ratio": 0.9352262766139731,
+          "original_pair_distance": 0.3728848777936568,
+          "reconstructed_pair_distance": 0.34873173586461803,
+          "feature_W1": 0.08834671885538717,
+          "pixel_mse": 0.0002778693891772395,
+          "psnr_db": 35.56159293609967,
+          "original_accuracy": 0.98,
+          "reconstruction_accuracy": 1.0,
+          "prediction_agreement": 0.98
+        }
+      ]
+    }
+  ]
+}
