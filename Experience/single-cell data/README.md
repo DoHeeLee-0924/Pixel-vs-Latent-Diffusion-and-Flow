@@ -12,3 +12,5 @@
 실행 순서는 데이터 확인 → 분리 및 전처리 → 복원 오차 확인 → 원공간/PCA 생성 파일럿 → 시간 예산 확정 → 5개 seed 비교다. 논문과 같은 중간 시점 복원은 별도의 후속 실험으로 구분한다.
 
 - [AE·UMAP 비교 파일럿](results/nonlinear_pilot/결과요약.md)
+
+- [PCA·AE 200/400차원 복원 결과](results/reconstruction_dimensions/결과요약.md)
