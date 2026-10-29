@@ -14,3 +14,5 @@
 - [AE·UMAP 비교 파일럿](results/nonlinear_pilot/결과요약.md)
 
 - [PCA·AE 200/400차원 복원 결과](results/reconstruction_dimensions/결과요약.md)
+
+- [UMAP 200/400차원 복원 결과 및 전체 비교](results/umap_reconstruction_dimensions/결과요약.md)
