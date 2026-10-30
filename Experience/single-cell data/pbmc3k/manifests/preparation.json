@@ -1,0 +1,46 @@
+{
+  "dataset": "10x Genomics PBMC3k filtered gene-count matrix (hg19)",
+  "source": "https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc3k/pbmc3k_filtered_gene_bc_matrices.tar.gz",
+  "archive_sha256": "847d6ebd9a1ec9a768f2be7e40ca42cbfe75ebeb6d76a4c24167041699dc28b5",
+  "raw_shape_cells_by_genes": [
+    2700,
+    32738
+  ],
+  "qc": {
+    "cell_rules": "detected genes >= 200, detected genes < 2500, mitochondrial count percent < 5",
+    "gene_rule": "detected in at least 3 retained cells",
+    "cells_after_qc": 2638,
+    "genes_after_qc": 13656,
+    "median_counts_after_qc": 2213.0,
+    "median_detected_genes_after_qc": 820.0,
+    "median_pct_mito_after_qc": 2.0086194103680253
+  },
+  "preprocessing": {
+    "normalization": "library size 10000 then log1p",
+    "base_representation": "top 2000 training-cell variances in normalized log-expression",
+    "hvg_method": "plain training log-expression variance; not scanpy flavor-specific HVG",
+    "model_input_standardization": "training per-gene mean and standard deviation"
+  },
+  "split": {
+    "seed": 20261030,
+    "method": "random cell split; PBMC3k archive lacks trusted cell-type labels",
+    "counts": {
+      "train": 1847,
+      "validation": 396,
+      "test": 395
+    }
+  },
+  "pca90": {
+    "fit_split": "training only",
+    "input": "centered, non-z-scored normalized log-expression of selected genes",
+    "n_components": 881,
+    "cumulative_explained_variance": 0.9001872539520264,
+    "fit_transform_seconds": 0.8659790270030499
+  },
+  "total_preparation_seconds": 3.589391252025962,
+  "limitations": [
+    "The public PBMC3k archive does not include authoritative cell-type labels.",
+    "KMeans/UMAP clusters are visual descriptions and are not used as biological ground truth.",
+    "This is a random cell split, not a donor-level generalization test."
+  ]
+}

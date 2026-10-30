@@ -1,0 +1,48 @@
+{
+  "scope": "Validation-only PCA reconstruction control. No generated samples and no final-test evaluation.",
+  "n_validation_cells": 198,
+  "reference_selection_seed": 20261030,
+  "pca90_dimension": 881,
+  "rows": [
+    {
+      "representation": "pca50",
+      "dimension": 50,
+      "explained_variance_fraction": null,
+      "paired_reconstruction_W1": 31.18665453411657,
+      "independent_reference_reconstruction_W1": 33.07757707208504,
+      "reconstruction_mse": 0.48937538266181946,
+      "feature_spread_ratio": 0.39220647408470233
+    },
+    {
+      "representation": "pca200",
+      "dimension": 200,
+      "explained_variance_fraction": null,
+      "paired_reconstruction_W1": 29.47157248808601,
+      "independent_reference_reconstruction_W1": 34.397567595920336,
+      "reconstruction_mse": 0.43693268299102783,
+      "feature_spread_ratio": 0.5000292406194945
+    },
+    {
+      "representation": "pca400",
+      "dimension": 400,
+      "explained_variance_fraction": null,
+      "paired_reconstruction_W1": 27.356988003641135,
+      "independent_reference_reconstruction_W1": 35.941173249185915,
+      "reconstruction_mse": 0.3764372169971466,
+      "feature_spread_ratio": 0.5967043515356557
+    },
+    {
+      "representation": "pca881",
+      "dimension": 881,
+      "explained_variance_fraction": 0.9,
+      "paired_reconstruction_W1": 22.348957543807057,
+      "independent_reference_reconstruction_W1": 38.979507390771644,
+      "reconstruction_mse": 0.2513503432273865,
+      "feature_spread_ratio": 0.7559394209837572
+    }
+  ],
+  "notes": [
+    "Paired reconstruction is easier than generating a new cell; its W1 is not a generator score.",
+    "Feature spread is mean pairwise distance in the normalized log-expression HVG space, not biological diversity by itself."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "purpose": "Qualitative common-map overlay for the CPU pilot only.",
+  "fit": "UMAP fit only on real training cells from first 50 training PCA coordinates.",
+  "panels": [
+    {
+      "model": "diffusion",
+      "representation": "genes2000",
+      "n_generated": 150
+    },
+    {
+      "model": "diffusion",
+      "representation": "pca90",
+      "n_generated": 150
+    },
+    {
+      "model": "flow",
+      "representation": "genes2000",
+      "n_generated": 150
+    },
+    {
+      "model": "flow",
+      "representation": "pca90",
+      "n_generated": 150
+    }
+  ],
+  "warning": "2-D UMAP point density and distance are not primary quality metrics. Samples are clipped to the valid non-negative log-expression support; raw invalid fractions remain in output_constraint.json."
+}

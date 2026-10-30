@@ -1,0 +1,18 @@
+{
+  "purpose": "One fixed UMAP map for real PBMC3k cells; future reconstruction/generation panels transform into this map.",
+  "fit": {
+    "split": "train only",
+    "n_train": 1847,
+    "input": "first 50 PCs fitted from training normalized log-expression",
+    "n_neighbors": 30,
+    "min_dist": 0.3,
+    "random_state": 0
+  },
+  "visual_cluster": {
+    "method": "KMeans",
+    "n_clusters": 8,
+    "fit_split": "train only",
+    "warning": "Clusters are not supplied cell-type labels and must not be reported as accuracy."
+  },
+  "output": "PBMC3k_실제_공통UMAP.png"
+}

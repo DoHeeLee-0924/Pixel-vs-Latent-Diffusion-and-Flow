@@ -1,0 +1,8 @@
+data/
+checkpoints/
+__pycache__/
+results/*.npz
+results/**/*.npz
+results/*.pt
+results/**/*.pt
+results/*.joblib

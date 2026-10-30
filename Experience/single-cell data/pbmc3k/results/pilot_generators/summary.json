@@ -1,0 +1,103 @@
+{
+  "scope": "CPU validation pilot. It sets no final hyperparameter, equal-time budget, or conclusion.",
+  "hardware": {
+    "device": "cpu",
+    "torch_threads": 4
+  },
+  "model": "unconditional MLP, hidden 256 x 2, AdamW lr=1e-3, batch=128",
+  "reference": {
+    "split": "validation",
+    "n": 150,
+    "selection_seed": 20261030
+  },
+  "rows": [
+    {
+      "status": "validation_pilot_only",
+      "model": "diffusion",
+      "representation": "genes2000",
+      "input_dimension": 2000,
+      "pca90_dimension": 881,
+      "training_seed": 0,
+      "generation_seed": 0,
+      "n_samples": 150,
+      "validation_W1": 74.63903268705333,
+      "independent_real_W1": 44.92763334684961,
+      "feature_spread_ratio": 1.9647651653850298,
+      "negative_log_expression_fraction": 0.3723766666666667,
+      "steps": 5970,
+      "train_seconds": 20.001371143385768,
+      "generation_seconds": 0.14823940955102444,
+      "last_loss": 0.9200554490089417,
+      "parameter_count": 1092304,
+      "nfe": 100
+    },
+    {
+      "status": "validation_pilot_only",
+      "model": "diffusion",
+      "representation": "pca90",
+      "input_dimension": 881,
+      "pca90_dimension": 881,
+      "training_seed": 0,
+      "generation_seed": 0,
+      "n_samples": 150,
+      "validation_W1": 65.45151832498435,
+      "independent_real_W1": 44.92763334684961,
+      "feature_spread_ratio": 1.733895627160806,
+      "negative_log_expression_fraction": 0.35383333333333333,
+      "steps": 9757,
+      "train_seconds": 20.001568192616105,
+      "generation_seconds": 0.08057993277907372,
+      "last_loss": 0.8855278491973877,
+      "parameter_count": 518257,
+      "nfe": 100
+    },
+    {
+      "status": "validation_pilot_only",
+      "model": "flow",
+      "representation": "genes2000",
+      "input_dimension": 2000,
+      "pca90_dimension": 881,
+      "training_seed": 0,
+      "generation_seed": 0,
+      "n_samples": 150,
+      "validation_W1": 47.60277535402143,
+      "independent_real_W1": 44.92763334684961,
+      "feature_spread_ratio": 1.054365779093832,
+      "output_policy": "raw",
+      "raw_negative_log_expression_fraction": 0.29155333333333333,
+      "negative_log_expression_fraction_after_policy": 0.29155333333333333,
+      "zero_fraction_after_policy": 0.0,
+      "steps": 6081,
+      "train_seconds": 20.001117013394833,
+      "generation_seconds": 0.06328357569873333,
+      "last_loss": 1.7898991107940674,
+      "parameter_count": 1092304,
+      "nfe": 100
+    },
+    {
+      "status": "validation_pilot_only",
+      "model": "flow",
+      "representation": "pca90",
+      "input_dimension": 881,
+      "pca90_dimension": 881,
+      "training_seed": 0,
+      "generation_seed": 0,
+      "n_samples": 150,
+      "validation_W1": 44.4037892446931,
+      "independent_real_W1": 44.92763334684961,
+      "feature_spread_ratio": 0.9468754361930232,
+      "negative_log_expression_fraction": 0.26833666666666667,
+      "steps": 8648,
+      "train_seconds": 20.000685784965754,
+      "generation_seconds": 0.04002753831446171,
+      "last_loss": 1.8790725469589233,
+      "parameter_count": 518257,
+      "nfe": 100
+    }
+  ],
+  "limitations": [
+    "No labels/conditions are used; KMeans visual clusters are not generation labels.",
+    "The test split is unused.",
+    "CPU elapsed time is an implementation check, not the final GPU timing comparison."
+  ]
+}

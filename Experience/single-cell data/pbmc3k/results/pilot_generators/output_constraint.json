@@ -1,0 +1,62 @@
+{
+  "scope": "Validation-only postprocessing check on frozen pilot samples.",
+  "decision": "Use clip-to-zero for all subsequent expression-space evaluation and count its elapsed time. This is fixed by the non-negative support of log1p expression, not chosen for the smallest W1.",
+  "rows": [
+    {
+      "model": "diffusion",
+      "representation": "genes2000",
+      "policy": "clip decoded normalized log-expression to [0, +infinity)",
+      "n_samples": 150,
+      "raw_negative_fraction": 0.3723766666666667,
+      "clip_changed_fraction": 0.3723766666666667,
+      "postprocess_seconds": 0.0,
+      "validation_W1_after_clip": 60.30293016892991,
+      "independent_real_W1": 44.92763334684961,
+      "feature_spread_ratio_after_clip": 1.4009813943541,
+      "zero_fraction_after_clip": 0.3723766666666667
+    },
+    {
+      "model": "diffusion",
+      "representation": "pca90",
+      "policy": "clip decoded normalized log-expression to [0, +infinity)",
+      "n_samples": 150,
+      "raw_negative_fraction": 0.35383333333333333,
+      "clip_changed_fraction": 0.35383333333333333,
+      "postprocess_seconds": 0.0,
+      "validation_W1_after_clip": 54.05383762595376,
+      "independent_real_W1": 44.92763334684961,
+      "feature_spread_ratio_after_clip": 1.2675354018132596,
+      "zero_fraction_after_clip": 0.35383333333333333
+    },
+    {
+      "model": "flow",
+      "representation": "genes2000",
+      "policy": "clip decoded normalized log-expression to [0, +infinity)",
+      "n_samples": 150,
+      "raw_negative_fraction": 0.29155333333333333,
+      "clip_changed_fraction": 0.29155333333333333,
+      "postprocess_seconds": 0.0,
+      "validation_W1_after_clip": 43.02986148627813,
+      "independent_real_W1": 44.92763334684961,
+      "feature_spread_ratio_after_clip": 0.8379388228999849,
+      "zero_fraction_after_clip": 0.29155333333333333
+    },
+    {
+      "model": "flow",
+      "representation": "pca90",
+      "policy": "clip decoded normalized log-expression to [0, +infinity)",
+      "n_samples": 150,
+      "raw_negative_fraction": 0.26833666666666667,
+      "clip_changed_fraction": 0.26833666666666667,
+      "postprocess_seconds": 0.0,
+      "validation_W1_after_clip": 40.916811566898375,
+      "independent_real_W1": 44.92763334684961,
+      "feature_spread_ratio_after_clip": 0.7692617588593932,
+      "zero_fraction_after_clip": 0.26833666666666667
+    }
+  ],
+  "limitations": [
+    "Clipping can create an artificial zero mass and cannot replace a distribution with appropriate support.",
+    "Future generator comparisons must report both invalid raw fraction and postprocessed evaluation metrics."
+  ]
+}
