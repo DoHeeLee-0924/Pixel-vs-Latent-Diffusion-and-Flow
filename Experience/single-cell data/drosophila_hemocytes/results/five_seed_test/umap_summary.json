@@ -1,0 +1,7 @@
+{
+  "figure": "혈구_조건부생성_공통UMAP_5seed_test.png",
+  "evaluation_split": "test",
+  "seeds_per_panel": 5,
+  "fit": "UMAP fit on training real cells only, using first 50 PCs from training-fitted PCA",
+  "warning": "The official portal Harmony t-SNE is not used here. UMAP is visual evidence only; W1/coverage/counts remain primary metrics."
+}

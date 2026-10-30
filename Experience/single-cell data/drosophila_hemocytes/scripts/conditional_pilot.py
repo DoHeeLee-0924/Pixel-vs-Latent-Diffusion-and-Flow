@@ -1,7 +1,8 @@
-"""Conditional Flow/DDPM pilot using official cluster × condition labels.
+"""Conditional Flow/DDPM runs using official cluster × condition labels.
 
 Run ``--mode evaluator`` once, then run one model/representation condition per
-process. All results are validation-only and are not final test metrics.
+process.  The evaluator is selected on validation data; ``--split test`` uses
+only a held-out test subset for generator metrics.
 """
 import argparse
 import json
@@ -54,7 +55,7 @@ def macro_recall(true: np.ndarray, predicted: np.ndarray) -> float:
     return float(np.mean([np.mean(predicted[true == label] == label) for label in np.unique(true)]))
 
 
-def train_evaluator(data: np.lib.npyio.NpzFile, epochs: int) -> dict:
+def train_evaluator(data: np.lib.npyio.NpzFile, epochs: int, out: Path) -> dict:
     torch.manual_seed(0)
     torch.set_num_threads(4)
     x = (data["x"] - data["feature_mean"]) / data["feature_scale"]
@@ -87,8 +88,8 @@ def train_evaluator(data: np.lib.npyio.NpzFile, epochs: int) -> dict:
     CHECKPOINT.parent.mkdir(parents=True, exist_ok=True)
     torch.save({"state": best_state, "dim": x.shape[1], "classes": len(data["class_condition_names"]), "best_epoch": best_epoch}, CHECKPOINT)
     result = {"scope": "train/validation evaluator only; test split unused", "best_epoch": best_epoch, "fit_seconds": time.perf_counter() - started, "validation_joint_accuracy": history[best_epoch - 1]["validation_joint_accuracy"], "validation_joint_macro_recall": best, "n_joint_labels": int(len(data["class_condition_names"])), "history": history}
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "evaluator.json").write_text(json.dumps(result, indent=2, ensure_ascii=False))
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "evaluator.json").write_text(json.dumps(result, indent=2, ensure_ascii=False))
     return result
 
 
@@ -110,10 +111,19 @@ def decode(samples: np.ndarray, representation: str, data: np.lib.npyio.NpzFile)
     return result, np.maximum(result, 0)
 
 
-def run_condition(data: np.lib.npyio.NpzFile, model_name: str, representation: str, seconds: float, samples_count: int) -> dict:
-    torch.manual_seed(0); torch.set_num_threads(4)
+def run_condition(
+    data: np.lib.npyio.NpzFile,
+    model_name: str,
+    representation: str,
+    seconds: float,
+    samples_count: int,
+    seed: int,
+    split_name: str,
+    out: Path,
+) -> dict:
+    torch.manual_seed(seed); torch.set_num_threads(4)
     x = (data["x"] - data["feature_mean"]) / data["feature_scale"] if representation == "genes2000" else data["pcs"] / data["pca_scale"]
-    y, train, validation = data["class_condition_code"], data["train"], data["validation"]
+    y, train, evaluation = data["class_condition_code"], data["train"], data[split_name]
     classes = len(data["class_condition_names"])
     net = TimeConditionalMLP(x.shape[1], classes).cpu()
     optimiser = torch.optim.AdamW(net.parameters(), lr=1e-3, weight_decay=1e-5)
@@ -133,8 +143,11 @@ def run_condition(data: np.lib.npyio.NpzFile, model_name: str, representation: s
         if not torch.isfinite(loss): raise FloatingPointError("non-finite generator loss")
         optimiser.zero_grad(); loss.backward(); optimiser.step(); steps += 1
     train_seconds = time.perf_counter() - started
+    # The same intended labels and reference cells across all generator seeds
+    # make seed variation directly comparable.  This seed is deliberately
+    # independent from the learning seed.
     rng = np.random.default_rng(20261030)
-    reference_ids = rng.choice(validation, samples_count, replace=False)
+    reference_ids = rng.choice(evaluation, samples_count, replace=False)
     target_labels = torch.tensor(y[reference_ids], dtype=torch.long)
     net.eval(); generation_started = time.perf_counter()
     with torch.no_grad():
@@ -156,27 +169,31 @@ def run_condition(data: np.lib.npyio.NpzFile, model_name: str, representation: s
     observed_cluster, observed_condition = np.char.partition(observed, "|")[:, 0], np.char.partition(observed, "|")[:, 2]
     reference = data["x"][reference_ids]
     row = {
-        "scope": "validation-only single-seed CPU pilot", "model": model_name, "representation": representation, "input_dimension": int(x.shape[1]), "n_joint_labels": int(classes), "n_samples": int(samples_count), "train_seconds": train_seconds, "generation_decode_seconds": generation_seconds, "steps": steps, "nfe": 100, "parameter_count": int(sum(item.numel() for item in net.parameters())),
+        "scope": f"{split_name}-only CPU run; learning seed {seed}", "learning_seed": int(seed), "model": model_name, "representation": representation, "input_dimension": int(x.shape[1]), "n_joint_labels": int(classes), "n_samples": int(samples_count), "train_seconds": train_seconds, "generation_decode_seconds": generation_seconds, "steps": steps, "nfe": 100, "parameter_count": int(sum(item.numel() for item in net.parameters())),
         "W1": metric_w1(reference, raw), "feature_spread_ratio": spread(raw) / spread(reference),
         "joint_label_agreement": float(np.mean(wanted == observed)), "cluster_agreement": float(np.mean(wanted_cluster == observed_cluster)), "condition_agreement": float(np.mean(wanted_condition == observed_condition)),
         "raw_negative_fraction": float((unconstrained < 0).mean()), "zero_fraction_after_clip": float((raw == 0).mean()), "last_loss": float(loss.detach()),
     }
-    OUT.mkdir(parents=True, exist_ok=True)
-    np.savez_compressed(OUT / f"{model_name}_{representation}_samples.npz", samples=raw, intended=target_labels.numpy(), predicted=predicted, reference_ids=reference_ids)
+    out.mkdir(parents=True, exist_ok=True)
+    np.savez_compressed(out / f"{model_name}_{representation}_seed{seed}_samples.npz", samples=raw, intended=target_labels.numpy(), predicted=predicted, reference_ids=reference_ids)
     return row
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(); parser.add_argument("--mode", choices=("evaluator", "pilot"), required=True)
     parser.add_argument("--model", choices=("flow", "diffusion")); parser.add_argument("--representation", choices=("genes2000", "pca90")); parser.add_argument("--seconds", type=float, default=20); parser.add_argument("--samples", type=int, default=500); parser.add_argument("--epochs", type=int, default=30)
+    parser.add_argument("--seed", type=int, default=0); parser.add_argument("--split", choices=("validation", "test"), default="validation")
+    parser.add_argument("--out", type=Path, default=OUT)
     args = parser.parse_args(); data = np.load(ROOT / "data" / "prepared_drosophila_hemocytes.npz")
-    if args.mode == "evaluator": print(json.dumps(train_evaluator(data, args.epochs), ensure_ascii=False)); return
+    if args.mode == "evaluator": print(json.dumps(train_evaluator(data, args.epochs, args.out), ensure_ascii=False)); return
     if args.model is None or args.representation is None: parser.error("--model and --representation are required for pilot")
     if not CHECKPOINT.exists(): raise FileNotFoundError("Run --mode evaluator first")
-    row = run_condition(data, args.model, args.representation, args.seconds, args.samples)
-    summary_path = OUT / "summary.json"; old = json.loads(summary_path.read_text()).get("rows", []) if summary_path.exists() else []
-    old = [item for item in old if (item["model"], item["representation"]) != (row["model"], row["representation"])] + [row]
-    summary_path.write_text(json.dumps({"evaluator": json.loads((OUT / "evaluator.json").read_text()), "rows": sorted(old, key=lambda item: (item["model"], item["representation"]))}, indent=2, ensure_ascii=False))
+    row = run_condition(data, args.model, args.representation, args.seconds, args.samples, args.seed, args.split, args.out)
+    summary_path = args.out / "summary.json"; old = json.loads(summary_path.read_text()).get("rows", []) if summary_path.exists() else []
+    old = [item for item in old if (item["model"], item["representation"], item.get("learning_seed", 0)) != (row["model"], row["representation"], row["learning_seed"])] + [row]
+    evaluator_path = args.out / "evaluator.json"
+    evaluator = json.loads(evaluator_path.read_text()) if evaluator_path.exists() else {"scope": "shared evaluator checkpoint; metadata stored in results/conditional_pilot"}
+    summary_path.write_text(json.dumps({"evaluator": evaluator, "rows": sorted(old, key=lambda item: (item["model"], item["representation"], item.get("learning_seed", 0)))}, indent=2, ensure_ascii=False))
     print(json.dumps(row, ensure_ascii=False))
 
 

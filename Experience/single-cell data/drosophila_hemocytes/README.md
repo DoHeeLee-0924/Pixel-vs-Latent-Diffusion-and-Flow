@@ -27,4 +27,13 @@
 
 `prepare_drosophila.py`가 GEO count matrix와 포털 주석을 세포 ID로 정확히 결합한다. 원자료·중간 배열은 Git에서 제외하고, 출처 해시·분리·결과 요약·그림·코드만 기록한다.
 
+원공간과 PCA90의 고정 20초 예산 5-seed test 비교를 완료했다. PCA90은 두 모델의 W1과 생성·복원 시간을 낮췄지만, Flow의 실제 대비 퍼짐은 88.9%에서 79.6%로 낮아졌다. 전체 수치와 해석은 [5-seed 결과 요약](results/five_seed_test/결과요약.md), 실제·생성 분포의 공통 지도는 [test UMAP](results/five_seed_test/혈구_조건부생성_공통UMAP_5seed_test.png)에 있다.
+
+동일 실행은 아래처럼 재현한다. `SC_PY`에는 NumPy·PyTorch·UMAP이 설치된 Python 경로를 둔다.
+
+```bash
+SC_PY=/home/ldh3122/anaconda3/envs/이도희/bin/python \
+  bash scripts/run_five_seed_test.sh
+```
+
 출처: [포털 프로젝트 26](https://www.flyrnai.org/tools/rna_seq_base/web/showProject/26/plot_coord=0/sample_id=all), [GEO GSE146596](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE146596), [원 논문](https://elifesciences.org/articles/54818).
