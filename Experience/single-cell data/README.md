@@ -16,3 +16,4 @@
 - [PCA·AE 200/400차원 복원 결과](results/reconstruction_dimensions/결과요약.md)
 
 - [UMAP 200/400차원 복원 결과 및 전체 비교](results/umap_reconstruction_dimensions/결과요약.md)
+- [실제·PCA400·AE400 공통 UMAP 시각화](results/common_umap_visualization/결과요약.md)

@@ -1,0 +1,42 @@
+{
+  "purpose": "Train-fitted common 2-D UMAP visualization of real and reconstructed validation cells",
+  "scope": "Descriptive visualization only; 2-D UMAP distances are not primary quality metrics",
+  "fit": {
+    "fit_split": "training only",
+    "n_fit": 5000,
+    "input": "first 50 PCs from PCA fitted on the training split",
+    "n_neighbors": 30,
+    "min_dist": 0.3,
+    "random_state": 0
+  },
+  "plotted": {
+    "n_validation_cells": 500,
+    "cell_types": [
+      "EryP",
+      "HSC",
+      "MasP",
+      "MkP",
+      "MoP",
+      "NeuP"
+    ],
+    "days": [
+      "2",
+      "3",
+      "4",
+      "7"
+    ]
+  },
+  "median_point_displacement_in_2d": {
+    "pca": 0.1853298842906952,
+    "ae": 0.1896166205406189
+  },
+  "mean_point_displacement_in_2d": {
+    "pca": 0.21671074628829956,
+    "ae": 0.2169167548418045
+  },
+  "interpretation": [
+    "Small 2-D displacement means that transform placed a reconstruction close to its original under this particular UMAP map; it is not a proof of biological equivalence.",
+    "The same mapper is used for every panel. Separate UMAP fits would not provide coordinate-wise comparable plots.",
+    "The map is fitted on real training cells, so test/validation labels do not influence UMAP fitting."
+  ]
+}
