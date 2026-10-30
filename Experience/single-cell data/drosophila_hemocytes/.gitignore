@@ -1,0 +1,7 @@
+data/
+__pycache__/
+checkpoints/
+results/*.npz
+results/**/*.npz
+results/*.pt
+results/**/*.pt

@@ -1,0 +1,6 @@
+{
+  "figure": "공식포털_tSNE_군집_조건.png",
+  "source": "FlyRNAi project 26 public API",
+  "n_cells": 19458,
+  "warning": "This Harmony-integrated t-SNE is an official reference visualization only. It is not used as a generative latent space or a primary distance metric."
+}

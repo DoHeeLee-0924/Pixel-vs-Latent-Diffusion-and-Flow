@@ -1,0 +1,132 @@
+{
+  "dataset": "Drosophila hemocytes, FlyRNAi project 26 / GEO GSE146596",
+  "sources": {
+    "counts": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146596/suppl/GSE146596_counts.csv.gz",
+    "metadata": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE146nnn/GSE146596/suppl/GSE146596_metadata.csv.gz",
+    "portal_annotation_api": "https://www.flyrnai.org/tools/rna_seq_base/web/showProject/26/ajax_get_summary_data_vega/0/all",
+    "paper": "https://elifesciences.org/articles/54818"
+  },
+  "sha256": {
+    "GSE146596_counts.csv.gz": "1593d38515358526e1ecce400df78188e1bd5b0df2ddf6f3ce3d11c8e2c45976",
+    "GSE146596_metadata.csv.gz": "7197a27812edfd62bdeaf6b4b0faba1ff83cefe37eeb0636f208b033f811428a",
+    "project26_summary.json": "9dddfdf8919b16b615bb3c4b5807a585b515060a821b956dc25802dd9597e0e8"
+  },
+  "cells": 19458,
+  "genes_in_GEO_count_matrix": 10392,
+  "official_portal_clusters": {
+    "CC1": 154,
+    "CC2": 643,
+    "LM1": 1993,
+    "LM2": 272,
+    "PM1": 6796,
+    "PM10": 243,
+    "PM11": 148,
+    "PM12": 131,
+    "PM2": 2500,
+    "PM3": 1810,
+    "PM4": 1461,
+    "PM5": 1204,
+    "PM6": 500,
+    "PM7": 421,
+    "PM8": 630,
+    "PM9": 512,
+    "non-hemo": 40
+  },
+  "conditions": {
+    "Unwounded": 4110,
+    "Wasp infested 24 hr": 6170,
+    "Wounded": 9178
+  },
+  "cluster_by_condition": {
+    "Unwounded": {
+      "CC1": 26,
+      "CC2": 125,
+      "LM1": 311,
+      "LM2": 26,
+      "PM1": 1546,
+      "PM10": 86,
+      "PM11": 47,
+      "PM12": 0,
+      "PM2": 604,
+      "PM3": 315,
+      "PM4": 377,
+      "PM5": 288,
+      "PM6": 3,
+      "PM7": 44,
+      "PM8": 141,
+      "PM9": 171,
+      "non-hemo": 0
+    },
+    "Wasp infested 24 hr": {
+      "CC1": 36,
+      "CC2": 162,
+      "LM1": 735,
+      "LM2": 125,
+      "PM1": 1987,
+      "PM10": 21,
+      "PM11": 42,
+      "PM12": 0,
+      "PM2": 631,
+      "PM3": 731,
+      "PM4": 534,
+      "PM5": 438,
+      "PM6": 342,
+      "PM7": 183,
+      "PM8": 144,
+      "PM9": 19,
+      "non-hemo": 40
+    },
+    "Wounded": {
+      "CC1": 92,
+      "CC2": 356,
+      "LM1": 947,
+      "LM2": 121,
+      "PM1": 3263,
+      "PM10": 136,
+      "PM11": 59,
+      "PM12": 131,
+      "PM2": 1265,
+      "PM3": 764,
+      "PM4": 550,
+      "PM5": 478,
+      "PM6": 155,
+      "PM7": 194,
+      "PM8": 345,
+      "PM9": 322,
+      "non-hemo": 0
+    }
+  },
+  "split": {
+    "seed": 20261030,
+    "method": "stratified by official portal cluster × condition; strata with fewer than 7 cells are train-only",
+    "counts": {
+      "train": 13621,
+      "validation": 2918,
+      "test": 2919
+    },
+    "rare_cluster_condition_train_only": {
+      "PM6|Unwounded": 3
+    }
+  },
+  "preprocessing": {
+    "input": "GEO raw UMI counts; library-size 10000 then log1p",
+    "base_representation": "top 2000 train-only log-expression variances",
+    "feature_selection": "plain training log-expression variance, not a reuse of the paper's integrated embedding"
+  },
+  "pca90": {
+    "fit_split": "training only",
+    "input": "centered, non-z-scored normalized log expression",
+    "n_components": 1401,
+    "cumulative_explained_variance": 0.9002209305763245,
+    "fit_seconds": 10.140230325981975
+  },
+  "timing": {
+    "variance_selection_and_matrix_load_seconds": 29.894978312775493,
+    "total_seconds": 30.046138355508447
+  },
+  "limitations": [
+    "The portal t-SNE uses authors' Harmony integration; it is retained as a reference visualization, not a generator input or primary metric.",
+    "The split is cell-level and stratified, therefore it does not establish donor/replicate generalization.",
+    "Official PM/CC/LM labels are used as fixed observed annotations; they are not recomputed from test cells."
+  ]
+}

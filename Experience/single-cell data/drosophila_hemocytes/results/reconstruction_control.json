@@ -1,0 +1,345 @@
+{
+  "scope": "Validation-only PCA reconstruction control; no generator and no test evaluation.",
+  "n_reference_cells": 500,
+  "reference_seed": 20261030,
+  "pca90_dimension": 1401,
+  "rows": [
+    {
+      "representation": "pca50",
+      "dimension": 50,
+      "cumulative_explained_variance": null,
+      "paired_reconstruction_W1": 30.215070244459653,
+      "independent_reference_reconstruction_W1": 32.18614825090044,
+      "mse": 0.4694065451622009,
+      "spread_ratio": 0.5077761057608163,
+      "per_official_cluster": {
+        "CC2": {
+          "n": 14,
+          "mse": 0.4157315492630005,
+          "spread_ratio": 0.5398141356027688
+        },
+        "LM1": {
+          "n": 60,
+          "mse": 0.4003181755542755,
+          "spread_ratio": 0.5418704044775
+        },
+        "PM1": {
+          "n": 178,
+          "mse": 0.5506827235221863,
+          "spread_ratio": 0.45329933590960414
+        },
+        "PM2": {
+          "n": 61,
+          "mse": 0.41723963618278503,
+          "spread_ratio": 0.4944200540364697
+        },
+        "PM3": {
+          "n": 45,
+          "mse": 0.4412848949432373,
+          "spread_ratio": 0.48892632399227626
+        },
+        "PM4": {
+          "n": 34,
+          "mse": 0.4302292466163635,
+          "spread_ratio": 0.505638522930216
+        },
+        "PM5": {
+          "n": 36,
+          "mse": 0.4297735095024109,
+          "spread_ratio": 0.52250575492058
+        },
+        "PM6": {
+          "n": 14,
+          "mse": 0.36624377965927124,
+          "spread_ratio": 0.49035377156979276
+        },
+        "PM7": {
+          "n": 15,
+          "mse": 0.4273110628128052,
+          "spread_ratio": 0.5085302700969916
+        },
+        "PM8": {
+          "n": 12,
+          "mse": 0.5388599634170532,
+          "spread_ratio": 0.44573095687537506
+        },
+        "PM9": {
+          "n": 11,
+          "mse": 0.47727516293525696,
+          "spread_ratio": 0.40811289451904775
+        }
+      },
+      "per_experimental_condition": {
+        "Unwounded": {
+          "n": 105,
+          "mse": 0.5147305130958557,
+          "spread_ratio": 0.41724583507158025
+        },
+        "Wasp infested 24 hr": {
+          "n": 168,
+          "mse": 0.37484854459762573,
+          "spread_ratio": 0.4236293537912617
+        },
+        "Wounded": {
+          "n": 227,
+          "mse": 0.5184229612350464,
+          "spread_ratio": 0.40194363664079513
+        }
+      }
+    },
+    {
+      "representation": "pca200",
+      "dimension": 200,
+      "cumulative_explained_variance": null,
+      "paired_reconstruction_W1": 28.43111282089107,
+      "independent_reference_reconstruction_W1": 33.600716271799946,
+      "mse": 0.4150294363498688,
+      "spread_ratio": 0.5906526616144593,
+      "per_official_cluster": {
+        "CC2": {
+          "n": 14,
+          "mse": 0.36782360076904297,
+          "spread_ratio": 0.6146183506968199
+        },
+        "LM1": {
+          "n": 60,
+          "mse": 0.35627177357673645,
+          "spread_ratio": 0.6127161031859704
+        },
+        "PM1": {
+          "n": 178,
+          "mse": 0.48374441266059875,
+          "spread_ratio": 0.5544677204206124
+        },
+        "PM2": {
+          "n": 61,
+          "mse": 0.3712694048881531,
+          "spread_ratio": 0.5778531590143833
+        },
+        "PM3": {
+          "n": 45,
+          "mse": 0.3912113606929779,
+          "spread_ratio": 0.5745849853800212
+        },
+        "PM4": {
+          "n": 34,
+          "mse": 0.38104182481765747,
+          "spread_ratio": 0.5898579690387857
+        },
+        "PM5": {
+          "n": 36,
+          "mse": 0.3837238848209381,
+          "spread_ratio": 0.5962851944416178
+        },
+        "PM6": {
+          "n": 14,
+          "mse": 0.3254060745239258,
+          "spread_ratio": 0.5771992595715644
+        },
+        "PM7": {
+          "n": 15,
+          "mse": 0.3811473846435547,
+          "spread_ratio": 0.5896190927074717
+        },
+        "PM8": {
+          "n": 12,
+          "mse": 0.4735412895679474,
+          "spread_ratio": 0.549627315267054
+        },
+        "PM9": {
+          "n": 11,
+          "mse": 0.42239639163017273,
+          "spread_ratio": 0.5179936329195777
+        }
+      },
+      "per_experimental_condition": {
+        "Unwounded": {
+          "n": 105,
+          "mse": 0.45294269919395447,
+          "spread_ratio": 0.5263574448123562
+        },
+        "Wasp infested 24 hr": {
+          "n": 168,
+          "mse": 0.33345478773117065,
+          "spread_ratio": 0.5226643203821414
+        },
+        "Wounded": {
+          "n": 227,
+          "mse": 0.4578648805618286,
+          "spread_ratio": 0.5125112509685226
+        }
+      }
+    },
+    {
+      "representation": "pca400",
+      "dimension": 400,
+      "cumulative_explained_variance": null,
+      "paired_reconstruction_W1": 26.140148273953944,
+      "independent_reference_reconstruction_W1": 35.269145649319455,
+      "mse": 0.3502543270587921,
+      "spread_ratio": 0.6730017333508466,
+      "per_official_cluster": {
+        "CC2": {
+          "n": 14,
+          "mse": 0.30933740735054016,
+          "spread_ratio": 0.692447932095976
+        },
+        "LM1": {
+          "n": 60,
+          "mse": 0.30361461639404297,
+          "spread_ratio": 0.6853667197960084
+        },
+        "PM1": {
+          "n": 178,
+          "mse": 0.40589168667793274,
+          "spread_ratio": 0.6488915852413724
+        },
+        "PM2": {
+          "n": 61,
+          "mse": 0.3160519003868103,
+          "spread_ratio": 0.6604703927085923
+        },
+        "PM3": {
+          "n": 45,
+          "mse": 0.33080217242240906,
+          "spread_ratio": 0.660292500611302
+        },
+        "PM4": {
+          "n": 34,
+          "mse": 0.3206006586551666,
+          "spread_ratio": 0.6739841381005488
+        },
+        "PM5": {
+          "n": 36,
+          "mse": 0.32427388429641724,
+          "spread_ratio": 0.6769237529876782
+        },
+        "PM6": {
+          "n": 14,
+          "mse": 0.2778277099132538,
+          "spread_ratio": 0.6596262206203815
+        },
+        "PM7": {
+          "n": 15,
+          "mse": 0.32243096828460693,
+          "spread_ratio": 0.6730358407598674
+        },
+        "PM8": {
+          "n": 12,
+          "mse": 0.40096157789230347,
+          "spread_ratio": 0.64055575036021
+        },
+        "PM9": {
+          "n": 11,
+          "mse": 0.3551889955997467,
+          "spread_ratio": 0.621881353994351
+        }
+      },
+      "per_experimental_condition": {
+        "Unwounded": {
+          "n": 105,
+          "mse": 0.37972399592399597,
+          "spread_ratio": 0.6287241685324132
+        },
+        "Wasp infested 24 hr": {
+          "n": 168,
+          "mse": 0.2835448980331421,
+          "spread_ratio": 0.6189283525060093
+        },
+        "Wounded": {
+          "n": 227,
+          "mse": 0.3859938681125641,
+          "spread_ratio": 0.6161738050973957
+        }
+      }
+    },
+    {
+      "representation": "pca1401",
+      "dimension": 1401,
+      "cumulative_explained_variance": 0.9,
+      "paired_reconstruction_W1": 14.374915503143304,
+      "independent_reference_reconstruction_W1": 41.16578857658986,
+      "mse": 0.10567540675401688,
+      "spread_ratio": 0.9143547849394592,
+      "per_official_cluster": {
+        "CC2": {
+          "n": 14,
+          "mse": 0.09138905256986618,
+          "spread_ratio": 0.9203432862975168
+        },
+        "LM1": {
+          "n": 60,
+          "mse": 0.09367673099040985,
+          "spread_ratio": 0.9151406583572173
+        },
+        "PM1": {
+          "n": 178,
+          "mse": 0.12131787836551666,
+          "spread_ratio": 0.9099239681940994
+        },
+        "PM2": {
+          "n": 61,
+          "mse": 0.09619955718517303,
+          "spread_ratio": 0.9110049943651515
+        },
+        "PM3": {
+          "n": 45,
+          "mse": 0.10127376019954681,
+          "spread_ratio": 0.9101941414503477
+        },
+        "PM4": {
+          "n": 34,
+          "mse": 0.09669177979230881,
+          "spread_ratio": 0.9145779359522417
+        },
+        "PM5": {
+          "n": 36,
+          "mse": 0.0969097688794136,
+          "spread_ratio": 0.9159810359811629
+        },
+        "PM6": {
+          "n": 14,
+          "mse": 0.08583559095859528,
+          "spread_ratio": 0.9102185827670809
+        },
+        "PM7": {
+          "n": 15,
+          "mse": 0.09857502579689026,
+          "spread_ratio": 0.9134393689260984
+        },
+        "PM8": {
+          "n": 12,
+          "mse": 0.11740496754646301,
+          "spread_ratio": 0.9100795203644791
+        },
+        "PM9": {
+          "n": 11,
+          "mse": 0.10505465418100357,
+          "spread_ratio": 0.9049673215186052
+        }
+      },
+      "per_experimental_condition": {
+        "Unwounded": {
+          "n": 105,
+          "mse": 0.11393850296735764,
+          "spread_ratio": 0.9052768230920425
+        },
+        "Wasp infested 24 hr": {
+          "n": 168,
+          "mse": 0.08806229382753372,
+          "spread_ratio": 0.8992435562462285
+        },
+        "Wounded": {
+          "n": 227,
+          "mse": 0.11488854140043259,
+          "spread_ratio": 0.9032618692416331
+        }
+      }
+    }
+  ],
+  "interpretation": [
+    "Paired reconstruction W1 measures PCA information loss for the same cells and is not a generated-sample score.",
+    "Spread is mean pairwise distance in the 2,000-gene normalized log-expression space, not a biological diversity score by itself.",
+    "Per-cluster statistics use the official portal annotations and are omitted below 10 reference cells."
+  ]
+}
