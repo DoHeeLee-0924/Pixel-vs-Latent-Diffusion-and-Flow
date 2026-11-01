@@ -1,0 +1,55 @@
+{
+  "dataset": "Weinreb et al. 2020 LARRY mouse hematopoiesis in-vitro",
+  "sources": {
+    "data_readme": "https://github.com/AllonKleinLab/paper-data/tree/master/Lineage_tracing_on_transcriptional_landscapes_links_state_to_fate_during_differentiation",
+    "paper": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7608074/"
+  },
+  "sha256": {
+    "counts": "afb42ce438e271aec07819a02d46cfc1e6157c0527f18f45911c7386c3c8b45e",
+    "genes": "5672e137bcac196851b8dc44311b40fe61c428d6fd726dfae320b3fe5ddfffcd",
+    "clones": "26258702f8ccb7c98884d4f91bdcd1d6f552d7f2dd5125358efe7ade2fdcc50d",
+    "metadata": "c88e02cc512205e7033e28bf512f5d0dd43b98ba547fdd4a196b4bd9b62d7c07"
+  },
+  "matrix_shape": [
+    130887,
+    25289
+  ],
+  "pair_definition": "day-2 Undifferentiated source and day-6 mature target that share an observed LARRY clone; one randomly chosen day-2 source per target",
+  "clone_disjoint_split": {
+    "seed": 20261101,
+    "train": 680,
+    "validation": 146,
+    "test": 146
+  },
+  "pair_counts": {
+    "train": 4535,
+    "validation": 866,
+    "test": 840
+  },
+  "target_cell_types": {
+    "Baso": 789,
+    "Ccr7_DC": 13,
+    "Eos": 26,
+    "Erythroid": 40,
+    "Lymphoid": 27,
+    "Mast": 126,
+    "Meg": 115,
+    "Monocyte": 1642,
+    "Neutrophil": 1755,
+    "pDC": 2
+  },
+  "preprocessing": {
+    "official_input": "per-cell L1-normalized UMI matrix",
+    "log_transform": "scale by 10000 then log1p",
+    "HVG": 2000,
+    "fit_cells": "train source and target cells only"
+  },
+  "pca90": {
+    "components": 1297,
+    "cumulative_explained_variance": 0.9001786112785339
+  },
+  "notes": [
+    "Clone linkage relates a measured day-2 cell to later clonal relatives, not the same physical cell measured twice.",
+    "Cell-level pairs remain within clone-disjoint partitions to avoid lineage leakage."
+  ]
+}

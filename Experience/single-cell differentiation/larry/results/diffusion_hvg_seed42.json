@@ -1,0 +1,35 @@
+{
+  "dataset": "LARRY in-vitro mouse hematopoiesis: day-2 Undifferentiated to clone-linked day-6 mature expression",
+  "method": "diffusion",
+  "space": "hvg",
+  "seed": 42,
+  "device": "cuda:0",
+  "train_seconds": 45.002615831792355,
+  "updates": 14373,
+  "validation_loss": 0.9400317966938019,
+  "generation_seconds_for_840": 0.4052044712007046,
+  "generation_milliseconds_per_cell": 0.482386275238934,
+  "sampling": "ancestral DDPM reverse process with training-target 0.1%-99.9% reconstruction clipping",
+  "samples": {
+    "train": 4535,
+    "validation": 866,
+    "test_generated": 840
+  },
+  "metrics": {
+    "mean_gene_wasserstein": 2.6972157981033837,
+    "feature_spread_ratio": 1.0017848014831543,
+    "conditional_centroid_accuracy": 0.25595238095238093,
+    "real_test_centroid_accuracy": 0.8809523809523809,
+    "mean_branch_delta_cosine": 0.399048725143075,
+    "per_fate_wasserstein": {
+      "Baso": 3.3496510337689456,
+      "Eos": 3.7190046467840676,
+      "Erythroid": 3.2345057848654686,
+      "Lymphoid": 4.03680365267396,
+      "Mast": 3.029970916348345,
+      "Meg": 2.7415833303437513,
+      "Monocyte": 2.7213936592248555,
+      "Neutrophil": 2.857032383480025
+    }
+  }
+}
