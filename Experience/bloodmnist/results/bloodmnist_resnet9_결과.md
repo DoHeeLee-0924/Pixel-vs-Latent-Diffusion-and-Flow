@@ -6,7 +6,7 @@
 - 최고 validation 정확도: 98.66% (epoch 49)
 - 독립 test 정확도: **97.90%**
 - 클래스 균등 평균 정확도: 97.90%
-- 이후 생성 실험의 95% 목표: **93.00%** (= 실제 test CNN 정확도 × 0.95)
+- raw argmax 기준 95% 목표: 93.00% (= 97.90% × 0.95). confidence `< 0.80`을 unknown으로 처리하는 최종 생성 평가 기준은 별도 [unknown 결과](bloodmnist_unknown_080_결과.md)의 strict 정확도를 사용한다.
 
 | 클래스 | test 장수 | 정확도 | 평균 confidence |
 |---|---:|---:|---:|

@@ -95,6 +95,7 @@ def main() -> None:
             "known_only_accuracy": float(correct[known].float().mean()),
             "classified_images": int(known.sum()),
             "unknown_images": int(unknown.sum()),
+            "generation_target_strict_accuracy_95_percent_of_real": float((correct & known).float().mean() * .95),
         },
         "per_class": per_class,
     }
@@ -123,6 +124,7 @@ def main() -> None:
         f"- unknown: **{overall['unknown_images']:,}장 ({overall['unknown_rate']:.2%})**",
         f"- strict 정확도: **{overall['strict_accuracy_unknown_is_not_correct']:.2%}** (unknown을 정답으로 세지 않음)",
         f"- known-only 정확도: {overall['known_only_accuracy']:.2%}",
+        f"- 이 unknown 규칙을 생성 평가에도 고정할 때의 95% 목표: **{overall['generation_target_strict_accuracy_95_percent_of_real']:.2%}**",
         "", "| 클래스 | test 장수 | raw 정확도 | unknown | strict 정확도 | known-only 정확도 |", "|---|---:|---:|---:|---:|---:|",
     ]
     for entry in per_class:

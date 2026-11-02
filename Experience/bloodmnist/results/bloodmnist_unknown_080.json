@@ -9,7 +9,8 @@
     "strict_accuracy_unknown_is_not_correct": 0.9584916234016418,
     "known_only_accuracy": 0.9891403317451477,
     "classified_images": 3315,
-    "unknown_images": 106
+    "unknown_images": 106,
+    "generation_target_strict_accuracy_95_percent_of_real": 0.910567045211792
   },
   "per_class": [
     {
