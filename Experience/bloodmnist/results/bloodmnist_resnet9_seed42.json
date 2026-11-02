@@ -1,0 +1,79 @@
+{
+  "dataset": "official BloodMNIST 28x28 RGB",
+  "model": "ResNet-9 from scratch",
+  "seed": 42,
+  "training": {
+    "epochs": 60,
+    "batch": 256,
+    "seconds": 130.0481132864952,
+    "best_validation_accuracy": 0.9865654110908508,
+    "best_epoch": 49
+  },
+  "independent_test": {
+    "accuracy": 0.97895348072052,
+    "macro_accuracy": 0.9789587184786797,
+    "generation_target_accuracy_95_percent_of_real": 0.930005806684494,
+    "per_class": [
+      {
+        "class_id": 0,
+        "class": "Basophil",
+        "test_images": 244,
+        "accuracy": 0.9754098057746887,
+        "mean_confidence": 0.9346455335617065
+      },
+      {
+        "class_id": 1,
+        "class": "Eosinophil",
+        "test_images": 624,
+        "accuracy": 1.0,
+        "mean_confidence": 0.9540337920188904
+      },
+      {
+        "class_id": 2,
+        "class": "Erythroblast",
+        "test_images": 311,
+        "accuracy": 0.9774919748306274,
+        "mean_confidence": 0.9476523995399475
+      },
+      {
+        "class_id": 3,
+        "class": "Immature granulocyte",
+        "test_images": 579,
+        "accuracy": 0.9447323083877563,
+        "mean_confidence": 0.9312548041343689
+      },
+      {
+        "class_id": 4,
+        "class": "Lymphocyte",
+        "test_images": 243,
+        "accuracy": 0.9917694926261902,
+        "mean_confidence": 0.9445541501045227
+      },
+      {
+        "class_id": 5,
+        "class": "Monocyte",
+        "test_images": 284,
+        "accuracy": 0.9647887349128723,
+        "mean_confidence": 0.9366818070411682
+      },
+      {
+        "class_id": 6,
+        "class": "Neutrophil",
+        "test_images": 666,
+        "accuracy": 0.977477490901947,
+        "mean_confidence": 0.9439431428909302
+      },
+      {
+        "class_id": 7,
+        "class": "Platelet",
+        "test_images": 470,
+        "accuracy": 0.9999999403953552,
+        "mean_confidence": 0.9534022212028503
+      }
+    ]
+  },
+  "notes": [
+    "The official validation split selected the epoch; the test split was evaluated once after selection.",
+    "The 95% target is a later generative-model criterion, not this CNN's training objective."
+  ]
+}
