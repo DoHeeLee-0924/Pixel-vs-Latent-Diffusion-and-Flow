@@ -30,6 +30,10 @@ FIGURES = ROOT / "figures" / "time_to_target"
 DATASET = "bloodmnist"
 
 
+def space_tag(arguments: argparse.Namespace) -> str:
+    return f"ae{arguments.z_ch}x{arguments.z_hw}" + ("kl" if arguments.kl > 0 else "")
+
+
 def save_comparison_grid(real_32: torch.Tensor, reconstructed_32: torch.Tensor,
                          labels: torch.Tensor, path: Path) -> None:
     """Eight class rows; each real/reconstruction pair shares its source image."""
@@ -55,7 +59,6 @@ def save_comparison_grid(real_32: torch.Tensor, reconstructed_32: torch.Tensor,
     canvas.save(path)
 
 
-@torch.no_grad()
 def main(arguments: argparse.Namespace) -> None:
     if arguments.device.startswith("cuda") and not torch.cuda.is_available():
         raise RuntimeError("CUDA is unavailable")
@@ -66,9 +69,10 @@ def main(arguments: argparse.Namespace) -> None:
 
     device = torch.device(arguments.device)
     L.HERE = str(ARTIFACTS)
-    # This is the exact cached AE used by both latent time-to-target runs.
-    space = L.make_space(DATASET, "latent", z_ch=4, z_hw=8, width=128,
-                         ae_epochs=30, kl_weight=1e-6, latent_scale=1.0,
+    # This is the exact cached AE selected by the corresponding latent run.
+    space = L.make_space(DATASET, "latent", z_ch=arguments.z_ch, z_hw=arguments.z_hw,
+                         width=arguments.ae_width, ae_epochs=arguments.ae_epochs,
+                         kl_weight=arguments.kl, latent_scale=arguments.latent_scale,
                          device=device, force=False, log=lambda *_: None)
     classifier = load_classifier(device)
     real_score = real_test_score(classifier, device)
@@ -116,14 +120,15 @@ def main(arguments: argparse.Namespace) -> None:
         ),
     }
     RESULTS.mkdir(parents=True, exist_ok=True)
-    output_json = RESULTS / "bloodmnist_ae4x8_reconstruction_ceiling_seed42.json"
-    output_md = RESULTS / "bloodmnist_ae4x8_reconstruction_ceiling_seed42.md"
+    tag = space_tag(arguments)
+    output_json = RESULTS / f"bloodmnist_{tag}_reconstruction_ceiling_seed{arguments.seed}.json"
+    output_md = RESULTS / f"bloodmnist_{tag}_reconstruction_ceiling_seed{arguments.seed}.md"
     output_json.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    save_comparison_grid(original, reconstructed, labels,
-                         FIGURES / "bloodmnist_ae4x8_reconstruction_comparison.png")
+    figure = FIGURES / f"bloodmnist_{tag}_reconstruction_comparison.png"
+    save_comparison_grid(original, reconstructed, labels, figure)
     ceiling = result["ae_encode_decode_once"]
     lines = [
-        "# BloodMNIST AE 복원 천장 (seed 42)", "",
+        f"# BloodMNIST AE {arguments.z_ch}×{arguments.z_hw} 복원 진단 (seed {arguments.seed})", "",
         "공식 test 이미지가 AE를 한 번 encode→decode한 결과를, 생성물과 동일한 중앙 28×28 crop·고정 CNN·confidence `<0.80` unknown 규칙으로 채점했다.", "",
         f"- 실제 test strict 정확도: **{real_score['strict_accuracy']:.2%}**",
         f"- AE 왕복 strict 정확도: **{ceiling['strict_accuracy']:.2%}**",
@@ -132,7 +137,7 @@ def main(arguments: argparse.Namespace) -> None:
         f"- AE 왕복 unknown: {ceiling['unknown_rate']:.2%}",
         f"- 중앙 28×28 복원 PSNR: {ceiling['psnr_db']:.2f} dB", "",
         "이 값은 실제 이미지의 라벨 정보가 AE 왕복 뒤 얼마나 남는지 보여 주는 복원 진단값이다. 임의의 생성물이 이를 절대 넘을 수 없다는 수학적 상한은 아니지만, 생성 목표보다 크게 낮다면 해당 AE 압축이 목표 달성에 강한 제약을 준다는 뜻이다.", "",
-        "![실제(왼쪽)·AE 복원(오른쪽) 쌍](../../figures/time_to_target/bloodmnist_ae4x8_reconstruction_comparison.png)",
+        f"![실제(왼쪽)·AE 복원(오른쪽) 쌍](../../figures/time_to_target/{figure.name})",
     ]
     output_md.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(json.dumps(result, ensure_ascii=False, indent=2), flush=True)
@@ -142,4 +147,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--device", default="cuda:0")
     parser.add_argument("--batch", type=int, default=256)
+    parser.add_argument("--seed", type=int, default=42)
+    parser.add_argument("--z-ch", type=int, default=4)
+    parser.add_argument("--z-hw", type=int, default=8)
+    parser.add_argument("--ae-width", type=int, default=128)
+    parser.add_argument("--ae-epochs", type=int, default=30)
+    parser.add_argument("--kl", type=float, default=1e-6)
+    parser.add_argument("--latent-scale", default=1.0)
     main(parser.parse_args())

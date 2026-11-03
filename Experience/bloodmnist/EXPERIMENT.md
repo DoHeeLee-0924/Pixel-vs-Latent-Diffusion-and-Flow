@@ -35,3 +35,7 @@ python Experience/bloodmnist/scripts/online_tta_bloodmnist.py --method diffusion
 ```
 
 `--dry-run`은 데이터 어댑터, 고정 CNN 점수, 모델 구성, 시간 상한 규칙만 검사하며 학습하지 않는다.
+
+## BloodMNIST 후속 latent 후보
+
+첫 `4×8×8` AE는 12배 압축이고, 실제 이미지 AE 왕복 strict 정확도가 82.14%로 크게 낮았다. CIFAR에서 두 방법 모두 목표에 도달했던 `4×16×16 + KL`은 RGB 원본 대비 3배 압축이므로, BloodMNIST의 다음 후보로 사용한다. 이 조건은 `--z-ch 4 --z-hw 16 --kl 1e-6`으로 실행하며, 먼저 같은 복원 진단을 통과한 뒤 Flow와 Diffusion을 Pixel의 28분 8.9초 상한으로 비교한다.

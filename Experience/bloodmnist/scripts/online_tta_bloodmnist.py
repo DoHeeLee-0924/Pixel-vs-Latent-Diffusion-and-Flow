@@ -40,7 +40,13 @@ def synchronise(device: torch.device) -> None:
 
 
 def run_name(arguments: argparse.Namespace) -> str:
-    return f"{DATASET}_{arguments.method}_{arguments.space}_seed{arguments.seed}"
+    if arguments.space == "pixel":
+        return f"{DATASET}_{arguments.method}_pixel_seed{arguments.seed}"
+    # Multiple AE shapes are experiments with different representation
+    # capacity.  Including the full shape avoids silently overwriting a
+    # completed latent result (the earlier 4×8 run is intentionally retained).
+    kl = "kl" if arguments.kl > 0 else ""
+    return f"{DATASET}_{arguments.method}_latent{arguments.z_ch}x{arguments.z_hw}{kl}_seed{arguments.seed}"
 
 
 def pixel_done_path(method: str, seed: int) -> Path:
