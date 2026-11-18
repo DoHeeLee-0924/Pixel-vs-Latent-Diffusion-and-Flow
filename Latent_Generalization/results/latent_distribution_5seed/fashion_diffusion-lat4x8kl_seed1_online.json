@@ -1,0 +1,14 @@
+{
+  "run": "fashion_diffusion-lat4x8kl_seed1_online",
+  "dataset": "fashion",
+  "method": "diffusion",
+  "shape": [
+    4,
+    8,
+    8
+  ],
+  "dim": 256,
+  "checkpoint": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/online_tta_5seed/fashion_diffusion-lat4x8kl_seed1_online_latest.pt",
+  "step": 7270,
+  "tta_status": "time_limit"
+}

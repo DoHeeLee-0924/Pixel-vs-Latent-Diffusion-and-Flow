@@ -1,0 +1,18 @@
+{
+  "run": "cifar_diffusion-lat12x8kl_seed4_online",
+  "dataset": "cifar",
+  "method": "diffusion",
+  "space": "latent",
+  "step": 160878,
+  "train_seconds": 7546.485094401985,
+  "eval_seconds": 1882.0931613547727,
+  "storage_seconds": 24.246781528927386,
+  "prep_seconds": 365.8,
+  "target": 0.8936649999999999,
+  "accuracy": 0.7845,
+  "unknown": 0.1565,
+  "cap_seconds": 7546.446645779535,
+  "status": "time_limit",
+  "eval_every_steps": 5000,
+  "n": 10000
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "dataset": "mnist",
+    "method": "diffusion",
+    "mode": "prep_inclusive",
+    "checkpoint": "/home/ldh3122/SCLAB_2026FW/Latent_Generalization/checkpoints/timecorrect20261007/mnist_diffusion-lat2x8kl_seed0_timecorrect20261007_h1.28189.pt",
+    "target_train_seconds": 4614.8,
+    "actual_train_seconds": 4614.845922391862,
+    "prep_seconds": 435.2,
+    "total_seconds": 5050.0459223918615,
+    "pixel_train_seconds": 5050.0,
+    "accuracy": 0.9953,
+    "unknown": 0.03,
+    "result_csv": "/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/cnn_mnist_diffusion-lat2x8kl_seed0_timecorrect20261007_s103294_ddpm.csv"
+  },
+  {
+    "dataset": "mnist",
+    "method": "diffusion",
+    "mode": "train_only",
+    "checkpoint": "/home/ldh3122/SCLAB_2026FW/Latent_Generalization/checkpoints/timecorrect20261007/mnist_diffusion-lat2x8kl_seed0_timecorrect20261007_m0084.pt",
+    "target_train_seconds": 5050.0,
+    "actual_train_seconds": 5050.024118002504,
+    "prep_seconds": 435.2,
+    "total_seconds": 5485.224118002504,
+    "pixel_train_seconds": 5050.0,
+    "accuracy": 0.9954,
+    "unknown": 0.0313,
+    "result_csv": "/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/cnn_mnist_diffusion-lat2x8kl_seed0_timecorrect20261007_s112844_ddpm.csv"
+  }
+]

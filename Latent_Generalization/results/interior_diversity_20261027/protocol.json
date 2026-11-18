@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-27",
+  "input": "existing equal_budget_20261022 selected uint8 images; no new candidates/training",
+  "n": 500,
+  "n_per_class": 50,
+  "groups": [
+    "pixel",
+    "random",
+    "density",
+    "boundary"
+  ],
+  "feature": "same frozen evaluation ResNet9 512-D penultimate features; L2 normalized per image",
+  "distance": "Euclidean on unit-normalized features",
+  "pairwise": "within target-class mean of 1225 pair distances, divided by class real-calibration mean; average over ten classes",
+  "near_duplicate": "within-class nearest neighbor distance below class real-calibration NN distance 5th percentile; descriptive threshold not universal duplicate label",
+  "coverage": "fraction of fixed 100 real test references/class used as same-class nearest neighbor among selected 50; average classes",
+  "calibration": "per class fixed disjoint real-test 100 reference + 3x50 calibration; RNG 2026102701",
+  "correct_only": "pair-distance ratio among classifier-correct samples, report class support; not same sample count for NN so correct-only NN omitted",
+  "budget": "post-hoc evaluation excluded; historical generation/selection time unchanged",
+  "uncertainty": "mean repeats within training seed then SD across seeds; shared classifier is not independent validation"
+}

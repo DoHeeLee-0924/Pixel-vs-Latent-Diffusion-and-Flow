@@ -1,0 +1,53 @@
+[
+  {
+    "representation": "genes1000",
+    "device": "cuda",
+    "status": "pilot_only",
+    "seed": 0,
+    "steps": 254913,
+    "train_seconds": 300.00117054767907,
+    "generation_decode_seconds": 0.016787121072411537,
+    "nfe": 100,
+    "n_samples": 500,
+    "validation_W1": 86.47360712768696,
+    "feature_spread_ratio": 1.0584446689881872,
+    "negative_fraction": 0.144294,
+    "last_loss": 1.7401642799377441,
+    "selection": "none",
+    "note": "validation pilot; no final test or selection; no clipping; verify GPU co-tenancy before timing interpretation"
+  },
+  {
+    "representation": "pca50",
+    "device": "cuda",
+    "status": "pilot_only",
+    "seed": 0,
+    "steps": 266824,
+    "train_seconds": 300.00027271173894,
+    "generation_decode_seconds": 0.012654904276132584,
+    "nfe": 100,
+    "n_samples": 500,
+    "validation_W1": 61.77130829221671,
+    "feature_spread_ratio": 0.5196720421335863,
+    "negative_fraction": 0.020536,
+    "last_loss": 1.4237886667251587,
+    "selection": "none",
+    "note": "validation pilot; no final test or selection; no clipping; verify GPU co-tenancy before timing interpretation"
+  },
+  {
+    "representation": "pca100",
+    "device": "cuda",
+    "status": "pilot_only",
+    "seed": 0,
+    "steps": 262611,
+    "train_seconds": 300.0002901311964,
+    "generation_decode_seconds": 0.012673795223236084,
+    "nfe": 100,
+    "n_samples": 500,
+    "validation_W1": 63.651995331910115,
+    "feature_spread_ratio": 0.5591159205043972,
+    "negative_fraction": 0.027838,
+    "last_loss": 1.486588716506958,
+    "selection": "none",
+    "note": "validation pilot; no final test or selection; no clipping; verify GPU co-tenancy before timing interpretation"
+  }
+]

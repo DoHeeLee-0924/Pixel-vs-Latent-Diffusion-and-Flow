@@ -1,0 +1,18 @@
+{
+  "run": "fashion_flow-umap32_seed4_online",
+  "dataset": "fashion",
+  "method": "flow",
+  "space": "umap",
+  "step": 21858,
+  "train_seconds": 356.00183356087655,
+  "eval_seconds": 83.141989775002,
+  "storage_seconds": 17.56103782262653,
+  "prep_seconds": 89.6,
+  "target": 0.903735,
+  "accuracy": 0.6381,
+  "unknown": 0.257,
+  "cap_seconds": 355.992437293753,
+  "status": "time_limit",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

@@ -1,0 +1,264 @@
+{
+  "run": "mnist_flow-lat2x8_seed0_online",
+  "repeat": 2,
+  "group": "primary",
+  "status": "complete",
+  "training_seed": 0,
+  "generation_seed": 2026102202,
+  "dataset": "mnist",
+  "method": "flow",
+  "space": "latent",
+  "n_candidates": 14600,
+  "training_seconds": 103.66913040913641,
+  "generation_and_selection_seconds": 109.46313311252743,
+  "sample_decode_return_seconds": 109.3618499264121,
+  "geometry_selection_seconds": 0.1012831861153245,
+  "remaining_budget_seconds": 111.02424515876919,
+  "total_budget_seconds": 214.6933755679056,
+  "slack_seconds": 1.5611120462417603,
+  "metrics": {
+    "all": {
+      "n": 14600,
+      "accuracy": 0.9702739726027397,
+      "normal": 0.8781506849315068,
+      "unknown": 0.11623287671232876,
+      "wrong": 0.005616438356164383,
+      "per_class": [
+        {
+          "cls": 0,
+          "n": 1460,
+          "accuracy": 0.9972602739726028
+        },
+        {
+          "cls": 1,
+          "n": 1460,
+          "accuracy": 0.9910958904109589
+        },
+        {
+          "cls": 2,
+          "n": 1460,
+          "accuracy": 0.9657534246575342
+        },
+        {
+          "cls": 3,
+          "n": 1460,
+          "accuracy": 0.9541095890410959
+        },
+        {
+          "cls": 4,
+          "n": 1460,
+          "accuracy": 0.9506849315068493
+        },
+        {
+          "cls": 5,
+          "n": 1460,
+          "accuracy": 0.9609589041095891
+        },
+        {
+          "cls": 6,
+          "n": 1460,
+          "accuracy": 0.9856164383561644
+        },
+        {
+          "cls": 7,
+          "n": 1460,
+          "accuracy": 0.9623287671232876
+        },
+        {
+          "cls": 8,
+          "n": 1460,
+          "accuracy": 0.9643835616438357
+        },
+        {
+          "cls": 9,
+          "n": 1460,
+          "accuracy": 0.9705479452054795
+        }
+      ],
+      "real_reference_coverage": 0.954
+    },
+    "density": {
+      "n": 500,
+      "accuracy": 1.0,
+      "normal": 0.974,
+      "unknown": 0.026,
+      "wrong": 0.0,
+      "per_class": [
+        {
+          "cls": 0,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 1,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 2,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 3,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 4,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 5,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 6,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 7,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 8,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 9,
+          "n": 50,
+          "accuracy": 1.0
+        }
+      ],
+      "exact_duplicate_fraction": 0.0,
+      "real_reference_coverage": 0.176
+    },
+    "boundary": {
+      "n": 500,
+      "accuracy": 1.0,
+      "normal": 0.986,
+      "unknown": 0.014,
+      "wrong": 0.0,
+      "per_class": [
+        {
+          "cls": 0,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 1,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 2,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 3,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 4,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 5,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 6,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 7,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 8,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 9,
+          "n": 50,
+          "accuracy": 1.0
+        }
+      ],
+      "exact_duplicate_fraction": 0.0,
+      "real_reference_coverage": 0.2
+    },
+    "random": {
+      "n": 500,
+      "accuracy": 0.966,
+      "normal": 0.878,
+      "unknown": 0.116,
+      "wrong": 0.006,
+      "per_class": [
+        {
+          "cls": 0,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 1,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 2,
+          "n": 50,
+          "accuracy": 0.98
+        },
+        {
+          "cls": 3,
+          "n": 50,
+          "accuracy": 0.92
+        },
+        {
+          "cls": 4,
+          "n": 50,
+          "accuracy": 0.94
+        },
+        {
+          "cls": 5,
+          "n": 50,
+          "accuracy": 0.94
+        },
+        {
+          "cls": 6,
+          "n": 50,
+          "accuracy": 0.98
+        },
+        {
+          "cls": 7,
+          "n": 50,
+          "accuracy": 0.92
+        },
+        {
+          "cls": 8,
+          "n": 50,
+          "accuracy": 1.0
+        },
+        {
+          "cls": 9,
+          "n": 50,
+          "accuracy": 0.98
+        }
+      ],
+      "exact_duplicate_fraction": 0.0,
+      "real_reference_coverage": 0.353
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "primary": [
+    "cifar_diffusion-lat4x16kl",
+    "cifar_flow-lat4x16kl",
+    "mnist_diffusion-lat1x16kl",
+    "mnist_diffusion-lat2x8",
+    "mnist_diffusion-lat2x8kl",
+    "mnist_diffusion-lat4x8kl",
+    "mnist_diffusion-umap32",
+    "mnist_flow-lat1x16kl",
+    "mnist_flow-lat2x8",
+    "mnist_flow-lat2x8kl",
+    "mnist_flow-lat4x8kl",
+    "mnist_flow-umap32"
+  ],
+  "secondary": [
+    "fashion_diffusion-lat1x16kl",
+    "fashion_flow-lat1x16kl"
+  ],
+  "training_seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "generation_repeats": 3,
+  "batch": 100,
+  "nfe": 100,
+  "per_class_selected": 50,
+  "reference_per_class": 100,
+  "reference": "fixed real training latents from original density analysis",
+  "timing": "historical measured TTA training + new synchronized warm generation/decode/CPU return/geometry/three selections; setup/evaluation/storage excluded",
+  "budget": "pixel same dataset/method/training seed/repeat training time + 500 new images",
+  "repeat_seed_base": 2026102200,
+  "selection": "same candidate pool, within target class: 5NN distance / relative other-class boundary / independent uniform random keys",
+  "forecast": "max last 10 batches *1.25 plus 1 second final materialization reserve; actual overshoots explicitly invalid",
+  "precision": "FP32 with existing cuda_setup TF32 settings",
+  "gpu": "NVIDIA RTX A6000",
+  "torch_version": "2.10.0+cu128",
+  "primary_inference": "mean generation repeats within each training seed, then paired differences over five training seeds",
+  "shared_gpu": true
+}

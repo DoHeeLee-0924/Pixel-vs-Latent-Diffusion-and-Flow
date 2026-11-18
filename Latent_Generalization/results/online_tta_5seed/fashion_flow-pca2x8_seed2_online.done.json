@@ -1,0 +1,18 @@
+{
+  "run": "fashion_flow-pca2x8_seed2_online",
+  "dataset": "fashion",
+  "method": "flow",
+  "space": "pca",
+  "step": 7139,
+  "train_seconds": 369.0715774996206,
+  "eval_seconds": 456.4786329837516,
+  "storage_seconds": 6.516026247292757,
+  "prep_seconds": 0.7,
+  "target": 0.903735,
+  "accuracy": 0.5734,
+  "unknown": 0.6641,
+  "cap_seconds": 369.0472760461271,
+  "status": "time_limit",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

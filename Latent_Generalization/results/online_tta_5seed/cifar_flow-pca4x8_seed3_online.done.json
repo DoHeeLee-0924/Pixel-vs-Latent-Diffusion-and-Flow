@@ -1,0 +1,18 @@
+{
+  "run": "cifar_flow-pca4x8_seed3_online",
+  "dataset": "cifar",
+  "method": "flow",
+  "space": "pca",
+  "step": 167399,
+  "train_seconds": 8195.62213773001,
+  "eval_seconds": 1919.794444590807,
+  "storage_seconds": 25.562164809554815,
+  "prep_seconds": 1.6,
+  "target": 0.8936649999999999,
+  "accuracy": 0.3571,
+  "unknown": 0.3409,
+  "cap_seconds": 8195.612377081066,
+  "status": "time_limit",
+  "eval_every_steps": 5000,
+  "n": 10000
+}

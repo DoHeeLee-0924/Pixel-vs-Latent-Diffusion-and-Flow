@@ -1,0 +1,3 @@
+run,dataset,method,space,step,train_seconds,eval_seconds,storage_seconds,prep_seconds,target,accuracy,unknown,cap_seconds,status,eval_every_steps,n
+mnist_diffusion-lat2x8_seed4_online,mnist,diffusion,latent,1000,58.29640537966043,59.58506153989583,0.0,433.1,0.947055,0.9276,0.2174,190.86217819992453,running,1000,10000
+mnist_diffusion-lat2x8_seed4_online,mnist,diffusion,latent,2000,99.44524814095348,116.6357413046062,0.11638437118381262,433.1,0.947055,0.9686,0.1183,190.86217819992453,reached,1000,10000

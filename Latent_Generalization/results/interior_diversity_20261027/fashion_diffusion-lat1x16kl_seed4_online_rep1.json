@@ -1,0 +1,377 @@
+{
+  "run": "fashion_diffusion-lat1x16kl_seed4_online",
+  "repeat": 1,
+  "dataset": "fashion",
+  "method": "diffusion",
+  "group": "secondary",
+  "training_seed": 4,
+  "n_candidates": 1200,
+  "metrics": {
+    "random": {
+      "accuracy_pct": 90.8,
+      "pair_distance_ratio": 1.0776493105287646,
+      "near_duplicate_pct": 6.8,
+      "real_feature_coverage_pct": 27.8,
+      "exact_duplicate_pct": 0.0,
+      "correct_pair_distance_ratio": 0.9280851746363759,
+      "correct_pair_classes": 10,
+      "prediction_mismatch_count": 0,
+      "class_metrics": [
+        {
+          "cls": 0,
+          "n": 50,
+          "n_correct": 48,
+          "accuracy_pct": 96.0,
+          "pair_distance_ratio": 0.8530251052754672,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 29.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.7623026859757578
+        },
+        {
+          "cls": 1,
+          "n": 50,
+          "n_correct": 49,
+          "accuracy_pct": 98.0,
+          "pair_distance_ratio": 0.9528065462383742,
+          "near_duplicate_pct": 10.0,
+          "real_feature_coverage_pct": 22.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.8020345414706671
+        },
+        {
+          "cls": 2,
+          "n": 50,
+          "n_correct": 47,
+          "accuracy_pct": 94.0,
+          "pair_distance_ratio": 1.0015176434071549,
+          "near_duplicate_pct": 14.000000000000002,
+          "real_feature_coverage_pct": 27.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.9201955771272936
+        },
+        {
+          "cls": 3,
+          "n": 50,
+          "n_correct": 47,
+          "accuracy_pct": 94.0,
+          "pair_distance_ratio": 0.9852273277660172,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 34.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.8370613937169645
+        },
+        {
+          "cls": 4,
+          "n": 50,
+          "n_correct": 35,
+          "accuracy_pct": 70.0,
+          "pair_distance_ratio": 1.3295060315018736,
+          "near_duplicate_pct": 0.0,
+          "real_feature_coverage_pct": 17.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 1.0269461137127607
+        },
+        {
+          "cls": 5,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 1.1173526061018761,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 30.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 1.1173526061018761
+        },
+        {
+          "cls": 6,
+          "n": 50,
+          "n_correct": 34,
+          "accuracy_pct": 68.0,
+          "pair_distance_ratio": 1.0865071585653838,
+          "near_duplicate_pct": 16.0,
+          "real_feature_coverage_pct": 28.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.771124073436727
+        },
+        {
+          "cls": 7,
+          "n": 50,
+          "n_correct": 45,
+          "accuracy_pct": 90.0,
+          "pair_distance_ratio": 1.3533214987102578,
+          "near_duplicate_pct": 8.0,
+          "real_feature_coverage_pct": 25.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 1.0243240920368641
+        },
+        {
+          "cls": 8,
+          "n": 50,
+          "n_correct": 49,
+          "accuracy_pct": 98.0,
+          "pair_distance_ratio": 1.0671560885428077,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 31.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.989437563606416
+        },
+        {
+          "cls": 9,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 1.0300730991784333,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 35.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 1.0300730991784333
+        }
+      ]
+    },
+    "density": {
+      "accuracy_pct": 94.8,
+      "pair_distance_ratio": 0.881927498174792,
+      "near_duplicate_pct": 15.2,
+      "real_feature_coverage_pct": 26.7,
+      "exact_duplicate_pct": 0.0,
+      "correct_pair_distance_ratio": 0.8066468771171742,
+      "correct_pair_classes": 10,
+      "prediction_mismatch_count": 0,
+      "class_metrics": [
+        {
+          "cls": 0,
+          "n": 50,
+          "n_correct": 49,
+          "accuracy_pct": 98.0,
+          "pair_distance_ratio": 0.7164553052065037,
+          "near_duplicate_pct": 26.0,
+          "real_feature_coverage_pct": 26.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.6768490384896673
+        },
+        {
+          "cls": 1,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 0.6999406873750406,
+          "near_duplicate_pct": 28.000000000000004,
+          "real_feature_coverage_pct": 22.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.6999406873750406
+        },
+        {
+          "cls": 2,
+          "n": 50,
+          "n_correct": 46,
+          "accuracy_pct": 92.0,
+          "pair_distance_ratio": 0.8911148963127477,
+          "near_duplicate_pct": 16.0,
+          "real_feature_coverage_pct": 31.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.7900664203665335
+        },
+        {
+          "cls": 3,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 0.7578308068666226,
+          "near_duplicate_pct": 14.000000000000002,
+          "real_feature_coverage_pct": 29.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.7578308068666226
+        },
+        {
+          "cls": 4,
+          "n": 50,
+          "n_correct": 36,
+          "accuracy_pct": 72.0,
+          "pair_distance_ratio": 1.3146826981865782,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 21.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.9815659383560081
+        },
+        {
+          "cls": 5,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 1.036248851391798,
+          "near_duplicate_pct": 8.0,
+          "real_feature_coverage_pct": 27.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 1.036248851391798
+        },
+        {
+          "cls": 6,
+          "n": 50,
+          "n_correct": 44,
+          "accuracy_pct": 88.0,
+          "pair_distance_ratio": 0.734908770893057,
+          "near_duplicate_pct": 40.0,
+          "real_feature_coverage_pct": 22.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.5494735665726179
+        },
+        {
+          "cls": 7,
+          "n": 50,
+          "n_correct": 49,
+          "accuracy_pct": 98.0,
+          "pair_distance_ratio": 0.9417363735249253,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 30.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.8481368697628056
+        },
+        {
+          "cls": 8,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 0.9086661325694827,
+          "near_duplicate_pct": 8.0,
+          "real_feature_coverage_pct": 26.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.9086661325694827
+        },
+        {
+          "cls": 9,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 0.8176904594211656,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 33.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.8176904594211656
+        }
+      ]
+    },
+    "boundary": {
+      "accuracy_pct": 97.4,
+      "pair_distance_ratio": 0.8421287936326541,
+      "near_duplicate_pct": 16.4,
+      "real_feature_coverage_pct": 27.0,
+      "exact_duplicate_pct": 0.0,
+      "correct_pair_distance_ratio": 0.7962388064324493,
+      "correct_pair_classes": 10,
+      "prediction_mismatch_count": 0,
+      "class_metrics": [
+        {
+          "cls": 0,
+          "n": 50,
+          "n_correct": 48,
+          "accuracy_pct": 96.0,
+          "pair_distance_ratio": 0.7162265393240592,
+          "near_duplicate_pct": 28.000000000000004,
+          "real_feature_coverage_pct": 25.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.6429914065969095
+        },
+        {
+          "cls": 1,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 0.6799535719052676,
+          "near_duplicate_pct": 28.000000000000004,
+          "real_feature_coverage_pct": 22.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.6799535719052676
+        },
+        {
+          "cls": 2,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 0.7099044443235354,
+          "near_duplicate_pct": 30.0,
+          "real_feature_coverage_pct": 27.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.7099044443235354
+        },
+        {
+          "cls": 3,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 0.7317533791353077,
+          "near_duplicate_pct": 12.0,
+          "real_feature_coverage_pct": 31.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.7317533791353077
+        },
+        {
+          "cls": 4,
+          "n": 50,
+          "n_correct": 43,
+          "accuracy_pct": 86.0,
+          "pair_distance_ratio": 1.185456008630497,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 24.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.9895373674792233
+        },
+        {
+          "cls": 5,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 1.113221338009358,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 30.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 1.113221338009358
+        },
+        {
+          "cls": 6,
+          "n": 50,
+          "n_correct": 47,
+          "accuracy_pct": 94.0,
+          "pair_distance_ratio": 0.683406781532822,
+          "near_duplicate_pct": 36.0,
+          "real_feature_coverage_pct": 24.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.587924945462857
+        },
+        {
+          "cls": 7,
+          "n": 50,
+          "n_correct": 49,
+          "accuracy_pct": 98.0,
+          "pair_distance_ratio": 0.9387584684219686,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 30.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.8444942063683079
+        },
+        {
+          "cls": 8,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 0.8557646267445039,
+          "near_duplicate_pct": 14.000000000000002,
+          "real_feature_coverage_pct": 24.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.8557646267445039
+        },
+        {
+          "cls": 9,
+          "n": 50,
+          "n_correct": 50,
+          "accuracy_pct": 100.0,
+          "pair_distance_ratio": 0.806842778299222,
+          "near_duplicate_pct": 4.0,
+          "real_feature_coverage_pct": 33.0,
+          "exact_duplicate_pct": 0.0,
+          "correct_pair_distance_ratio": 0.806842778299222
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "dataset": "fashion",
+    "method": "flow",
+    "mode": "prep_inclusive",
+    "checkpoint": "/home/ldh3122/SCLAB_2026FW/Latent_Generalization/checkpoints/timecorrect20261007/fashion_flow-lat2x8kl_seed0_timecorrect20261007_h1.28861.pt",
+    "target_train_seconds": 4639.0,
+    "actual_train_seconds": 4639.015792097896,
+    "prep_seconds": 438.9,
+    "total_seconds": 5077.915792097896,
+    "pixel_train_seconds": 5077.9,
+    "accuracy": 0.9295,
+    "unknown": 0.075,
+    "result_csv": "/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/cnn_fashion_flow-lat2x8kl_seed0_timecorrect20261007_s103817_euler_sde_c0.76.csv"
+  },
+  {
+    "dataset": "fashion",
+    "method": "flow",
+    "mode": "train_only",
+    "checkpoint": "/home/ldh3122/SCLAB_2026FW/Latent_Generalization/checkpoints/timecorrect20261007/fashion_flow-lat2x8kl_seed0_timecorrect20261007_m0085.pt",
+    "target_train_seconds": 5077.9,
+    "actual_train_seconds": 5077.903115972877,
+    "prep_seconds": 438.9,
+    "total_seconds": 5516.803115972876,
+    "pixel_train_seconds": 5077.9,
+    "accuracy": 0.9303,
+    "unknown": 0.0734,
+    "result_csv": "/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/cnn_fashion_flow-lat2x8kl_seed0_timecorrect20261007_s112834_euler_sde_c0.76.csv"
+  }
+]

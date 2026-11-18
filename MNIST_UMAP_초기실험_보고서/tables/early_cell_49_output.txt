@@ -1,0 +1,7 @@
+  model  mean_path_length  mean_tortuosity  mean_final_to_target  \
+0  DDPM             14.97             2.44                  1.99   
+1    RF              8.58             1.05                  1.51   
+
+   in_target_cluster_rate  mean_improvement_to_target  
+0                    74.3                        7.15  
+1                    87.8                        7.77  

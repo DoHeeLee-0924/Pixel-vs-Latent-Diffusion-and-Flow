@@ -1,0 +1,67 @@
+{
+  "run": "mnist_flow-lat4x8kl_seed2_online",
+  "dataset": "mnist",
+  "method": "flow",
+  "dim": 256,
+  "n": 1000,
+  "threshold": 0.8901219964027405,
+  "tta_status": "reached",
+  "normal": 0.86,
+  "unknown": 0.136,
+  "wrong": 0.004,
+  "other_closer_fraction": 0.088,
+  "metrics": {
+    "density": {
+      "failure": {
+        "low": 0.045,
+        "high": 0.33,
+        "delta": 0.28500000000000003,
+        "ci_low": 0.21999999999999997,
+        "ci_high": 0.35,
+        "positive_classes": 10
+      },
+      "unknown": {
+        "low": 0.045,
+        "high": 0.325,
+        "delta": 0.28,
+        "ci_low": 0.21000000000000002,
+        "ci_high": 0.35,
+        "positive_classes": 10
+      },
+      "wrong": {
+        "low": 0.0,
+        "high": 0.005,
+        "delta": 0.005,
+        "ci_low": 0.0,
+        "ci_high": 0.015,
+        "positive_classes": 1
+      }
+    },
+    "boundary": {
+      "failure": {
+        "low": 0.03,
+        "high": 0.38,
+        "delta": 0.35,
+        "ci_low": 0.285,
+        "ci_high": 0.415,
+        "positive_classes": 9
+      },
+      "unknown": {
+        "low": 0.03,
+        "high": 0.36,
+        "delta": 0.32999999999999996,
+        "ci_low": 0.265,
+        "ci_high": 0.395,
+        "positive_classes": 9
+      },
+      "wrong": {
+        "low": 0.0,
+        "high": 0.02,
+        "delta": 0.02,
+        "ci_low": 0.005,
+        "ci_high": 0.04,
+        "positive_classes": 2
+      }
+    }
+  }
+}

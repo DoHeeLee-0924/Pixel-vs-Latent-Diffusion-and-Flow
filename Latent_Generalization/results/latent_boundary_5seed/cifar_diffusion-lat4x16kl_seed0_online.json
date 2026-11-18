@@ -1,0 +1,67 @@
+{
+  "run": "cifar_diffusion-lat4x16kl_seed0_online",
+  "dataset": "cifar",
+  "method": "diffusion",
+  "dim": 1024,
+  "n": 1000,
+  "threshold": 0.47875407338142395,
+  "tta_status": "reached",
+  "normal": 0.85,
+  "unknown": 0.08,
+  "wrong": 0.07,
+  "other_closer_fraction": 0.712,
+  "metrics": {
+    "density": {
+      "failure": {
+        "low": 0.17,
+        "high": 0.175,
+        "delta": 0.004999999999999977,
+        "ci_low": -0.065,
+        "ci_high": 0.07499999999999998,
+        "positive_classes": 4
+      },
+      "unknown": {
+        "low": 0.095,
+        "high": 0.085,
+        "delta": -0.009999999999999995,
+        "ci_low": -0.065,
+        "ci_high": 0.04,
+        "positive_classes": 3
+      },
+      "wrong": {
+        "low": 0.075,
+        "high": 0.09,
+        "delta": 0.015,
+        "ci_low": -0.035,
+        "ci_high": 0.065,
+        "positive_classes": 4
+      }
+    },
+    "boundary": {
+      "failure": {
+        "low": 0.095,
+        "high": 0.24,
+        "delta": 0.145,
+        "ci_low": 0.07999999999999999,
+        "ci_high": 0.21000000000000002,
+        "positive_classes": 9
+      },
+      "unknown": {
+        "low": 0.045,
+        "high": 0.155,
+        "delta": 0.11,
+        "ci_low": 0.05500000000000001,
+        "ci_high": 0.16500000000000004,
+        "positive_classes": 9
+      },
+      "wrong": {
+        "low": 0.05,
+        "high": 0.085,
+        "delta": 0.035,
+        "ci_low": -0.009999999999999998,
+        "ci_high": 0.08000000000000002,
+        "positive_classes": 5
+      }
+    }
+  }
+}

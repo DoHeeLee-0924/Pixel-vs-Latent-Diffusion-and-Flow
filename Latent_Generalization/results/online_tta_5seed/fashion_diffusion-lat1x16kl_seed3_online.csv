@@ -1,0 +1,5 @@
+run,dataset,method,space,step,train_seconds,eval_seconds,storage_seconds,prep_seconds,target,accuracy,unknown,cap_seconds,status,eval_every_steps,n
+fashion_diffusion-lat1x16kl_seed3_online,fashion,diffusion,latent,1000,82.62730024568737,200.26930127944797,0.0,411.7,0.903735,0.8491,0.1704,353.82662832550704,running,1000,10000
+fashion_diffusion-lat1x16kl_seed3_online,fashion,diffusion,latent,2000,148.25932883378118,397.84508412797004,0.10209898557513952,411.7,0.903735,0.8792,0.1233,353.82662832550704,running,1000,10000
+fashion_diffusion-lat1x16kl_seed3_online,fashion,diffusion,latent,3000,213.91919071879238,595.3018905967474,0.80247394554317,411.7,0.903735,0.9002,0.103,353.82662832550704,running,1000,10000
+fashion_diffusion-lat1x16kl_seed3_online,fashion,diffusion,latent,4000,279.51972247473896,792.8767628381029,1.477280968800187,411.7,0.903735,0.9058,0.1011,353.82662832550704,reached,1000,10000

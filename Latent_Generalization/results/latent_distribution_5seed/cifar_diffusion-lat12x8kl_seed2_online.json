@@ -1,0 +1,14 @@
+{
+  "run": "cifar_diffusion-lat12x8kl_seed2_online",
+  "dataset": "cifar",
+  "method": "diffusion",
+  "shape": [
+    12,
+    8,
+    8
+  ],
+  "dim": 768,
+  "checkpoint": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/online_tta_5seed/cifar_diffusion-lat12x8kl_seed2_online_latest.pt",
+  "step": 178128,
+  "tta_status": "time_limit"
+}

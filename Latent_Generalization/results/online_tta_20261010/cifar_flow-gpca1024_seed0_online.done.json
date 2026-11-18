@@ -1,0 +1,18 @@
+{
+  "run": "cifar_flow-gpca1024_seed0_online",
+  "dataset": "cifar",
+  "method": "flow",
+  "space": "gpca",
+  "step": 378808,
+  "train_seconds": 6720.721212646924,
+  "eval_seconds": 285.02194041386247,
+  "storage_seconds": 18.508310325443745,
+  "prep_seconds": 3.0,
+  "target": 0.8936649999999999,
+  "accuracy": 0.2197,
+  "unknown": 0.4418,
+  "cap_seconds": 6720.704540843144,
+  "status": "time_limit",
+  "eval_every_steps": 5000,
+  "n": 10000
+}

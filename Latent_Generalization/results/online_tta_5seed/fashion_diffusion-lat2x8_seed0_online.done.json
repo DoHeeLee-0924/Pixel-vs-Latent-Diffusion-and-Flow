@@ -1,0 +1,18 @@
+{
+  "run": "fashion_diffusion-lat2x8_seed0_online",
+  "dataset": "fashion",
+  "method": "diffusion",
+  "space": "latent",
+  "step": 7404,
+  "train_seconds": 355.04551711212844,
+  "eval_seconds": 459.3048555152491,
+  "storage_seconds": 1.4159945081919432,
+  "prep_seconds": 437.8,
+  "target": 0.903735,
+  "accuracy": 0.8916,
+  "unknown": 0.1085,
+  "cap_seconds": 355.0105508705601,
+  "status": "time_limit",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

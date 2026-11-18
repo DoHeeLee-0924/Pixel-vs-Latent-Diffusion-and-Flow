@@ -1,0 +1,71 @@
+{
+  "run": "cifar_flow-lat1x32kl_seed0_online",
+  "checkpoint": "/home/ldh3122/SCLAB_2026FW/Latent_Generalization/checkpoints/online_tta_20261010/cifar_flow-lat1x32kl_seed0_online_latest.pt",
+  "step": 40143,
+  "cfg": {
+    "name": "cifar_flow-lat1x32kl_seed0_online",
+    "dataset": "cifar",
+    "method": "flow",
+    "seed": 0,
+    "steps": 100000000,
+    "batch": 128,
+    "lr": 0.0002,
+    "p_uncond": 0.1,
+    "warmup": 5000,
+    "max_minutes": null,
+    "ckpt_every_min": null,
+    "base": 128,
+    "num_res": 2,
+    "dropout": 0.1,
+    "backbone": "unet",
+    "mlp_width": 1152,
+    "mlp_depth": 6,
+    "params": 39626625,
+    "method_cfg": {
+      "kind": "flow",
+      "sigma_min": 0.0,
+      "ot": false,
+      "coupling": "independent(rectified)",
+      "t_dist": "uniform",
+      "x1_clip": 5.279423236846924
+    },
+    "space": "latent",
+    "space_cfg": {
+      "space": "latent",
+      "shape": [
+        1,
+        32,
+        32
+      ],
+      "z_ch": 1,
+      "z_hw": 32,
+      "downsamples": 0,
+      "compression": 3.0,
+      "x_clip": 5.279,
+      "latent_scale": 1.0,
+      "ae_seconds": 277.6,
+      "recon_ceiling": null
+    },
+    "kl": 1e-06,
+    "prep_seconds": 281.6,
+    "ema_decay": 0.9999,
+    "amp": true,
+    "torch": "2.10.0+cu128",
+    "guide_cfg": null,
+    "gpu": "NVIDIA RTX A6000",
+    "online_protocol": {
+      "target_fraction": 0.95,
+      "eval_every_steps": 5000,
+      "n": 10000,
+      "nfe": 100,
+      "cap_seconds": 6720.704540843144,
+      "cap_kind": "max_pixel_reach",
+      "timing": "training only, includes first-step startup; evaluation/prep/storage excluded"
+    }
+  },
+  "checkpoint_sha256": "06b2455d30fa5b3e580cfca7b7677d1c2765dfb31c523364092c7d6e544460d1",
+  "preview_seed": 0,
+  "preview_n": 20,
+  "preview_batch": 20,
+  "note": "New inference preview; official accuracy is the archived 10000-image evaluation, not these 20 images."
+}

@@ -1,0 +1,14 @@
+{
+  "run": "cifar_flow-gpca1024_seed3_online",
+  "dataset": "cifar",
+  "method": "flow",
+  "shape": [
+    1024,
+    1,
+    1
+  ],
+  "dim": 1024,
+  "checkpoint": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/online_tta_5seed/cifar_flow-gpca1024_seed3_online_latest.pt",
+  "step": 583623,
+  "tta_status": "time_limit"
+}

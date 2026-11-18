@@ -1,0 +1,14 @@
+{
+  "tta_runs": 230,
+  "generation_conditions": 46,
+  "generation_repeats": 138,
+  "boundary_models": 200,
+  "boundary_points": 200000,
+  "equal_budget_records": 300,
+  "valid_latent_trials": 204,
+  "pixel_trials": 90,
+  "training_target_failures": 6,
+  "gallery_tiles": 560,
+  "main_sections": 21,
+  "selection_and_budget_audit": "passed"
+}

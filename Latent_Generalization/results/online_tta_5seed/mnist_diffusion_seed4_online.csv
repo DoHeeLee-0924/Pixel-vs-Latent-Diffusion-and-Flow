@@ -1,0 +1,2 @@
+run,dataset,method,space,step,train_seconds,eval_seconds,storage_seconds,prep_seconds,target,accuracy,unknown,cap_seconds,status,eval_every_steps,n
+mnist_diffusion_seed4_online,mnist,diffusion,pixel,1000,187.0774147985503,556.7295509763062,0.0,0.0,0.947055,0.9671,0.1414,21600.0,reached,1000,10000

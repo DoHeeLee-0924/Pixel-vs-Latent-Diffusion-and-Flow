@@ -1,0 +1,2 @@
+run,dataset,method,space,step,train_seconds,eval_seconds,storage_seconds,prep_seconds,target,accuracy,unknown,cap_seconds,status,eval_every_steps,n
+mnist_flow_seed1_online,mnist,flow,pixel,1000,185.46638883743435,557.8254611808807,0.0,0.0,0.947055,0.9671,0.1408,21600.0,reached,1000,10000

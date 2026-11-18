@@ -1,0 +1,14 @@
+{
+  "run": "cifar_flow-umap32_seed3_online",
+  "dataset": "cifar",
+  "method": "flow",
+  "shape": [
+    32,
+    1,
+    1
+  ],
+  "dim": 32,
+  "checkpoint": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/online_tta_5seed/cifar_flow-umap32_seed3_online_latest.pt",
+  "step": 527799,
+  "tta_status": "time_limit"
+}

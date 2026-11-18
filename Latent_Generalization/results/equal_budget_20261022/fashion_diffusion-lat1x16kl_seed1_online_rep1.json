@@ -1,0 +1,7 @@
+{
+  "run": "fashion_diffusion-lat1x16kl_seed1_online",
+  "repeat": 1,
+  "group": "secondary",
+  "status": "training_target_not_reached",
+  "training_seconds": 353.6304217381403
+}

@@ -1,0 +1,7 @@
+[W1022 14:57:52.391280142 Context.cpp:534] Warning: torch.backends.cuda.preferred_blas_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+START mnist_diffusion_seed0_online repeat 0 pixel
+DONE mnist_diffusion_seed0_online_rep0 complete n 500 accuracy {'all': 0.958, 'pixel': 0.958}
+SUMMARY 1 /300; 1 complete
+START mnist_diffusion-lat1x16kl_seed0_online repeat 0 primary
+DONE mnist_diffusion-lat1x16kl_seed0_online_rep0 complete n 5500 accuracy {'all': 0.9527, 'density': 0.988, 'boundary': 1.0, 'random': 0.95}
+SUMMARY 2 /300; 2 complete

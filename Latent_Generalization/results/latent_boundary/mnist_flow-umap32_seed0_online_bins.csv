@@ -1,0 +1,11 @@
+metric,bin,n,normal,unknown,wrong
+density,1,200,0.91,0.09,0.0
+density,2,200,0.86,0.14,0.0
+density,3,200,0.885,0.11,0.005
+density,4,200,0.82,0.18,0.0
+density,5,200,0.545,0.395,0.06
+boundary,1,200,0.9,0.1,0.0
+boundary,2,200,0.89,0.11,0.0
+boundary,3,200,0.86,0.14,0.0
+boundary,4,200,0.84,0.16,0.0
+boundary,5,200,0.53,0.405,0.065

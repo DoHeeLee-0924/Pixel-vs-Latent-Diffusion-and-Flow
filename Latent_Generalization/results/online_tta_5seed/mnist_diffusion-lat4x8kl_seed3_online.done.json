@@ -1,0 +1,18 @@
+{
+  "run": "mnist_diffusion-lat4x8kl_seed3_online",
+  "dataset": "mnist",
+  "method": "diffusion",
+  "space": "latent",
+  "step": 2000,
+  "train_seconds": 103.17015568632632,
+  "eval_seconds": 116.31446453090757,
+  "storage_seconds": 0.8609135691076517,
+  "prep_seconds": 430.3,
+  "target": 0.947055,
+  "accuracy": 0.9616,
+  "unknown": 0.1401,
+  "cap_seconds": 190.0938616329804,
+  "status": "reached",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

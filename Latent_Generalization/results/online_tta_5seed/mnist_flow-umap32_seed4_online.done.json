@@ -1,0 +1,18 @@
+{
+  "run": "mnist_flow-umap32_seed4_online",
+  "dataset": "mnist",
+  "method": "flow",
+  "space": "umap",
+  "step": 3000,
+  "train_seconds": 37.240892708301544,
+  "eval_seconds": 10.406028147786856,
+  "storage_seconds": 1.543669631704688,
+  "prep_seconds": 57.7,
+  "target": 0.947055,
+  "accuracy": 0.9491,
+  "unknown": 0.1702,
+  "cap_seconds": 190.86217819992453,
+  "status": "reached",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

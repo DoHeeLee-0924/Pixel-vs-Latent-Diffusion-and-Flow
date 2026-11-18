@@ -1,0 +1,18 @@
+{
+  "run": "mnist_diffusion-pca2x8_seed0_online",
+  "dataset": "mnist",
+  "method": "diffusion",
+  "space": "pca",
+  "step": 3813,
+  "train_seconds": 185.85959030129015,
+  "eval_seconds": 228.66313542053103,
+  "storage_seconds": 0.693246309645474,
+  "prep_seconds": 0.4,
+  "target": 0.947055,
+  "accuracy": 0.7728,
+  "unknown": 0.8601,
+  "cap_seconds": 185.83554005995393,
+  "status": "time_limit",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

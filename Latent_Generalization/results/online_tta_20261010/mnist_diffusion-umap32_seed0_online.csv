@@ -1,0 +1,4 @@
+run,dataset,method,space,step,train_seconds,eval_seconds,storage_seconds,prep_seconds,target,accuracy,unknown,cap_seconds,status,eval_every_steps,n
+mnist_diffusion-umap32_seed0_online,mnist,diffusion,umap,1000,14.446265288628638,4.396918726153672,0.0,65.8,0.947055,0.8294,0.5043,185.83554005995393,running,1000,10000
+mnist_diffusion-umap32_seed0_online,mnist,diffusion,umap,2000,29.556539080105722,8.547787602990866,0.2147260345518589,65.8,0.947055,0.934,0.2377,185.83554005995393,running,1000,10000
+mnist_diffusion-umap32_seed0_online,mnist,diffusion,umap,3000,46.18553768005222,13.024386289529502,0.44362119026482105,65.8,0.947055,0.9486,0.1865,185.83554005995393,reached,1000,10000

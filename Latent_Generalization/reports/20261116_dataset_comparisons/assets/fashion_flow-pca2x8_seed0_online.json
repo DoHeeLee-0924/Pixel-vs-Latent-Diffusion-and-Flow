@@ -1,0 +1,69 @@
+{
+  "run": "fashion_flow-pca2x8_seed0_online",
+  "checkpoint": "/home/ldh3122/SCLAB_2026FW/Latent_Generalization/checkpoints/online_tta_20261010/fashion_flow-pca2x8_seed0_online_latest.pt",
+  "step": 7429,
+  "cfg": {
+    "name": "fashion_flow-pca2x8_seed0_online",
+    "dataset": "fashion",
+    "method": "flow",
+    "seed": 0,
+    "steps": 100000000,
+    "batch": 128,
+    "lr": 0.0002,
+    "p_uncond": 0.1,
+    "warmup": 1500,
+    "max_minutes": null,
+    "ckpt_every_min": null,
+    "base": 128,
+    "num_res": 2,
+    "dropout": 0.1,
+    "backbone": "unet",
+    "mlp_width": 1152,
+    "mlp_depth": 6,
+    "params": 42586882,
+    "method_cfg": {
+      "kind": "flow",
+      "sigma_min": 0.0,
+      "ot": false,
+      "coupling": "independent(rectified)",
+      "t_dist": "uniform",
+      "x1_clip": 4.397266387939453
+    },
+    "space": "pca",
+    "space_cfg": {
+      "space": "pca",
+      "shape": [
+        2,
+        8,
+        8
+      ],
+      "z_ch": 2,
+      "z_hw": 8,
+      "patch": 4,
+      "compression": 8.0,
+      "x_clip": 4.397,
+      "prep_seconds": 0.5
+    },
+    "kl": 0.0,
+    "prep_seconds": 0.7,
+    "ema_decay": 0.9999,
+    "amp": true,
+    "torch": "2.10.0+cu128",
+    "guide_cfg": null,
+    "gpu": "NVIDIA RTX A6000",
+    "online_protocol": {
+      "target_fraction": 0.95,
+      "eval_every_steps": 1000,
+      "n": 10000,
+      "nfe": 100,
+      "cap_seconds": 355.0105508705601,
+      "cap_kind": "max_pixel_reach",
+      "timing": "training only, includes first-step startup; evaluation/prep/storage excluded"
+    }
+  },
+  "checkpoint_sha256": "92e5ee843e1944b901b715b0caf48a1b80576c299509d0afdd164d38a4117719",
+  "preview_seed": 0,
+  "preview_n": 20,
+  "preview_batch": 20,
+  "note": "New inference preview; official accuracy is the archived 10000-image evaluation, not these 20 images."
+}

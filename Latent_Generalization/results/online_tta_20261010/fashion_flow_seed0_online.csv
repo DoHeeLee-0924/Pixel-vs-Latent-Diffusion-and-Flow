@@ -1,0 +1,3 @@
+run,dataset,method,space,step,train_seconds,eval_seconds,storage_seconds,prep_seconds,target,accuracy,unknown,cap_seconds,status,eval_every_steps,n
+fashion_flow_seed0_online,fashion,flow,pixel,1000,186.3008708609268,558.077949189581,0.0,0.0,0.903735,0.8878,0.1463,21600.0,running,1000,10000
+fashion_flow_seed0_online,fashion,flow,pixel,2000,353.2923137601465,1110.4530909303576,0.10847001522779465,0.0,0.903735,0.9169,0.0968,21600.0,reached,1000,10000

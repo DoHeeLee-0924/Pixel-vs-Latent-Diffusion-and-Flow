@@ -1,0 +1,14 @@
+{
+  "run": "mnist_flow-lat4x8kl_seed3_online",
+  "dataset": "mnist",
+  "method": "flow",
+  "shape": [
+    4,
+    8,
+    8
+  ],
+  "dim": 256,
+  "checkpoint": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/online_tta_5seed/mnist_flow-lat4x8kl_seed3_online_latest.pt",
+  "step": 2000,
+  "tta_status": "reached"
+}

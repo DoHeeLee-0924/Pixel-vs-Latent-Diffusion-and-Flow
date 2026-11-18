@@ -1,0 +1,18 @@
+{
+  "run": "mnist_flow_seed4_online",
+  "dataset": "mnist",
+  "method": "flow",
+  "space": "pixel",
+  "step": 1000,
+  "train_seconds": 190.86217819992453,
+  "eval_seconds": 557.17953929957,
+  "storage_seconds": 0.11190060153603554,
+  "prep_seconds": 0.0,
+  "target": 0.947055,
+  "accuracy": 0.966,
+  "unknown": 0.138,
+  "cap_seconds": 21600.0,
+  "status": "reached",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

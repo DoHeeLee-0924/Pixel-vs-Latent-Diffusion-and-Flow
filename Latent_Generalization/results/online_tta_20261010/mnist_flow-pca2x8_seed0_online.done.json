@@ -1,0 +1,18 @@
+{
+  "run": "mnist_flow-pca2x8_seed0_online",
+  "dataset": "mnist",
+  "method": "flow",
+  "space": "pca",
+  "step": 3667,
+  "train_seconds": 185.85915764421225,
+  "eval_seconds": 227.2661419492215,
+  "storage_seconds": 0.7069523455575109,
+  "prep_seconds": 0.4,
+  "target": 0.947055,
+  "accuracy": 0.7721,
+  "unknown": 0.8595,
+  "cap_seconds": 185.83554005995393,
+  "status": "time_limit",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

@@ -1,0 +1,4 @@
+run,dataset,method,space,step,train_seconds,eval_seconds,storage_seconds,prep_seconds,target,accuracy,unknown,cap_seconds,status,eval_every_steps,n
+mnist_flow-umap32_seed0_online,mnist,flow,umap,1000,14.490692446008325,3.6190353389829397,0.0,66.8,0.947055,0.9125,0.3378,185.83554005995393,running,1000,10000
+mnist_flow-umap32_seed0_online,mnist,flow,umap,2000,29.77203942835331,7.432577679865062,0.14257103577256203,66.8,0.947055,0.9421,0.2188,185.83554005995393,running,1000,10000
+mnist_flow-umap32_seed0_online,mnist,flow,umap,3000,45.88992119114846,11.161936952732503,0.39382984209805727,66.8,0.947055,0.9534,0.1692,185.83554005995393,reached,1000,10000

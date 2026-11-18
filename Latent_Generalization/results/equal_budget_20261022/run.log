@@ -1,0 +1,1688 @@
+[W1022 15:01:36.188383764 Context.cpp:534] Warning: torch.backends.cuda.preferred_blas_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+START mnist_diffusion_seed0_online repeat 0 pixel
+START mnist_diffusion-lat1x16kl_seed0_online repeat 0 primary
+START mnist_diffusion-lat2x8_seed0_online repeat 0 primary
+PROGRESS mnist_diffusion-lat2x8_seed0_online_rep0 n 10000 used 75.9 budget 109.4
+DONE mnist_diffusion-lat2x8_seed0_online_rep0 complete n 14200 accuracy {'all': 0.9663, 'density': 0.994, 'boundary': 1.0, 'random': 0.972}
+SUMMARY 3 /300; 3 complete
+START mnist_diffusion-lat2x8kl_seed0_online repeat 0 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed0_online_rep0 n 10000 used 76.7 budget 114.7
+DONE mnist_diffusion-lat2x8kl_seed0_online_rep0 complete n 14800 accuracy {'all': 0.9692, 'density': 0.994, 'boundary': 0.998, 'random': 0.966}
+SUMMARY 4 /300; 4 complete
+START mnist_diffusion-lat4x8kl_seed0_online repeat 0 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed0_online_rep0 n 10000 used 76.3 budget 101.9
+DONE mnist_diffusion-lat4x8kl_seed0_online_rep0 complete n 13100 accuracy {'all': 0.9571, 'density': 0.994, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 5 /300; 5 complete
+START mnist_diffusion-umap32_seed0_online repeat 0 primary
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 10000 used 10.0 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 20000 used 20.1 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 30000 used 30.2 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 40000 used 40.3 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 50000 used 50.4 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 60000 used 60.5 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 70000 used 70.7 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 80000 used 80.8 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 90000 used 91.0 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 100000 used 101.2 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 110000 used 111.4 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 120000 used 121.5 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 130000 used 131.7 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 140000 used 141.8 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 150000 used 152.0 budget 168.6
+PROGRESS mnist_diffusion-umap32_seed0_online_rep0 n 160000 used 162.2 budget 168.6
+DONE mnist_diffusion-umap32_seed0_online_rep0 complete n 165300 accuracy {'all': 0.9487, 'density': 1.0, 'boundary': 1.0, 'random': 0.934}
+SUMMARY 6 /300; 6 complete
+START mnist_diffusion_seed0_online repeat 1 pixel
+DONE mnist_diffusion_seed0_online_rep1 complete n 500 accuracy {'all': 0.964, 'pixel': 0.964}
+SUMMARY 7 /300; 7 complete
+START mnist_diffusion-lat1x16kl_seed0_online repeat 1 primary
+DONE mnist_diffusion-lat1x16kl_seed0_online_rep1 complete n 5500 accuracy {'all': 0.9551, 'density': 0.998, 'boundary': 0.998, 'random': 0.968}
+SUMMARY 8 /300; 8 complete
+START mnist_diffusion-lat2x8_seed0_online repeat 1 primary
+PROGRESS mnist_diffusion-lat2x8_seed0_online_rep1 n 10000 used 76.8 budget 110.1
+DONE mnist_diffusion-lat2x8_seed0_online_rep1 complete n 14100 accuracy {'all': 0.9682, 'density': 0.992, 'boundary': 0.998, 'random': 0.956}
+SUMMARY 9 /300; 9 complete
+START mnist_diffusion-lat2x8kl_seed0_online repeat 1 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed0_online_rep1 n 10000 used 76.7 budget 115.3
+DONE mnist_diffusion-lat2x8kl_seed0_online_rep1 complete n 14800 accuracy {'all': 0.9684, 'density': 0.992, 'boundary': 0.998, 'random': 0.98}
+SUMMARY 10 /300; 10 complete
+START mnist_diffusion-lat4x8kl_seed0_online repeat 1 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed0_online_rep1 n 10000 used 76.5 budget 102.5
+DONE mnist_diffusion-lat4x8kl_seed0_online_rep1 complete n 13200 accuracy {'all': 0.9599, 'density': 0.984, 'boundary': 0.998, 'random': 0.956}
+SUMMARY 11 /300; 11 complete
+START mnist_diffusion-umap32_seed0_online repeat 1 primary
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 10000 used 10.1 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 20000 used 20.2 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 30000 used 30.3 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 40000 used 40.4 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 50000 used 50.5 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 60000 used 60.7 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 70000 used 70.9 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 80000 used 81.0 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 90000 used 91.1 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 100000 used 101.3 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 110000 used 111.5 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 120000 used 121.6 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 130000 used 131.8 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 140000 used 141.9 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 150000 used 152.0 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep1 n 160000 used 162.1 budget 169.3
+DONE mnist_diffusion-umap32_seed0_online_rep1 complete n 166000 accuracy {'all': 0.9476, 'density': 1.0, 'boundary': 1.0, 'random': 0.942}
+SUMMARY 12 /300; 12 complete
+START mnist_diffusion_seed0_online repeat 2 pixel
+DONE mnist_diffusion_seed0_online_rep2 complete n 500 accuracy {'all': 0.942, 'pixel': 0.942}
+SUMMARY 13 /300; 13 complete
+START mnist_diffusion-lat1x16kl_seed0_online repeat 2 primary
+DONE mnist_diffusion-lat1x16kl_seed0_online_rep2 complete n 5500 accuracy {'all': 0.9536, 'density': 0.99, 'boundary': 1.0, 'random': 0.946}
+SUMMARY 14 /300; 14 complete
+START mnist_diffusion-lat2x8_seed0_online repeat 2 primary
+PROGRESS mnist_diffusion-lat2x8_seed0_online_rep2 n 10000 used 76.5 budget 110.1
+DONE mnist_diffusion-lat2x8_seed0_online_rep2 complete n 14200 accuracy {'all': 0.9704, 'density': 0.996, 'boundary': 1.0, 'random': 0.962}
+SUMMARY 15 /300; 15 complete
+START mnist_diffusion-lat2x8kl_seed0_online repeat 2 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed0_online_rep2 n 10000 used 76.6 budget 115.3
+DONE mnist_diffusion-lat2x8kl_seed0_online_rep2 complete n 14900 accuracy {'all': 0.9688, 'density': 0.996, 'boundary': 0.998, 'random': 0.968}
+SUMMARY 16 /300; 16 complete
+START mnist_diffusion-lat4x8kl_seed0_online repeat 2 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed0_online_rep2 n 10000 used 76.5 budget 102.5
+DONE mnist_diffusion-lat4x8kl_seed0_online_rep2 complete n 13200 accuracy {'all': 0.961, 'density': 0.994, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 17 /300; 17 complete
+START mnist_diffusion-umap32_seed0_online repeat 2 primary
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 10000 used 10.0 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 20000 used 20.1 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 30000 used 30.2 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 40000 used 40.2 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 50000 used 50.3 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 60000 used 60.4 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 70000 used 70.5 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 80000 used 80.6 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 90000 used 90.7 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 100000 used 100.8 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 110000 used 110.9 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 120000 used 121.0 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 130000 used 131.1 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 140000 used 141.1 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 150000 used 151.2 budget 169.3
+PROGRESS mnist_diffusion-umap32_seed0_online_rep2 n 160000 used 161.3 budget 169.3
+DONE mnist_diffusion-umap32_seed0_online_rep2 complete n 166800 accuracy {'all': 0.948, 'density': 1.0, 'boundary': 1.0, 'random': 0.938}
+SUMMARY 18 /300; 18 complete
+START mnist_flow_seed0_online repeat 0 pixel
+DONE mnist_flow_seed0_online_rep0 complete n 500 accuracy {'all': 0.968, 'pixel': 0.968}
+SUMMARY 19 /300; 19 complete
+START mnist_flow-lat1x16kl_seed0_online repeat 0 primary
+DONE mnist_flow-lat1x16kl_seed0_online_rep0 complete n 5600 accuracy {'all': 0.953, 'density': 0.998, 'boundary': 1.0, 'random': 0.952}
+SUMMARY 20 /300; 20 complete
+START mnist_flow-lat2x8_seed0_online repeat 0 primary
+PROGRESS mnist_flow-lat2x8_seed0_online_rep0 n 10000 used 75.0 budget 111.0
+DONE mnist_flow-lat2x8_seed0_online_rep0 complete n 14600 accuracy {'all': 0.9665, 'density': 0.99, 'boundary': 1.0, 'random': 0.974}
+SUMMARY 21 /300; 21 complete
+START mnist_flow-lat2x8kl_seed0_online repeat 0 primary
+PROGRESS mnist_flow-lat2x8kl_seed0_online_rep0 n 10000 used 74.9 budget 108.3
+DONE mnist_flow-lat2x8kl_seed0_online_rep0 complete n 14200 accuracy {'all': 0.9695, 'density': 0.996, 'boundary': 0.998, 'random': 0.962}
+SUMMARY 22 /300; 22 complete
+START mnist_flow-lat4x8kl_seed0_online repeat 0 primary
+PROGRESS mnist_flow-lat4x8kl_seed0_online_rep0 n 10000 used 75.0 budget 114.7
+DONE mnist_flow-lat4x8kl_seed0_online_rep0 complete n 15100 accuracy {'all': 0.956, 'density': 0.99, 'boundary': 1.0, 'random': 0.952}
+SUMMARY 23 /300; 23 complete
+START mnist_flow-umap32_seed0_online repeat 0 primary
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 10000 used 8.5 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 20000 used 17.1 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 30000 used 25.6 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 40000 used 34.2 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 50000 used 42.7 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 60000 used 51.2 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 70000 used 59.8 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 80000 used 68.3 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 90000 used 76.9 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 100000 used 85.4 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 110000 used 94.0 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 120000 used 102.6 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 130000 used 111.1 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 140000 used 119.6 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 150000 used 128.2 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 160000 used 136.7 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 170000 used 145.3 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 180000 used 153.8 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep0 n 190000 used 162.4 budget 168.8
+DONE mnist_flow-umap32_seed0_online_rep0 complete n 196200 accuracy {'all': 0.9513, 'density': 1.0, 'boundary': 1.0, 'random': 0.932}
+SUMMARY 24 /300; 24 complete
+START mnist_flow_seed0_online repeat 1 pixel
+DONE mnist_flow_seed0_online_rep1 complete n 500 accuracy {'all': 0.956, 'pixel': 0.956}
+SUMMARY 25 /300; 25 complete
+START mnist_flow-lat1x16kl_seed0_online repeat 1 primary
+DONE mnist_flow-lat1x16kl_seed0_online_rep1 complete n 5600 accuracy {'all': 0.9591, 'density': 0.998, 'boundary': 1.0, 'random': 0.964}
+SUMMARY 26 /300; 26 complete
+START mnist_flow-lat2x8_seed0_online repeat 1 primary
+PROGRESS mnist_flow-lat2x8_seed0_online_rep1 n 10000 used 75.0 budget 111.0
+DONE mnist_flow-lat2x8_seed0_online_rep1 complete n 14600 accuracy {'all': 0.9673, 'density': 0.994, 'boundary': 1.0, 'random': 0.962}
+SUMMARY 27 /300; 27 complete
+START mnist_flow-lat2x8kl_seed0_online repeat 1 primary
+PROGRESS mnist_flow-lat2x8kl_seed0_online_rep1 n 10000 used 75.0 budget 108.3
+DONE mnist_flow-lat2x8kl_seed0_online_rep1 complete n 14200 accuracy {'all': 0.967, 'density': 0.994, 'boundary': 0.998, 'random': 0.97}
+SUMMARY 28 /300; 28 complete
+START mnist_flow-lat4x8kl_seed0_online repeat 1 primary
+PROGRESS mnist_flow-lat4x8kl_seed0_online_rep1 n 10000 used 74.9 budget 114.7
+DONE mnist_flow-lat4x8kl_seed0_online_rep1 complete n 15100 accuracy {'all': 0.9581, 'density': 0.988, 'boundary': 1.0, 'random': 0.956}
+SUMMARY 29 /300; 29 complete
+START mnist_flow-umap32_seed0_online repeat 1 primary
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 10000 used 8.5 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 20000 used 17.1 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 30000 used 25.6 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 40000 used 34.2 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 50000 used 42.7 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 60000 used 51.3 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 70000 used 59.8 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 80000 used 68.4 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 90000 used 77.0 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 100000 used 85.5 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 110000 used 94.1 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 120000 used 102.7 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 130000 used 111.2 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 140000 used 119.8 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 150000 used 128.4 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 160000 used 136.9 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 170000 used 145.5 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 180000 used 154.1 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep1 n 190000 used 162.7 budget 168.8
+DONE mnist_flow-umap32_seed0_online_rep1 complete n 195900 accuracy {'all': 0.9512, 'density': 1.0, 'boundary': 1.0, 'random': 0.95}
+SUMMARY 30 /300; 30 complete
+START mnist_flow_seed0_online repeat 2 pixel
+DONE mnist_flow_seed0_online_rep2 complete n 500 accuracy {'all': 0.952, 'pixel': 0.952}
+SUMMARY 31 /300; 31 complete
+START mnist_flow-lat1x16kl_seed0_online repeat 2 primary
+DONE mnist_flow-lat1x16kl_seed0_online_rep2 complete n 5600 accuracy {'all': 0.9584, 'density': 0.988, 'boundary': 1.0, 'random': 0.96}
+SUMMARY 32 /300; 32 complete
+START mnist_flow-lat2x8_seed0_online repeat 2 primary
+PROGRESS mnist_flow-lat2x8_seed0_online_rep2 n 10000 used 75.0 budget 111.0
+DONE mnist_flow-lat2x8_seed0_online_rep2 complete n 14600 accuracy {'all': 0.9703, 'density': 1.0, 'boundary': 1.0, 'random': 0.966}
+SUMMARY 33 /300; 33 complete
+START mnist_flow-lat2x8kl_seed0_online repeat 2 primary
+PROGRESS mnist_flow-lat2x8kl_seed0_online_rep2 n 10000 used 74.9 budget 108.3
+DONE mnist_flow-lat2x8kl_seed0_online_rep2 complete n 14200 accuracy {'all': 0.9676, 'density': 0.99, 'boundary': 0.998, 'random': 0.966}
+SUMMARY 34 /300; 34 complete
+START mnist_flow-lat4x8kl_seed0_online repeat 2 primary
+PROGRESS mnist_flow-lat4x8kl_seed0_online_rep2 n 10000 used 75.0 budget 114.7
+DONE mnist_flow-lat4x8kl_seed0_online_rep2 complete n 15100 accuracy {'all': 0.9583, 'density': 0.996, 'boundary': 1.0, 'random': 0.954}
+SUMMARY 35 /300; 35 complete
+START mnist_flow-umap32_seed0_online repeat 2 primary
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 10000 used 8.5 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 20000 used 17.0 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 30000 used 25.5 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 40000 used 34.1 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 50000 used 42.6 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 60000 used 51.1 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 70000 used 59.7 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 80000 used 68.2 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 90000 used 76.8 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 100000 used 85.3 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 110000 used 93.8 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 120000 used 102.4 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 130000 used 111.0 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 140000 used 119.6 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 150000 used 128.1 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 160000 used 136.7 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 170000 used 145.2 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 180000 used 153.8 budget 168.8
+PROGRESS mnist_flow-umap32_seed0_online_rep2 n 190000 used 162.3 budget 168.8
+DONE mnist_flow-umap32_seed0_online_rep2 complete n 196300 accuracy {'all': 0.9517, 'density': 1.0, 'boundary': 1.0, 'random': 0.934}
+SUMMARY 36 /300; 36 complete
+START mnist_diffusion_seed1_online repeat 0 pixel
+DONE mnist_diffusion_seed1_online_rep0 complete n 500 accuracy {'all': 0.956, 'pixel': 0.956}
+SUMMARY 37 /300; 37 complete
+START mnist_diffusion-lat1x16kl_seed1_online repeat 0 primary
+DONE mnist_diffusion-lat1x16kl_seed1_online_rep0 complete n 4600 accuracy {'all': 0.9513, 'density': 0.994, 'boundary': 1.0, 'random': 0.95}
+SUMMARY 38 /300; 38 complete
+START mnist_diffusion-lat2x8_seed1_online repeat 0 primary
+PROGRESS mnist_diffusion-lat2x8_seed1_online_rep0 n 10000 used 76.6 budget 96.6
+DONE mnist_diffusion-lat2x8_seed1_online_rep0 complete n 12400 accuracy {'all': 0.965, 'density': 0.982, 'boundary': 0.998, 'random': 0.966}
+SUMMARY 39 /300; 39 complete
+START mnist_diffusion-lat2x8kl_seed1_online repeat 0 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed1_online_rep0 n 10000 used 76.6 budget 97.4
+DONE mnist_diffusion-lat2x8kl_seed1_online_rep0 complete n 12500 accuracy {'all': 0.9702, 'density': 0.988, 'boundary': 1.0, 'random': 0.976}
+SUMMARY 40 /300; 40 complete
+START mnist_diffusion-lat4x8kl_seed1_online repeat 0 primary
+DONE mnist_diffusion-lat4x8kl_seed1_online_rep0 complete n 9200 accuracy {'all': 0.9577, 'density': 0.988, 'boundary': 1.0, 'random': 0.948}
+SUMMARY 41 /300; 41 complete
+START mnist_diffusion-umap32_seed1_online repeat 0 primary
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 10000 used 10.1 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 20000 used 20.1 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 30000 used 30.2 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 40000 used 40.2 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 50000 used 50.3 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 60000 used 60.4 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 70000 used 70.5 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 80000 used 80.6 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 90000 used 90.7 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 100000 used 100.9 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 110000 used 111.0 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 120000 used 121.1 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 130000 used 131.2 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep0 n 140000 used 141.3 budget 143.4
+DONE mnist_diffusion-umap32_seed1_online_rep0 complete n 141000 accuracy {'all': 0.9459, 'density': 1.0, 'boundary': 1.0, 'random': 0.952}
+SUMMARY 42 /300; 42 complete
+START mnist_diffusion_seed1_online repeat 1 pixel
+DONE mnist_diffusion_seed1_online_rep1 complete n 500 accuracy {'all': 0.968, 'pixel': 0.968}
+SUMMARY 43 /300; 43 complete
+START mnist_diffusion-lat1x16kl_seed1_online repeat 1 primary
+DONE mnist_diffusion-lat1x16kl_seed1_online_rep1 complete n 4600 accuracy {'all': 0.9526, 'density': 0.994, 'boundary': 1.0, 'random': 0.954}
+SUMMARY 44 /300; 44 complete
+START mnist_diffusion-lat2x8_seed1_online repeat 1 primary
+PROGRESS mnist_diffusion-lat2x8_seed1_online_rep1 n 10000 used 76.5 budget 96.6
+DONE mnist_diffusion-lat2x8_seed1_online_rep1 complete n 12400 accuracy {'all': 0.968, 'density': 0.988, 'boundary': 0.998, 'random': 0.978}
+SUMMARY 45 /300; 45 complete
+START mnist_diffusion-lat2x8kl_seed1_online repeat 1 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed1_online_rep1 n 10000 used 76.6 budget 97.4
+DONE mnist_diffusion-lat2x8kl_seed1_online_rep1 complete n 12500 accuracy {'all': 0.969, 'density': 0.998, 'boundary': 0.998, 'random': 0.976}
+SUMMARY 46 /300; 46 complete
+START mnist_diffusion-lat4x8kl_seed1_online repeat 1 primary
+DONE mnist_diffusion-lat4x8kl_seed1_online_rep1 complete n 9200 accuracy {'all': 0.958, 'density': 0.988, 'boundary': 1.0, 'random': 0.946}
+SUMMARY 47 /300; 47 complete
+START mnist_diffusion-umap32_seed1_online repeat 1 primary
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 10000 used 10.1 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 20000 used 20.2 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 30000 used 30.3 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 40000 used 40.4 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 50000 used 50.5 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 60000 used 60.6 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 70000 used 70.7 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 80000 used 80.9 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 90000 used 91.0 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 100000 used 101.2 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 110000 used 111.3 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 120000 used 121.4 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 130000 used 131.6 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep1 n 140000 used 141.7 budget 143.4
+DONE mnist_diffusion-umap32_seed1_online_rep1 complete n 140600 accuracy {'all': 0.9455, 'density': 1.0, 'boundary': 1.0, 'random': 0.952}
+SUMMARY 48 /300; 48 complete
+START mnist_diffusion_seed1_online repeat 2 pixel
+DONE mnist_diffusion_seed1_online_rep2 complete n 500 accuracy {'all': 0.964, 'pixel': 0.964}
+SUMMARY 49 /300; 49 complete
+START mnist_diffusion-lat1x16kl_seed1_online repeat 2 primary
+DONE mnist_diffusion-lat1x16kl_seed1_online_rep2 complete n 4600 accuracy {'all': 0.9509, 'density': 0.992, 'boundary': 1.0, 'random': 0.944}
+SUMMARY 50 /300; 50 complete
+START mnist_diffusion-lat2x8_seed1_online repeat 2 primary
+PROGRESS mnist_diffusion-lat2x8_seed1_online_rep2 n 10000 used 76.5 budget 96.6
+DONE mnist_diffusion-lat2x8_seed1_online_rep2 complete n 12400 accuracy {'all': 0.9678, 'density': 0.996, 'boundary': 1.0, 'random': 0.954}
+SUMMARY 51 /300; 51 complete
+START mnist_diffusion-lat2x8kl_seed1_online repeat 2 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed1_online_rep2 n 10000 used 76.6 budget 97.4
+DONE mnist_diffusion-lat2x8kl_seed1_online_rep2 complete n 12500 accuracy {'all': 0.9678, 'density': 0.996, 'boundary': 1.0, 'random': 0.97}
+SUMMARY 52 /300; 52 complete
+START mnist_diffusion-lat4x8kl_seed1_online repeat 2 primary
+DONE mnist_diffusion-lat4x8kl_seed1_online_rep2 complete n 9200 accuracy {'all': 0.9567, 'density': 0.992, 'boundary': 1.0, 'random': 0.978}
+SUMMARY 53 /300; 53 complete
+START mnist_diffusion-umap32_seed1_online repeat 2 primary
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 10000 used 10.1 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 20000 used 20.2 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 30000 used 30.2 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 40000 used 40.3 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 50000 used 50.4 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 60000 used 60.5 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 70000 used 70.6 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 80000 used 80.7 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 90000 used 90.8 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 100000 used 100.9 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 110000 used 111.1 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 120000 used 121.2 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 130000 used 131.3 budget 143.4
+PROGRESS mnist_diffusion-umap32_seed1_online_rep2 n 140000 used 141.4 budget 143.4
+DONE mnist_diffusion-umap32_seed1_online_rep2 complete n 140900 accuracy {'all': 0.9453, 'density': 1.0, 'boundary': 1.0, 'random': 0.942}
+SUMMARY 54 /300; 54 complete
+START mnist_flow_seed1_online repeat 0 pixel
+DONE mnist_flow_seed1_online_rep0 complete n 500 accuracy {'all': 0.968, 'pixel': 0.968}
+SUMMARY 55 /300; 55 complete
+START mnist_flow-lat1x16kl_seed1_online repeat 0 primary
+DONE mnist_flow-lat1x16kl_seed1_online_rep0 complete n 5200 accuracy {'all': 0.9556, 'density': 1.0, 'boundary': 0.998, 'random': 0.956}
+SUMMARY 56 /300; 56 complete
+START mnist_flow-lat2x8_seed1_online repeat 0 primary
+PROGRESS mnist_flow-lat2x8_seed1_online_rep0 n 10000 used 75.1 budget 80.7
+DONE mnist_flow-lat2x8_seed1_online_rep0 complete n 10500 accuracy {'all': 0.9634, 'density': 0.992, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 57 /300; 57 complete
+START mnist_flow-lat2x8kl_seed1_online repeat 0 primary
+PROGRESS mnist_flow-lat2x8kl_seed1_online_rep0 n 10000 used 74.9 budget 98.4
+DONE mnist_flow-lat2x8kl_seed1_online_rep0 complete n 12900 accuracy {'all': 0.9707, 'density': 0.99, 'boundary': 0.998, 'random': 0.97}
+SUMMARY 58 /300; 58 complete
+START mnist_flow-lat4x8kl_seed1_online repeat 0 primary
+DONE mnist_flow-lat4x8kl_seed1_online_rep0 complete n 9900 accuracy {'all': 0.9609, 'density': 0.992, 'boundary': 1.0, 'random': 0.97}
+SUMMARY 59 /300; 59 complete
+START mnist_flow-umap32_seed1_online repeat 0 primary
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 10000 used 8.5 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 20000 used 17.1 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 30000 used 25.6 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 40000 used 34.2 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 50000 used 42.7 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 60000 used 51.3 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 70000 used 59.8 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 80000 used 68.3 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 90000 used 76.9 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 100000 used 85.4 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 110000 used 94.0 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 120000 used 102.5 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 130000 used 111.1 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 140000 used 119.6 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 150000 used 128.1 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 160000 used 136.7 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 170000 used 145.2 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep0 n 180000 used 153.7 budget 161.5
+DONE mnist_flow-umap32_seed1_online_rep0 complete n 187800 accuracy {'all': 0.9489, 'density': 1.0, 'boundary': 1.0, 'random': 0.95}
+SUMMARY 60 /300; 60 complete
+START mnist_flow_seed1_online repeat 1 pixel
+DONE mnist_flow_seed1_online_rep1 complete n 500 accuracy {'all': 0.96, 'pixel': 0.96}
+SUMMARY 61 /300; 61 complete
+START mnist_flow-lat1x16kl_seed1_online repeat 1 primary
+DONE mnist_flow-lat1x16kl_seed1_online_rep1 complete n 5200 accuracy {'all': 0.9575, 'density': 0.996, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 62 /300; 62 complete
+START mnist_flow-lat2x8_seed1_online repeat 1 primary
+PROGRESS mnist_flow-lat2x8_seed1_online_rep1 n 10000 used 75.1 budget 80.8
+DONE mnist_flow-lat2x8_seed1_online_rep1 complete n 10500 accuracy {'all': 0.9677, 'density': 0.996, 'boundary': 1.0, 'random': 0.964}
+SUMMARY 63 /300; 63 complete
+START mnist_flow-lat2x8kl_seed1_online repeat 1 primary
+PROGRESS mnist_flow-lat2x8kl_seed1_online_rep1 n 10000 used 74.9 budget 98.4
+DONE mnist_flow-lat2x8kl_seed1_online_rep1 complete n 12900 accuracy {'all': 0.9694, 'density': 0.996, 'boundary': 0.998, 'random': 0.978}
+SUMMARY 64 /300; 64 complete
+START mnist_flow-lat4x8kl_seed1_online repeat 1 primary
+DONE mnist_flow-lat4x8kl_seed1_online_rep1 complete n 9900 accuracy {'all': 0.9586, 'density': 0.992, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 65 /300; 65 complete
+START mnist_flow-umap32_seed1_online repeat 1 primary
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 10000 used 8.5 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 20000 used 17.0 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 30000 used 25.5 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 40000 used 34.1 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 50000 used 42.6 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 60000 used 51.1 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 70000 used 59.7 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 80000 used 68.2 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 90000 used 76.8 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 100000 used 85.3 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 110000 used 93.9 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 120000 used 102.4 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 130000 used 111.0 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 140000 used 119.5 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 150000 used 128.0 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 160000 used 136.6 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 170000 used 145.1 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep1 n 180000 used 153.6 budget 161.5
+DONE mnist_flow-umap32_seed1_online_rep1 complete n 187900 accuracy {'all': 0.9476, 'density': 1.0, 'boundary': 1.0, 'random': 0.954}
+SUMMARY 66 /300; 66 complete
+START mnist_flow_seed1_online repeat 2 pixel
+DONE mnist_flow_seed1_online_rep2 complete n 500 accuracy {'all': 0.968, 'pixel': 0.968}
+SUMMARY 67 /300; 67 complete
+START mnist_flow-lat1x16kl_seed1_online repeat 2 primary
+DONE mnist_flow-lat1x16kl_seed1_online_rep2 complete n 5200 accuracy {'all': 0.9571, 'density': 0.986, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 68 /300; 68 complete
+START mnist_flow-lat2x8_seed1_online repeat 2 primary
+PROGRESS mnist_flow-lat2x8_seed1_online_rep2 n 10000 used 75.1 budget 80.8
+DONE mnist_flow-lat2x8_seed1_online_rep2 complete n 10500 accuracy {'all': 0.971, 'density': 0.996, 'boundary': 1.0, 'random': 0.97}
+SUMMARY 69 /300; 69 complete
+START mnist_flow-lat2x8kl_seed1_online repeat 2 primary
+PROGRESS mnist_flow-lat2x8kl_seed1_online_rep2 n 10000 used 74.9 budget 98.4
+DONE mnist_flow-lat2x8kl_seed1_online_rep2 complete n 12900 accuracy {'all': 0.9693, 'density': 0.994, 'boundary': 1.0, 'random': 0.976}
+SUMMARY 70 /300; 70 complete
+START mnist_flow-lat4x8kl_seed1_online repeat 2 primary
+DONE mnist_flow-lat4x8kl_seed1_online_rep2 complete n 9900 accuracy {'all': 0.9584, 'density': 0.992, 'boundary': 1.0, 'random': 0.962}
+SUMMARY 71 /300; 71 complete
+START mnist_flow-umap32_seed1_online repeat 2 primary
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 10000 used 8.5 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 20000 used 17.0 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 30000 used 25.5 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 40000 used 34.1 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 50000 used 42.6 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 60000 used 51.1 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 70000 used 59.6 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 80000 used 68.1 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 90000 used 76.7 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 100000 used 85.2 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 110000 used 93.8 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 120000 used 102.3 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 130000 used 110.9 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 140000 used 119.4 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 150000 used 127.9 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 160000 used 136.5 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 170000 used 145.0 budget 161.5
+PROGRESS mnist_flow-umap32_seed1_online_rep2 n 180000 used 153.5 budget 161.5
+DONE mnist_flow-umap32_seed1_online_rep2 complete n 188100 accuracy {'all': 0.9484, 'density': 1.0, 'boundary': 1.0, 'random': 0.934}
+SUMMARY 72 /300; 72 complete
+START mnist_diffusion_seed2_online repeat 0 pixel
+DONE mnist_diffusion_seed2_online_rep0 complete n 500 accuracy {'all': 0.972, 'pixel': 0.972}
+SUMMARY 73 /300; 73 complete
+START mnist_diffusion-lat1x16kl_seed2_online repeat 0 primary
+DONE mnist_diffusion-lat1x16kl_seed2_online_rep0 complete n 5600 accuracy {'all': 0.9525, 'density': 0.996, 'boundary': 1.0, 'random': 0.964}
+SUMMARY 74 /300; 74 complete
+START mnist_diffusion-lat2x8_seed2_online repeat 0 primary
+PROGRESS mnist_diffusion-lat2x8_seed2_online_rep0 n 10000 used 76.5 budget 100.9
+DONE mnist_diffusion-lat2x8_seed2_online_rep0 complete n 13000 accuracy {'all': 0.964, 'density': 0.994, 'boundary': 0.998, 'random': 0.97}
+SUMMARY 75 /300; 75 complete
+START mnist_diffusion-lat2x8kl_seed2_online repeat 0 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed2_online_rep0 n 10000 used 76.5 budget 102.7
+DONE mnist_diffusion-lat2x8kl_seed2_online_rep0 complete n 13200 accuracy {'all': 0.9702, 'density': 0.984, 'boundary': 1.0, 'random': 0.976}
+SUMMARY 76 /300; 76 complete
+START mnist_diffusion-lat4x8kl_seed2_online repeat 0 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed2_online_rep0 n 10000 used 76.4 budget 96.1
+DONE mnist_diffusion-lat4x8kl_seed2_online_rep0 complete n 12400 accuracy {'all': 0.9608, 'density': 0.992, 'boundary': 1.0, 'random': 0.962}
+SUMMARY 77 /300; 77 complete
+START mnist_diffusion-umap32_seed2_online repeat 0 primary
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 10000 used 10.0 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 20000 used 20.1 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 30000 used 30.1 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 40000 used 40.2 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 50000 used 50.3 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 60000 used 60.4 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 70000 used 70.5 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 80000 used 80.6 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 90000 used 90.7 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 100000 used 100.9 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 110000 used 111.0 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 120000 used 121.1 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 130000 used 131.2 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 140000 used 141.3 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep0 n 150000 used 151.4 budget 162.2
+DONE mnist_diffusion-umap32_seed2_online_rep0 complete n 159600 accuracy {'all': 0.9483, 'density': 1.0, 'boundary': 1.0, 'random': 0.942}
+SUMMARY 78 /300; 78 complete
+START mnist_diffusion_seed2_online repeat 1 pixel
+DONE mnist_diffusion_seed2_online_rep1 complete n 500 accuracy {'all': 0.958, 'pixel': 0.958}
+SUMMARY 79 /300; 79 complete
+START mnist_diffusion-lat1x16kl_seed2_online repeat 1 primary
+DONE mnist_diffusion-lat1x16kl_seed2_online_rep1 complete n 5600 accuracy {'all': 0.9541, 'density': 0.998, 'boundary': 1.0, 'random': 0.964}
+SUMMARY 80 /300; 80 complete
+START mnist_diffusion-lat2x8_seed2_online repeat 1 primary
+PROGRESS mnist_diffusion-lat2x8_seed2_online_rep1 n 10000 used 76.4 budget 100.9
+DONE mnist_diffusion-lat2x8_seed2_online_rep1 complete n 13000 accuracy {'all': 0.9669, 'density': 0.992, 'boundary': 1.0, 'random': 0.954}
+SUMMARY 81 /300; 81 complete
+START mnist_diffusion-lat2x8kl_seed2_online repeat 1 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed2_online_rep1 n 10000 used 76.5 budget 102.7
+DONE mnist_diffusion-lat2x8kl_seed2_online_rep1 complete n 13200 accuracy {'all': 0.9685, 'density': 0.994, 'boundary': 0.996, 'random': 0.974}
+SUMMARY 82 /300; 82 complete
+START mnist_diffusion-lat4x8kl_seed2_online repeat 1 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed2_online_rep1 n 10000 used 76.4 budget 96.1
+DONE mnist_diffusion-lat4x8kl_seed2_online_rep1 complete n 12400 accuracy {'all': 0.9607, 'density': 0.986, 'boundary': 1.0, 'random': 0.948}
+SUMMARY 83 /300; 83 complete
+START mnist_diffusion-umap32_seed2_online repeat 1 primary
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 10000 used 10.0 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 20000 used 20.1 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 30000 used 30.1 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 40000 used 40.1 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 50000 used 50.2 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 60000 used 60.3 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 70000 used 70.4 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 80000 used 80.5 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 90000 used 90.6 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 100000 used 100.7 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 110000 used 110.7 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 120000 used 120.8 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 130000 used 130.9 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 140000 used 141.0 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep1 n 150000 used 151.1 budget 162.2
+DONE mnist_diffusion-umap32_seed2_online_rep1 complete n 159900 accuracy {'all': 0.9481, 'density': 1.0, 'boundary': 1.0, 'random': 0.952}
+SUMMARY 84 /300; 84 complete
+START mnist_diffusion_seed2_online repeat 2 pixel
+DONE mnist_diffusion_seed2_online_rep2 complete n 500 accuracy {'all': 0.956, 'pixel': 0.956}
+SUMMARY 85 /300; 85 complete
+START mnist_diffusion-lat1x16kl_seed2_online repeat 2 primary
+DONE mnist_diffusion-lat1x16kl_seed2_online_rep2 complete n 5600 accuracy {'all': 0.9539, 'density': 0.99, 'boundary': 1.0, 'random': 0.964}
+SUMMARY 86 /300; 86 complete
+START mnist_diffusion-lat2x8_seed2_online repeat 2 primary
+PROGRESS mnist_diffusion-lat2x8_seed2_online_rep2 n 10000 used 76.4 budget 100.9
+DONE mnist_diffusion-lat2x8_seed2_online_rep2 complete n 13000 accuracy {'all': 0.9685, 'density': 0.992, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 87 /300; 87 complete
+START mnist_diffusion-lat2x8kl_seed2_online repeat 2 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed2_online_rep2 n 10000 used 76.4 budget 102.7
+DONE mnist_diffusion-lat2x8kl_seed2_online_rep2 complete n 13200 accuracy {'all': 0.9686, 'density': 0.99, 'boundary': 0.998, 'random': 0.958}
+SUMMARY 88 /300; 88 complete
+START mnist_diffusion-lat4x8kl_seed2_online repeat 2 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed2_online_rep2 n 10000 used 76.4 budget 96.1
+DONE mnist_diffusion-lat4x8kl_seed2_online_rep2 complete n 12400 accuracy {'all': 0.9617, 'density': 0.99, 'boundary': 0.998, 'random': 0.968}
+SUMMARY 89 /300; 89 complete
+START mnist_diffusion-umap32_seed2_online repeat 2 primary
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 10000 used 10.0 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 20000 used 20.1 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 30000 used 30.1 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 40000 used 40.2 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 50000 used 50.3 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 60000 used 60.3 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 70000 used 70.4 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 80000 used 80.5 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 90000 used 90.6 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 100000 used 100.7 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 110000 used 110.8 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 120000 used 120.9 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 130000 used 131.0 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 140000 used 141.1 budget 162.2
+PROGRESS mnist_diffusion-umap32_seed2_online_rep2 n 150000 used 151.2 budget 162.2
+DONE mnist_diffusion-umap32_seed2_online_rep2 complete n 159900 accuracy {'all': 0.9481, 'density': 1.0, 'boundary': 1.0, 'random': 0.946}
+SUMMARY 90 /300; 90 complete
+START mnist_flow_seed2_online repeat 0 pixel
+DONE mnist_flow_seed2_online_rep0 complete n 500 accuracy {'all': 0.964, 'pixel': 0.964}
+SUMMARY 91 /300; 91 complete
+START mnist_flow-lat1x16kl_seed2_online repeat 0 primary
+DONE mnist_flow-lat1x16kl_seed2_online_rep0 complete n 5800 accuracy {'all': 0.9569, 'density': 0.998, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 92 /300; 92 complete
+START mnist_flow-lat2x8_seed2_online repeat 0 primary
+PROGRESS mnist_flow-lat2x8_seed2_online_rep0 n 10000 used 75.0 budget 97.7
+DONE mnist_flow-lat2x8_seed2_online_rep0 complete n 12800 accuracy {'all': 0.9678, 'density': 0.982, 'boundary': 1.0, 'random': 0.97}
+SUMMARY 93 /300; 93 complete
+START mnist_flow-lat2x8kl_seed2_online repeat 0 primary
+PROGRESS mnist_flow-lat2x8kl_seed2_online_rep0 n 10000 used 74.9 budget 100.6
+DONE mnist_flow-lat2x8kl_seed2_online_rep0 complete n 13200 accuracy {'all': 0.9689, 'density': 0.986, 'boundary': 1.0, 'random': 0.954}
+SUMMARY 94 /300; 94 complete
+START mnist_flow-lat4x8kl_seed2_online repeat 0 primary
+PROGRESS mnist_flow-lat4x8kl_seed2_online_rep0 n 10000 used 74.9 budget 98.4
+DONE mnist_flow-lat4x8kl_seed2_online_rep0 complete n 12900 accuracy {'all': 0.9584, 'density': 0.992, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 95 /300; 95 complete
+START mnist_flow-umap32_seed2_online repeat 0 primary
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 10000 used 8.5 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 20000 used 17.0 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 30000 used 25.5 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 40000 used 34.0 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 50000 used 42.6 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 60000 used 51.1 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 70000 used 59.6 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 80000 used 68.1 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 90000 used 76.7 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 100000 used 85.2 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 110000 used 93.7 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 120000 used 102.3 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 130000 used 110.8 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 140000 used 119.3 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 150000 used 127.9 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 160000 used 136.5 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 170000 used 145.0 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 180000 used 153.5 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 190000 used 162.1 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 200000 used 170.6 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 210000 used 179.2 budget 192.0
+PROGRESS mnist_flow-umap32_seed2_online_rep0 n 220000 used 187.7 budget 192.0
+DONE mnist_flow-umap32_seed2_online_rep0 complete n 223900 accuracy {'all': 0.9492, 'density': 1.0, 'boundary': 1.0, 'random': 0.928}
+SUMMARY 96 /300; 96 complete
+START mnist_flow_seed2_online repeat 1 pixel
+DONE mnist_flow_seed2_online_rep1 complete n 500 accuracy {'all': 0.96, 'pixel': 0.96}
+SUMMARY 97 /300; 97 complete
+START mnist_flow-lat1x16kl_seed2_online repeat 1 primary
+DONE mnist_flow-lat1x16kl_seed2_online_rep1 complete n 5800 accuracy {'all': 0.9576, 'density': 0.996, 'boundary': 1.0, 'random': 0.962}
+SUMMARY 98 /300; 98 complete
+START mnist_flow-lat2x8_seed2_online repeat 1 primary
+PROGRESS mnist_flow-lat2x8_seed2_online_rep1 n 10000 used 75.4 budget 97.7
+DONE mnist_flow-lat2x8_seed2_online_rep1 complete n 12800 accuracy {'all': 0.968, 'density': 0.992, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 99 /300; 99 complete
+START mnist_flow-lat2x8kl_seed2_online repeat 1 primary
+PROGRESS mnist_flow-lat2x8kl_seed2_online_rep1 n 10000 used 75.0 budget 100.6
+DONE mnist_flow-lat2x8kl_seed2_online_rep1 complete n 13200 accuracy {'all': 0.9705, 'density': 0.996, 'boundary': 0.998, 'random': 0.982}
+SUMMARY 100 /300; 100 complete
+START mnist_flow-lat4x8kl_seed2_online repeat 1 primary
+PROGRESS mnist_flow-lat4x8kl_seed2_online_rep1 n 10000 used 75.0 budget 98.5
+DONE mnist_flow-lat4x8kl_seed2_online_rep1 complete n 12900 accuracy {'all': 0.9642, 'density': 0.996, 'boundary': 1.0, 'random': 0.96}
+SUMMARY 101 /300; 101 complete
+START mnist_flow-umap32_seed2_online repeat 1 primary
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 10000 used 8.5 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 20000 used 17.1 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 30000 used 25.6 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 40000 used 34.1 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 50000 used 42.7 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 60000 used 51.2 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 70000 used 59.8 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 80000 used 68.4 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 90000 used 76.9 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 100000 used 85.5 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 110000 used 94.1 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 120000 used 102.6 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 130000 used 111.2 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 140000 used 119.7 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 150000 used 128.3 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 160000 used 136.9 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 170000 used 145.4 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 180000 used 154.0 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 190000 used 162.5 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 200000 used 171.0 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 210000 used 179.6 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep1 n 220000 used 188.1 budget 192.1
+DONE mnist_flow-umap32_seed2_online_rep1 complete n 223300 accuracy {'all': 0.9488, 'density': 1.0, 'boundary': 1.0, 'random': 0.952}
+SUMMARY 102 /300; 102 complete
+START mnist_flow_seed2_online repeat 2 pixel
+DONE mnist_flow_seed2_online_rep2 complete n 500 accuracy {'all': 0.962, 'pixel': 0.962}
+SUMMARY 103 /300; 103 complete
+START mnist_flow-lat1x16kl_seed2_online repeat 2 primary
+DONE mnist_flow-lat1x16kl_seed2_online_rep2 complete n 5800 accuracy {'all': 0.9579, 'density': 0.996, 'boundary': 1.0, 'random': 0.97}
+SUMMARY 104 /300; 104 complete
+START mnist_flow-lat2x8_seed2_online repeat 2 primary
+PROGRESS mnist_flow-lat2x8_seed2_online_rep2 n 10000 used 75.2 budget 97.7
+DONE mnist_flow-lat2x8_seed2_online_rep2 complete n 12800 accuracy {'all': 0.9709, 'density': 0.992, 'boundary': 1.0, 'random': 0.966}
+SUMMARY 105 /300; 105 complete
+START mnist_flow-lat2x8kl_seed2_online repeat 2 primary
+PROGRESS mnist_flow-lat2x8kl_seed2_online_rep2 n 10000 used 74.9 budget 100.6
+DONE mnist_flow-lat2x8kl_seed2_online_rep2 complete n 13200 accuracy {'all': 0.9689, 'density': 0.996, 'boundary': 1.0, 'random': 0.97}
+SUMMARY 106 /300; 106 complete
+START mnist_flow-lat4x8kl_seed2_online repeat 2 primary
+PROGRESS mnist_flow-lat4x8kl_seed2_online_rep2 n 10000 used 75.0 budget 98.5
+DONE mnist_flow-lat4x8kl_seed2_online_rep2 complete n 12900 accuracy {'all': 0.9629, 'density': 0.988, 'boundary': 1.0, 'random': 0.966}
+SUMMARY 107 /300; 107 complete
+START mnist_flow-umap32_seed2_online repeat 2 primary
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 10000 used 8.5 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 20000 used 17.1 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 30000 used 25.6 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 40000 used 34.2 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 50000 used 42.7 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 60000 used 51.3 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 70000 used 59.8 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 80000 used 68.4 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 90000 used 76.9 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 100000 used 85.5 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 110000 used 94.1 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 120000 used 102.7 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 130000 used 111.2 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 140000 used 119.8 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 150000 used 128.4 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 160000 used 136.9 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 170000 used 145.5 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 180000 used 154.0 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 190000 used 162.5 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 200000 used 171.1 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 210000 used 179.6 budget 192.1
+PROGRESS mnist_flow-umap32_seed2_online_rep2 n 220000 used 188.2 budget 192.1
+DONE mnist_flow-umap32_seed2_online_rep2 complete n 223300 accuracy {'all': 0.9493, 'density': 1.0, 'boundary': 1.0, 'random': 0.944}
+SUMMARY 108 /300; 108 complete
+START mnist_diffusion_seed3_online repeat 0 pixel
+DONE mnist_diffusion_seed3_online_rep0 complete n 500 accuracy {'all': 0.96, 'pixel': 0.96}
+SUMMARY 109 /300; 109 complete
+START mnist_diffusion-lat1x16kl_seed3_online repeat 0 primary
+DONE mnist_diffusion-lat1x16kl_seed3_online_rep0 complete n 5600 accuracy {'all': 0.9514, 'density': 0.998, 'boundary': 0.998, 'random': 0.958}
+SUMMARY 110 /300; 110 complete
+START mnist_diffusion-lat2x8_seed3_online repeat 0 primary
+PROGRESS mnist_diffusion-lat2x8_seed3_online_rep0 n 10000 used 76.5 budget 114.2
+DONE mnist_diffusion-lat2x8_seed3_online_rep0 complete n 14700 accuracy {'all': 0.9694, 'density': 0.992, 'boundary': 1.0, 'random': 0.974}
+SUMMARY 111 /300; 111 complete
+START mnist_diffusion-lat2x8kl_seed3_online repeat 0 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed3_online_rep0 n 10000 used 76.5 budget 107.8
+DONE mnist_diffusion-lat2x8kl_seed3_online_rep0 complete n 13900 accuracy {'all': 0.9706, 'density': 0.992, 'boundary': 1.0, 'random': 0.972}
+SUMMARY 112 /300; 112 complete
+START mnist_diffusion-lat4x8kl_seed3_online repeat 0 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed3_online_rep0 n 10000 used 76.4 budget 113.0
+DONE mnist_diffusion-lat4x8kl_seed3_online_rep0 complete n 14600 accuracy {'all': 0.958, 'density': 0.994, 'boundary': 1.0, 'random': 0.94}
+SUMMARY 113 /300; 113 complete
+START mnist_diffusion-umap32_seed3_online repeat 0 primary
+PROGRESS mnist_diffusion-umap32_seed3_online_rep0 n 10000 used 10.1 budget 111.3
+PROGRESS mnist_diffusion-umap32_seed3_online_rep0 n 20000 used 20.1 budget 111.3
+PROGRESS mnist_diffusion-umap32_seed3_online_rep0 n 30000 used 30.2 budget 111.3
+PROGRESS mnist_diffusion-umap32_seed3_online_rep0 n 40000 used 40.2 budget 111.3
+PROGRESS mnist_diffusion-umap32_seed3_online_rep0 n 50000 used 50.3 budget 111.3
+PROGRESS mnist_diffusion-umap32_seed3_online_rep0 n 60000 used 60.4 budget 111.3
+PROGRESS mnist_diffusion-umap32_seed3_online_rep0 n 70000 used 70.5 budget 111.3
+PROGRESS mnist_diffusion-umap32_seed3_online_rep0 n 80000 used 80.6 budget 111.3
+PROGRESS mnist_diffusion-umap32_seed3_online_rep0 n 90000 used 90.7 budget 111.3
+PROGRESS mnist_diffusion-umap32_seed3_online_rep0 n 100000 used 100.8 budget 111.3
+DONE mnist_diffusion-umap32_seed3_online_rep0 complete n 109200 accuracy {'all': 0.9499, 'density': 1.0, 'boundary': 1.0, 'random': 0.952}
+SUMMARY 114 /300; 114 complete
+START mnist_diffusion_seed3_online repeat 1 pixel
+DONE mnist_diffusion_seed3_online_rep1 complete n 500 accuracy {'all': 0.964, 'pixel': 0.964}
+SUMMARY 115 /300; 115 complete
+START mnist_diffusion-lat1x16kl_seed3_online repeat 1 primary
+DONE mnist_diffusion-lat1x16kl_seed3_online_rep1 complete n 5600 accuracy {'all': 0.9536, 'density': 0.996, 'boundary': 1.0, 'random': 0.964}
+SUMMARY 116 /300; 116 complete
+START mnist_diffusion-lat2x8_seed3_online repeat 1 primary
+PROGRESS mnist_diffusion-lat2x8_seed3_online_rep1 n 10000 used 76.5 budget 114.2
+DONE mnist_diffusion-lat2x8_seed3_online_rep1 complete n 14700 accuracy {'all': 0.9697, 'density': 0.988, 'boundary': 0.998, 'random': 0.968}
+SUMMARY 117 /300; 117 complete
+START mnist_diffusion-lat2x8kl_seed3_online repeat 1 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed3_online_rep1 n 10000 used 76.5 budget 107.8
+DONE mnist_diffusion-lat2x8kl_seed3_online_rep1 complete n 13900 accuracy {'all': 0.9678, 'density': 0.994, 'boundary': 0.998, 'random': 0.972}
+SUMMARY 118 /300; 118 complete
+START mnist_diffusion-lat4x8kl_seed3_online repeat 1 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed3_online_rep1 n 10000 used 76.4 budget 113.0
+DONE mnist_diffusion-lat4x8kl_seed3_online_rep1 complete n 14600 accuracy {'all': 0.9609, 'density': 0.99, 'boundary': 1.0, 'random': 0.956}
+SUMMARY 119 /300; 119 complete
+START mnist_diffusion-umap32_seed3_online repeat 1 primary
+PROGRESS mnist_diffusion-umap32_seed3_online_rep1 n 10000 used 10.0 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep1 n 20000 used 20.1 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep1 n 30000 used 30.1 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep1 n 40000 used 40.2 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep1 n 50000 used 50.2 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep1 n 60000 used 60.3 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep1 n 70000 used 70.4 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep1 n 80000 used 80.5 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep1 n 90000 used 90.7 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep1 n 100000 used 100.8 budget 111.2
+DONE mnist_diffusion-umap32_seed3_online_rep1 complete n 109300 accuracy {'all': 0.9481, 'density': 1.0, 'boundary': 1.0, 'random': 0.964}
+SUMMARY 120 /300; 120 complete
+START mnist_diffusion_seed3_online repeat 2 pixel
+DONE mnist_diffusion_seed3_online_rep2 complete n 500 accuracy {'all': 0.96, 'pixel': 0.96}
+SUMMARY 121 /300; 121 complete
+START mnist_diffusion-lat1x16kl_seed3_online repeat 2 primary
+DONE mnist_diffusion-lat1x16kl_seed3_online_rep2 complete n 5600 accuracy {'all': 0.9559, 'density': 0.998, 'boundary': 1.0, 'random': 0.96}
+SUMMARY 122 /300; 122 complete
+START mnist_diffusion-lat2x8_seed3_online repeat 2 primary
+PROGRESS mnist_diffusion-lat2x8_seed3_online_rep2 n 10000 used 76.5 budget 114.2
+DONE mnist_diffusion-lat2x8_seed3_online_rep2 complete n 14700 accuracy {'all': 0.9705, 'density': 0.996, 'boundary': 1.0, 'random': 0.96}
+SUMMARY 123 /300; 123 complete
+START mnist_diffusion-lat2x8kl_seed3_online repeat 2 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed3_online_rep2 n 10000 used 76.5 budget 107.8
+DONE mnist_diffusion-lat2x8kl_seed3_online_rep2 complete n 13900 accuracy {'all': 0.9706, 'density': 0.99, 'boundary': 1.0, 'random': 0.972}
+SUMMARY 124 /300; 124 complete
+START mnist_diffusion-lat4x8kl_seed3_online repeat 2 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed3_online_rep2 n 10000 used 76.4 budget 113.0
+DONE mnist_diffusion-lat4x8kl_seed3_online_rep2 complete n 14600 accuracy {'all': 0.9621, 'density': 0.988, 'boundary': 1.0, 'random': 0.96}
+SUMMARY 125 /300; 125 complete
+START mnist_diffusion-umap32_seed3_online repeat 2 primary
+PROGRESS mnist_diffusion-umap32_seed3_online_rep2 n 10000 used 10.0 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep2 n 20000 used 20.1 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep2 n 30000 used 30.2 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep2 n 40000 used 40.2 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep2 n 50000 used 50.3 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep2 n 60000 used 60.5 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep2 n 70000 used 70.5 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep2 n 80000 used 80.6 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep2 n 90000 used 90.7 budget 111.2
+PROGRESS mnist_diffusion-umap32_seed3_online_rep2 n 100000 used 100.8 budget 111.2
+DONE mnist_diffusion-umap32_seed3_online_rep2 complete n 109200 accuracy {'all': 0.9489, 'density': 1.0, 'boundary': 1.0, 'random': 0.948}
+SUMMARY 126 /300; 126 complete
+START mnist_flow_seed3_online repeat 0 pixel
+DONE mnist_flow_seed3_online_rep0 complete n 500 accuracy {'all': 0.954, 'pixel': 0.954}
+SUMMARY 127 /300; 127 complete
+START mnist_flow-lat1x16kl_seed3_online repeat 0 primary
+DONE mnist_flow-lat1x16kl_seed3_online_rep0 complete n 5600 accuracy {'all': 0.9529, 'density': 0.998, 'boundary': 0.998, 'random': 0.954}
+SUMMARY 128 /300; 128 complete
+START mnist_flow-lat2x8_seed3_online repeat 0 primary
+PROGRESS mnist_flow-lat2x8_seed3_online_rep0 n 10000 used 75.0 budget 106.3
+DONE mnist_flow-lat2x8_seed3_online_rep0 complete n 14000 accuracy {'all': 0.9662, 'density': 0.994, 'boundary': 1.0, 'random': 0.972}
+SUMMARY 129 /300; 129 complete
+START mnist_flow-lat2x8kl_seed3_online repeat 0 primary
+PROGRESS mnist_flow-lat2x8kl_seed3_online_rep0 n 10000 used 74.9 budget 113.0
+DONE mnist_flow-lat2x8kl_seed3_online_rep0 complete n 14900 accuracy {'all': 0.9705, 'density': 0.992, 'boundary': 1.0, 'random': 0.964}
+SUMMARY 130 /300; 130 complete
+START mnist_flow-lat4x8kl_seed3_online repeat 0 primary
+PROGRESS mnist_flow-lat4x8kl_seed3_online_rep0 n 10000 used 74.9 budget 120.0
+DONE mnist_flow-lat4x8kl_seed3_online_rep0 complete n 15800 accuracy {'all': 0.9585, 'density': 1.0, 'boundary': 1.0, 'random': 0.962}
+SUMMARY 131 /300; 131 complete
+START mnist_flow-umap32_seed3_online repeat 0 primary
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 10000 used 8.5 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 20000 used 17.0 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 30000 used 25.5 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 40000 used 34.1 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 50000 used 42.6 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 60000 used 51.1 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 70000 used 59.7 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 80000 used 68.2 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 90000 used 76.7 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 100000 used 85.3 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 110000 used 93.8 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 120000 used 102.3 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 130000 used 110.9 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 140000 used 119.4 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 150000 used 127.9 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 160000 used 136.5 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 170000 used 145.0 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 180000 used 153.6 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 190000 used 162.1 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep0 n 200000 used 170.6 budget 178.4
+DONE mnist_flow-umap32_seed3_online_rep0 complete n 207800 accuracy {'all': 0.9499, 'density': 1.0, 'boundary': 1.0, 'random': 0.948}
+SUMMARY 132 /300; 132 complete
+START mnist_flow_seed3_online repeat 1 pixel
+DONE mnist_flow_seed3_online_rep1 complete n 500 accuracy {'all': 0.968, 'pixel': 0.968}
+SUMMARY 133 /300; 133 complete
+START mnist_flow-lat1x16kl_seed3_online repeat 1 primary
+DONE mnist_flow-lat1x16kl_seed3_online_rep1 complete n 5600 accuracy {'all': 0.9563, 'density': 0.994, 'boundary': 1.0, 'random': 0.964}
+SUMMARY 134 /300; 134 complete
+START mnist_flow-lat2x8_seed3_online repeat 1 primary
+PROGRESS mnist_flow-lat2x8_seed3_online_rep1 n 10000 used 75.0 budget 106.3
+DONE mnist_flow-lat2x8_seed3_online_rep1 complete n 14000 accuracy {'all': 0.9666, 'density': 0.99, 'boundary': 1.0, 'random': 0.956}
+SUMMARY 135 /300; 135 complete
+START mnist_flow-lat2x8kl_seed3_online repeat 1 primary
+PROGRESS mnist_flow-lat2x8kl_seed3_online_rep1 n 10000 used 74.9 budget 113.1
+DONE mnist_flow-lat2x8kl_seed3_online_rep1 complete n 14900 accuracy {'all': 0.9714, 'density': 0.986, 'boundary': 0.998, 'random': 0.982}
+SUMMARY 136 /300; 136 complete
+START mnist_flow-lat4x8kl_seed3_online repeat 1 primary
+PROGRESS mnist_flow-lat4x8kl_seed3_online_rep1 n 10000 used 74.9 budget 120.1
+DONE mnist_flow-lat4x8kl_seed3_online_rep1 complete n 15800 accuracy {'all': 0.961, 'density': 0.996, 'boundary': 1.0, 'random': 0.962}
+SUMMARY 137 /300; 137 complete
+START mnist_flow-umap32_seed3_online repeat 1 primary
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 10000 used 8.5 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 20000 used 17.0 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 30000 used 25.5 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 40000 used 34.1 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 50000 used 42.6 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 60000 used 51.2 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 70000 used 59.7 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 80000 used 68.3 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 90000 used 76.8 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 100000 used 85.3 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 110000 used 93.9 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 120000 used 102.4 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 130000 used 111.0 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 140000 used 119.5 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 150000 used 128.1 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 160000 used 136.6 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 170000 used 145.1 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 180000 used 153.7 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 190000 used 162.2 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep1 n 200000 used 170.8 budget 178.4
+DONE mnist_flow-umap32_seed3_online_rep1 complete n 207700 accuracy {'all': 0.9499, 'density': 1.0, 'boundary': 1.0, 'random': 0.956}
+SUMMARY 138 /300; 138 complete
+START mnist_flow_seed3_online repeat 2 pixel
+DONE mnist_flow_seed3_online_rep2 complete n 500 accuracy {'all': 0.962, 'pixel': 0.962}
+SUMMARY 139 /300; 139 complete
+START mnist_flow-lat1x16kl_seed3_online repeat 2 primary
+DONE mnist_flow-lat1x16kl_seed3_online_rep2 complete n 5600 accuracy {'all': 0.958, 'density': 0.99, 'boundary': 0.998, 'random': 0.966}
+SUMMARY 140 /300; 140 complete
+START mnist_flow-lat2x8_seed3_online repeat 2 primary
+PROGRESS mnist_flow-lat2x8_seed3_online_rep2 n 10000 used 75.0 budget 106.3
+DONE mnist_flow-lat2x8_seed3_online_rep2 complete n 14000 accuracy {'all': 0.9719, 'density': 0.996, 'boundary': 1.0, 'random': 0.976}
+SUMMARY 141 /300; 141 complete
+START mnist_flow-lat2x8kl_seed3_online repeat 2 primary
+PROGRESS mnist_flow-lat2x8kl_seed3_online_rep2 n 10000 used 74.9 budget 113.1
+DONE mnist_flow-lat2x8kl_seed3_online_rep2 complete n 14900 accuracy {'all': 0.9701, 'density': 0.992, 'boundary': 1.0, 'random': 0.962}
+SUMMARY 142 /300; 142 complete
+START mnist_flow-lat4x8kl_seed3_online repeat 2 primary
+PROGRESS mnist_flow-lat4x8kl_seed3_online_rep2 n 10000 used 75.0 budget 120.1
+DONE mnist_flow-lat4x8kl_seed3_online_rep2 complete n 15800 accuracy {'all': 0.9595, 'density': 0.994, 'boundary': 1.0, 'random': 0.956}
+SUMMARY 143 /300; 143 complete
+START mnist_flow-umap32_seed3_online repeat 2 primary
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 10000 used 8.5 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 20000 used 17.0 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 30000 used 25.5 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 40000 used 34.0 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 50000 used 42.5 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 60000 used 51.1 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 70000 used 59.6 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 80000 used 68.2 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 90000 used 76.7 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 100000 used 85.2 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 110000 used 93.8 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 120000 used 102.3 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 130000 used 110.9 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 140000 used 119.4 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 150000 used 127.9 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 160000 used 136.5 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 170000 used 145.0 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 180000 used 153.6 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 190000 used 162.1 budget 178.4
+PROGRESS mnist_flow-umap32_seed3_online_rep2 n 200000 used 170.6 budget 178.4
+DONE mnist_flow-umap32_seed3_online_rep2 complete n 207900 accuracy {'all': 0.9507, 'density': 1.0, 'boundary': 1.0, 'random': 0.93}
+SUMMARY 144 /300; 144 complete
+START mnist_diffusion_seed4_online repeat 0 pixel
+DONE mnist_diffusion_seed4_online_rep0 complete n 500 accuracy {'all': 0.95, 'pixel': 0.95}
+SUMMARY 145 /300; 145 complete
+START mnist_diffusion-lat1x16kl_seed4_online repeat 0 primary
+DONE mnist_diffusion-lat1x16kl_seed4_online_rep0 complete n 5700 accuracy {'all': 0.9507, 'density': 0.99, 'boundary': 0.998, 'random': 0.944}
+SUMMARY 146 /300; 146 complete
+START mnist_diffusion-lat2x8_seed4_online repeat 0 primary
+PROGRESS mnist_diffusion-lat2x8_seed4_online_rep0 n 10000 used 76.5 budget 117.3
+DONE mnist_diffusion-lat2x8_seed4_online_rep0 complete n 15100 accuracy {'all': 0.967, 'density': 0.99, 'boundary': 1.0, 'random': 0.972}
+SUMMARY 147 /300; 147 complete
+START mnist_diffusion-lat2x8kl_seed4_online repeat 0 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed4_online_rep0 n 10000 used 76.5 budget 117.2
+DONE mnist_diffusion-lat2x8kl_seed4_online_rep0 complete n 15100 accuracy {'all': 0.9695, 'density': 0.99, 'boundary': 0.998, 'random': 0.966}
+SUMMARY 148 /300; 148 complete
+START mnist_diffusion-lat4x8kl_seed4_online repeat 0 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed4_online_rep0 n 10000 used 76.4 budget 115.0
+DONE mnist_diffusion-lat4x8kl_seed4_online_rep0 complete n 14800 accuracy {'all': 0.9607, 'density': 0.992, 'boundary': 1.0, 'random': 0.952}
+SUMMARY 149 /300; 149 complete
+START mnist_diffusion-umap32_seed4_online repeat 0 primary
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 10000 used 10.0 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 20000 used 20.1 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 30000 used 30.2 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 40000 used 40.2 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 50000 used 50.3 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 60000 used 60.4 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 70000 used 70.5 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 80000 used 80.6 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 90000 used 90.8 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 100000 used 100.9 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 110000 used 111.0 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 120000 used 121.2 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 130000 used 131.3 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep0 n 140000 used 141.4 budget 145.8
+DONE mnist_diffusion-umap32_seed4_online_rep0 complete n 143300 accuracy {'all': 0.9506, 'density': 1.0, 'boundary': 1.0, 'random': 0.946}
+SUMMARY 150 /300; 150 complete
+START mnist_diffusion_seed4_online repeat 1 pixel
+DONE mnist_diffusion_seed4_online_rep1 complete n 500 accuracy {'all': 0.962, 'pixel': 0.962}
+SUMMARY 151 /300; 151 complete
+START mnist_diffusion-lat1x16kl_seed4_online repeat 1 primary
+DONE mnist_diffusion-lat1x16kl_seed4_online_rep1 complete n 5700 accuracy {'all': 0.9537, 'density': 0.998, 'boundary': 1.0, 'random': 0.968}
+SUMMARY 152 /300; 152 complete
+START mnist_diffusion-lat2x8_seed4_online repeat 1 primary
+PROGRESS mnist_diffusion-lat2x8_seed4_online_rep1 n 10000 used 76.5 budget 117.3
+DONE mnist_diffusion-lat2x8_seed4_online_rep1 complete n 15100 accuracy {'all': 0.9669, 'density': 0.99, 'boundary': 1.0, 'random': 0.972}
+SUMMARY 153 /300; 153 complete
+START mnist_diffusion-lat2x8kl_seed4_online repeat 1 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed4_online_rep1 n 10000 used 76.5 budget 117.2
+DONE mnist_diffusion-lat2x8kl_seed4_online_rep1 complete n 15100 accuracy {'all': 0.9688, 'density': 0.996, 'boundary': 0.998, 'random': 0.962}
+SUMMARY 154 /300; 154 complete
+START mnist_diffusion-lat4x8kl_seed4_online repeat 1 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed4_online_rep1 n 10000 used 76.4 budget 115.0
+DONE mnist_diffusion-lat4x8kl_seed4_online_rep1 complete n 14800 accuracy {'all': 0.9618, 'density': 0.986, 'boundary': 1.0, 'random': 0.968}
+SUMMARY 155 /300; 155 complete
+START mnist_diffusion-umap32_seed4_online repeat 1 primary
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 10000 used 10.0 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 20000 used 20.1 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 30000 used 30.1 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 40000 used 40.2 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 50000 used 50.3 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 60000 used 60.4 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 70000 used 70.4 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 80000 used 80.5 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 90000 used 90.7 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 100000 used 100.8 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 110000 used 110.9 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 120000 used 121.0 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 130000 used 131.2 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep1 n 140000 used 141.3 budget 145.8
+DONE mnist_diffusion-umap32_seed4_online_rep1 complete n 143400 accuracy {'all': 0.9498, 'density': 1.0, 'boundary': 1.0, 'random': 0.96}
+SUMMARY 156 /300; 156 complete
+START mnist_diffusion_seed4_online repeat 2 pixel
+DONE mnist_diffusion_seed4_online_rep2 complete n 500 accuracy {'all': 0.966, 'pixel': 0.966}
+SUMMARY 157 /300; 157 complete
+START mnist_diffusion-lat1x16kl_seed4_online repeat 2 primary
+DONE mnist_diffusion-lat1x16kl_seed4_online_rep2 complete n 5700 accuracy {'all': 0.9581, 'density': 0.988, 'boundary': 1.0, 'random': 0.948}
+SUMMARY 158 /300; 158 complete
+START mnist_diffusion-lat2x8_seed4_online repeat 2 primary
+PROGRESS mnist_diffusion-lat2x8_seed4_online_rep2 n 10000 used 76.5 budget 117.3
+DONE mnist_diffusion-lat2x8_seed4_online_rep2 complete n 15100 accuracy {'all': 0.9685, 'density': 0.994, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 159 /300; 159 complete
+START mnist_diffusion-lat2x8kl_seed4_online repeat 2 primary
+PROGRESS mnist_diffusion-lat2x8kl_seed4_online_rep2 n 10000 used 76.5 budget 117.2
+DONE mnist_diffusion-lat2x8kl_seed4_online_rep2 complete n 15100 accuracy {'all': 0.9693, 'density': 0.994, 'boundary': 1.0, 'random': 0.964}
+SUMMARY 160 /300; 160 complete
+START mnist_diffusion-lat4x8kl_seed4_online repeat 2 primary
+PROGRESS mnist_diffusion-lat4x8kl_seed4_online_rep2 n 10000 used 76.4 budget 115.0
+DONE mnist_diffusion-lat4x8kl_seed4_online_rep2 complete n 14800 accuracy {'all': 0.9623, 'density': 0.992, 'boundary': 1.0, 'random': 0.97}
+SUMMARY 161 /300; 161 complete
+START mnist_diffusion-umap32_seed4_online repeat 2 primary
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 10000 used 10.0 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 20000 used 20.1 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 30000 used 30.1 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 40000 used 40.2 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 50000 used 50.3 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 60000 used 60.4 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 70000 used 70.5 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 80000 used 80.6 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 90000 used 90.6 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 100000 used 100.7 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 110000 used 110.8 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 120000 used 120.9 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 130000 used 131.0 budget 145.8
+PROGRESS mnist_diffusion-umap32_seed4_online_rep2 n 140000 used 141.1 budget 145.8
+DONE mnist_diffusion-umap32_seed4_online_rep2 complete n 143600 accuracy {'all': 0.9495, 'density': 1.0, 'boundary': 1.0, 'random': 0.944}
+SUMMARY 162 /300; 162 complete
+START mnist_flow_seed4_online repeat 0 pixel
+DONE mnist_flow_seed4_online_rep0 complete n 500 accuracy {'all': 0.958, 'pixel': 0.958}
+SUMMARY 163 /300; 163 complete
+START mnist_flow-lat1x16kl_seed4_online repeat 0 primary
+DONE mnist_flow-lat1x16kl_seed4_online_rep0 complete n 5800 accuracy {'all': 0.9557, 'density': 0.996, 'boundary': 1.0, 'random': 0.95}
+SUMMARY 164 /300; 164 complete
+START mnist_flow-lat2x8_seed4_online repeat 0 primary
+PROGRESS mnist_flow-lat2x8_seed4_online_rep0 n 10000 used 75.1 budget 121.9
+DONE mnist_flow-lat2x8_seed4_online_rep0 complete n 16000 accuracy {'all': 0.9657, 'density': 0.99, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 165 /300; 165 complete
+START mnist_flow-lat2x8kl_seed4_online repeat 0 primary
+PROGRESS mnist_flow-lat2x8kl_seed4_online_rep0 n 10000 used 74.9 budget 118.5
+DONE mnist_flow-lat2x8kl_seed4_online_rep0 complete n 15600 accuracy {'all': 0.9665, 'density': 0.984, 'boundary': 0.998, 'random': 0.96}
+SUMMARY 166 /300; 166 complete
+START mnist_flow-lat4x8kl_seed4_online repeat 0 primary
+PROGRESS mnist_flow-lat4x8kl_seed4_online_rep0 n 10000 used 74.9 budget 121.9
+DONE mnist_flow-lat4x8kl_seed4_online_rep0 complete n 16100 accuracy {'all': 0.958, 'density': 0.994, 'boundary': 1.0, 'random': 0.946}
+SUMMARY 167 /300; 167 complete
+START mnist_flow-umap32_seed4_online repeat 0 primary
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 10000 used 8.5 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 20000 used 17.0 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 30000 used 25.5 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 40000 used 34.0 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 50000 used 42.5 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 60000 used 51.1 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 70000 used 59.6 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 80000 used 68.2 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 90000 used 76.7 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 100000 used 85.2 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 110000 used 93.7 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 120000 used 102.3 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 130000 used 110.8 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 140000 used 119.3 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 150000 used 127.8 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 160000 used 136.4 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 170000 used 144.9 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 180000 used 153.4 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 190000 used 162.0 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 200000 used 170.5 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep0 n 210000 used 179.1 budget 183.2
+DONE mnist_flow-umap32_seed4_online_rep0 complete n 213500 accuracy {'all': 0.9488, 'density': 1.0, 'boundary': 1.0, 'random': 0.938}
+SUMMARY 168 /300; 168 complete
+START mnist_flow_seed4_online repeat 1 pixel
+DONE mnist_flow_seed4_online_rep1 complete n 500 accuracy {'all': 0.964, 'pixel': 0.964}
+SUMMARY 169 /300; 169 complete
+START mnist_flow-lat1x16kl_seed4_online repeat 1 primary
+DONE mnist_flow-lat1x16kl_seed4_online_rep1 complete n 5800 accuracy {'all': 0.9576, 'density': 0.996, 'boundary': 1.0, 'random': 0.95}
+SUMMARY 170 /300; 170 complete
+START mnist_flow-lat2x8_seed4_online repeat 1 primary
+PROGRESS mnist_flow-lat2x8_seed4_online_rep1 n 10000 used 75.1 budget 122.0
+DONE mnist_flow-lat2x8_seed4_online_rep1 complete n 16000 accuracy {'all': 0.9661, 'density': 0.992, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 171 /300; 171 complete
+START mnist_flow-lat2x8kl_seed4_online repeat 1 primary
+PROGRESS mnist_flow-lat2x8kl_seed4_online_rep1 n 10000 used 74.9 budget 118.6
+DONE mnist_flow-lat2x8kl_seed4_online_rep1 complete n 15600 accuracy {'all': 0.9674, 'density': 0.996, 'boundary': 0.998, 'random': 0.974}
+SUMMARY 172 /300; 172 complete
+START mnist_flow-lat4x8kl_seed4_online repeat 1 primary
+PROGRESS mnist_flow-lat4x8kl_seed4_online_rep1 n 10000 used 74.9 budget 121.9
+DONE mnist_flow-lat4x8kl_seed4_online_rep1 complete n 16100 accuracy {'all': 0.9603, 'density': 0.986, 'boundary': 1.0, 'random': 0.956}
+SUMMARY 173 /300; 173 complete
+START mnist_flow-umap32_seed4_online repeat 1 primary
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 10000 used 8.5 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 20000 used 17.0 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 30000 used 25.6 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 40000 used 34.1 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 50000 used 42.6 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 60000 used 51.2 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 70000 used 59.7 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 80000 used 68.3 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 90000 used 76.9 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 100000 used 85.4 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 110000 used 94.0 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 120000 used 102.5 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 130000 used 111.1 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 140000 used 119.6 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 150000 used 128.1 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 160000 used 136.7 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 170000 used 145.2 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 180000 used 153.8 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 190000 used 162.3 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 200000 used 170.8 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep1 n 210000 used 179.4 budget 183.2
+DONE mnist_flow-umap32_seed4_online_rep1 complete n 213200 accuracy {'all': 0.9487, 'density': 1.0, 'boundary': 1.0, 'random': 0.95}
+SUMMARY 174 /300; 174 complete
+START mnist_flow_seed4_online repeat 2 pixel
+DONE mnist_flow_seed4_online_rep2 complete n 500 accuracy {'all': 0.958, 'pixel': 0.958}
+SUMMARY 175 /300; 175 complete
+START mnist_flow-lat1x16kl_seed4_online repeat 2 primary
+DONE mnist_flow-lat1x16kl_seed4_online_rep2 complete n 5800 accuracy {'all': 0.9571, 'density': 0.99, 'boundary': 0.998, 'random': 0.954}
+SUMMARY 176 /300; 176 complete
+START mnist_flow-lat2x8_seed4_online repeat 2 primary
+PROGRESS mnist_flow-lat2x8_seed4_online_rep2 n 10000 used 75.1 budget 121.9
+DONE mnist_flow-lat2x8_seed4_online_rep2 complete n 16000 accuracy {'all': 0.9677, 'density': 0.988, 'boundary': 1.0, 'random': 0.966}
+SUMMARY 177 /300; 177 complete
+START mnist_flow-lat2x8kl_seed4_online repeat 2 primary
+PROGRESS mnist_flow-lat2x8kl_seed4_online_rep2 n 10000 used 74.9 budget 118.5
+DONE mnist_flow-lat2x8kl_seed4_online_rep2 complete n 15600 accuracy {'all': 0.9658, 'density': 0.99, 'boundary': 0.998, 'random': 0.966}
+SUMMARY 178 /300; 178 complete
+START mnist_flow-lat4x8kl_seed4_online repeat 2 primary
+PROGRESS mnist_flow-lat4x8kl_seed4_online_rep2 n 10000 used 74.9 budget 121.9
+DONE mnist_flow-lat4x8kl_seed4_online_rep2 complete n 16100 accuracy {'all': 0.96, 'density': 0.992, 'boundary': 1.0, 'random': 0.958}
+SUMMARY 179 /300; 179 complete
+START mnist_flow-umap32_seed4_online repeat 2 primary
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 10000 used 8.5 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 20000 used 17.1 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 30000 used 25.6 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 40000 used 34.1 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 50000 used 42.6 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 60000 used 51.2 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 70000 used 59.7 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 80000 used 68.3 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 90000 used 76.8 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 100000 used 85.4 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 110000 used 93.9 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 120000 used 102.5 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 130000 used 111.0 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 140000 used 119.6 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 150000 used 128.2 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 160000 used 136.7 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 170000 used 145.3 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 180000 used 153.8 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 190000 used 162.4 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 200000 used 171.0 budget 183.2
+PROGRESS mnist_flow-umap32_seed4_online_rep2 n 210000 used 179.6 budget 183.2
+DONE mnist_flow-umap32_seed4_online_rep2 complete n 212900 accuracy {'all': 0.9494, 'density': 1.0, 'boundary': 1.0, 'random': 0.936}
+SUMMARY 180 /300; 180 complete
+START cifar_diffusion_seed0_online repeat 0 pixel
+DONE cifar_diffusion_seed0_online_rep0 complete n 500 accuracy {'all': 0.874, 'pixel': 0.874}
+SUMMARY 181 /300; 181 complete
+START cifar_diffusion-lat4x16kl_seed0_online repeat 0 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep0 n 10000 used 233.1 budget 1010.0
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep0 n 20000 used 466.2 budget 1010.0
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep0 n 30000 used 699.3 budget 1010.0
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep0 n 40000 used 932.4 budget 1010.0
+DONE cifar_diffusion-lat4x16kl_seed0_online_rep0 complete n 43200 accuracy {'all': 0.8939, 'density': 0.882, 'boundary': 0.928, 'random': 0.896}
+SUMMARY 182 /300; 182 complete
+START cifar_diffusion_seed0_online repeat 1 pixel
+DONE cifar_diffusion_seed0_online_rep1 complete n 500 accuracy {'all': 0.902, 'pixel': 0.902}
+SUMMARY 183 /300; 183 complete
+START cifar_diffusion-lat4x16kl_seed0_online repeat 1 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep1 n 10000 used 233.1 budget 1010.0
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep1 n 20000 used 466.3 budget 1010.0
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep1 n 30000 used 699.4 budget 1010.0
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep1 n 40000 used 932.6 budget 1010.0
+DONE cifar_diffusion-lat4x16kl_seed0_online_rep1 complete n 43200 accuracy {'all': 0.8949, 'density': 0.89, 'boundary': 0.96, 'random': 0.92}
+SUMMARY 184 /300; 184 complete
+START cifar_diffusion_seed0_online repeat 2 pixel
+DONE cifar_diffusion_seed0_online_rep2 complete n 500 accuracy {'all': 0.898, 'pixel': 0.898}
+SUMMARY 185 /300; 185 complete
+START cifar_diffusion-lat4x16kl_seed0_online repeat 2 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep2 n 10000 used 233.1 budget 1010.0
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep2 n 20000 used 466.3 budget 1010.0
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep2 n 30000 used 699.4 budget 1010.0
+PROGRESS cifar_diffusion-lat4x16kl_seed0_online_rep2 n 40000 used 932.6 budget 1010.0
+DONE cifar_diffusion-lat4x16kl_seed0_online_rep2 complete n 43200 accuracy {'all': 0.8944, 'density': 0.88, 'boundary': 0.97, 'random': 0.91}
+SUMMARY 186 /300; 186 complete
+START cifar_flow_seed0_online repeat 0 pixel
+DONE cifar_flow_seed0_online_rep0 complete n 500 accuracy {'all': 0.892, 'pixel': 0.892}
+SUMMARY 187 /300; 187 complete
+START cifar_flow-lat4x16kl_seed0_online repeat 0 primary
+PROGRESS cifar_flow-lat4x16kl_seed0_online_rep0 n 10000 used 231.4 budget 682.1
+PROGRESS cifar_flow-lat4x16kl_seed0_online_rep0 n 20000 used 462.8 budget 682.1
+DONE cifar_flow-lat4x16kl_seed0_online_rep0 complete n 29400 accuracy {'all': 0.895, 'density': 0.868, 'boundary': 0.952, 'random': 0.884}
+SUMMARY 188 /300; 188 complete
+START cifar_flow_seed0_online repeat 1 pixel
+DONE cifar_flow_seed0_online_rep1 complete n 500 accuracy {'all': 0.888, 'pixel': 0.888}
+SUMMARY 189 /300; 189 complete
+START cifar_flow-lat4x16kl_seed0_online repeat 1 primary
+PROGRESS cifar_flow-lat4x16kl_seed0_online_rep1 n 10000 used 231.4 budget 682.1
+PROGRESS cifar_flow-lat4x16kl_seed0_online_rep1 n 20000 used 462.8 budget 682.1
+DONE cifar_flow-lat4x16kl_seed0_online_rep1 complete n 29400 accuracy {'all': 0.8945, 'density': 0.866, 'boundary': 0.952, 'random': 0.906}
+SUMMARY 190 /300; 190 complete
+START cifar_flow_seed0_online repeat 2 pixel
+DONE cifar_flow_seed0_online_rep2 complete n 500 accuracy {'all': 0.894, 'pixel': 0.894}
+SUMMARY 191 /300; 191 complete
+START cifar_flow-lat4x16kl_seed0_online repeat 2 primary
+PROGRESS cifar_flow-lat4x16kl_seed0_online_rep2 n 10000 used 231.4 budget 682.1
+PROGRESS cifar_flow-lat4x16kl_seed0_online_rep2 n 20000 used 462.8 budget 682.1
+DONE cifar_flow-lat4x16kl_seed0_online_rep2 complete n 29400 accuracy {'all': 0.8944, 'density': 0.86, 'boundary': 0.948, 'random': 0.902}
+SUMMARY 192 /300; 192 complete
+START cifar_diffusion_seed1_online repeat 0 pixel
+DONE cifar_diffusion_seed1_online_rep0 complete n 500 accuracy {'all': 0.882, 'pixel': 0.882}
+SUMMARY 193 /300; 193 complete
+START cifar_diffusion-lat4x16kl_seed1_online repeat 0 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep0 n 10000 used 233.0 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep0 n 20000 used 466.0 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep0 n 30000 used 699.1 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep0 n 40000 used 932.1 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep0 n 50000 used 1165.2 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep0 n 60000 used 1398.2 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep0 n 70000 used 1631.3 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep0 n 80000 used 1864.3 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep0 n 90000 used 2097.4 budget 2119.4
+DONE cifar_diffusion-lat4x16kl_seed1_online_rep0 complete n 90800 accuracy {'all': 0.8941, 'density': 0.86, 'boundary': 0.94, 'random': 0.9}
+SUMMARY 194 /300; 194 complete
+START cifar_diffusion_seed1_online repeat 1 pixel
+DONE cifar_diffusion_seed1_online_rep1 complete n 500 accuracy {'all': 0.89, 'pixel': 0.89}
+SUMMARY 195 /300; 195 complete
+START cifar_diffusion-lat4x16kl_seed1_online repeat 1 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep1 n 10000 used 233.0 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep1 n 20000 used 466.0 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep1 n 30000 used 699.0 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep1 n 40000 used 932.1 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep1 n 50000 used 1165.2 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep1 n 60000 used 1398.2 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep1 n 70000 used 1631.3 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep1 n 80000 used 1864.4 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep1 n 90000 used 2097.5 budget 2119.4
+DONE cifar_diffusion-lat4x16kl_seed1_online_rep1 complete n 90800 accuracy {'all': 0.8929, 'density': 0.854, 'boundary': 0.964, 'random': 0.894}
+SUMMARY 196 /300; 196 complete
+START cifar_diffusion_seed1_online repeat 2 pixel
+DONE cifar_diffusion_seed1_online_rep2 complete n 500 accuracy {'all': 0.912, 'pixel': 0.912}
+SUMMARY 197 /300; 197 complete
+START cifar_diffusion-lat4x16kl_seed1_online repeat 2 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep2 n 10000 used 233.1 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep2 n 20000 used 466.1 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep2 n 30000 used 699.1 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep2 n 40000 used 932.2 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep2 n 50000 used 1165.3 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep2 n 60000 used 1398.4 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep2 n 70000 used 1631.5 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep2 n 80000 used 1864.6 budget 2119.4
+PROGRESS cifar_diffusion-lat4x16kl_seed1_online_rep2 n 90000 used 2097.6 budget 2119.4
+DONE cifar_diffusion-lat4x16kl_seed1_online_rep2 complete n 90800 accuracy {'all': 0.8932, 'density': 0.866, 'boundary': 0.93, 'random': 0.892}
+SUMMARY 198 /300; 198 complete
+START cifar_flow_seed1_online repeat 0 pixel
+DONE cifar_flow_seed1_online_rep0 complete n 500 accuracy {'all': 0.872, 'pixel': 0.872}
+SUMMARY 199 /300; 199 complete
+START cifar_flow-lat4x16kl_seed1_online repeat 0 primary
+PROGRESS cifar_flow-lat4x16kl_seed1_online_rep0 n 10000 used 231.4 budget 923.9
+PROGRESS cifar_flow-lat4x16kl_seed1_online_rep0 n 20000 used 462.8 budget 923.9
+PROGRESS cifar_flow-lat4x16kl_seed1_online_rep0 n 30000 used 694.2 budget 923.9
+DONE cifar_flow-lat4x16kl_seed1_online_rep0 complete n 39800 accuracy {'all': 0.8925, 'density': 0.856, 'boundary': 0.94, 'random': 0.872}
+SUMMARY 200 /300; 200 complete
+START cifar_flow_seed1_online repeat 1 pixel
+DONE cifar_flow_seed1_online_rep1 complete n 500 accuracy {'all': 0.922, 'pixel': 0.922}
+SUMMARY 201 /300; 201 complete
+START cifar_flow-lat4x16kl_seed1_online repeat 1 primary
+PROGRESS cifar_flow-lat4x16kl_seed1_online_rep1 n 10000 used 231.4 budget 923.9
+PROGRESS cifar_flow-lat4x16kl_seed1_online_rep1 n 20000 used 462.8 budget 923.9
+PROGRESS cifar_flow-lat4x16kl_seed1_online_rep1 n 30000 used 694.1 budget 923.9
+DONE cifar_flow-lat4x16kl_seed1_online_rep1 complete n 39800 accuracy {'all': 0.892, 'density': 0.876, 'boundary': 0.956, 'random': 0.91}
+SUMMARY 202 /300; 202 complete
+START cifar_flow_seed1_online repeat 2 pixel
+DONE cifar_flow_seed1_online_rep2 complete n 500 accuracy {'all': 0.894, 'pixel': 0.894}
+SUMMARY 203 /300; 203 complete
+START cifar_flow-lat4x16kl_seed1_online repeat 2 primary
+PROGRESS cifar_flow-lat4x16kl_seed1_online_rep2 n 10000 used 231.4 budget 923.9
+PROGRESS cifar_flow-lat4x16kl_seed1_online_rep2 n 20000 used 462.8 budget 923.9
+PROGRESS cifar_flow-lat4x16kl_seed1_online_rep2 n 30000 used 694.2 budget 923.9
+DONE cifar_flow-lat4x16kl_seed1_online_rep2 complete n 39800 accuracy {'all': 0.8911, 'density': 0.862, 'boundary': 0.972, 'random': 0.888}
+SUMMARY 204 /300; 204 complete
+START cifar_diffusion_seed2_online repeat 0 pixel
+DONE cifar_diffusion_seed2_online_rep0 complete n 500 accuracy {'all': 0.886, 'pixel': 0.886}
+SUMMARY 205 /300; 205 complete
+START cifar_diffusion-lat4x16kl_seed2_online repeat 0 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed2_online_rep0 n 10000 used 233.0 budget 687.7
+PROGRESS cifar_diffusion-lat4x16kl_seed2_online_rep0 n 20000 used 466.0 budget 687.7
+DONE cifar_diffusion-lat4x16kl_seed2_online_rep0 complete n 29400 accuracy {'all': 0.8935, 'density': 0.862, 'boundary': 0.944, 'random': 0.88}
+SUMMARY 206 /300; 206 complete
+START cifar_diffusion_seed2_online repeat 1 pixel
+DONE cifar_diffusion_seed2_online_rep1 complete n 500 accuracy {'all': 0.914, 'pixel': 0.914}
+SUMMARY 207 /300; 207 complete
+START cifar_diffusion-lat4x16kl_seed2_online repeat 1 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed2_online_rep1 n 10000 used 233.0 budget 687.7
+PROGRESS cifar_diffusion-lat4x16kl_seed2_online_rep1 n 20000 used 466.1 budget 687.7
+DONE cifar_diffusion-lat4x16kl_seed2_online_rep1 complete n 29400 accuracy {'all': 0.8945, 'density': 0.906, 'boundary': 0.962, 'random': 0.914}
+SUMMARY 208 /300; 208 complete
+START cifar_diffusion_seed2_online repeat 2 pixel
+DONE cifar_diffusion_seed2_online_rep2 complete n 500 accuracy {'all': 0.916, 'pixel': 0.916}
+SUMMARY 209 /300; 209 complete
+START cifar_diffusion-lat4x16kl_seed2_online repeat 2 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed2_online_rep2 n 10000 used 233.0 budget 687.7
+PROGRESS cifar_diffusion-lat4x16kl_seed2_online_rep2 n 20000 used 466.1 budget 687.7
+DONE cifar_diffusion-lat4x16kl_seed2_online_rep2 complete n 29400 accuracy {'all': 0.8938, 'density': 0.888, 'boundary': 0.948, 'random': 0.896}
+SUMMARY 210 /300; 210 complete
+START cifar_flow_seed2_online repeat 0 pixel
+DONE cifar_flow_seed2_online_rep0 complete n 500 accuracy {'all': 0.882, 'pixel': 0.882}
+SUMMARY 211 /300; 211 complete
+START cifar_flow-lat4x16kl_seed2_online repeat 0 primary
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep0 n 10000 used 231.4 budget 1569.4
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep0 n 20000 used 462.7 budget 1569.4
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep0 n 30000 used 694.1 budget 1569.4
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep0 n 40000 used 925.4 budget 1569.4
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep0 n 50000 used 1156.8 budget 1569.4
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep0 n 60000 used 1388.1 budget 1569.4
+DONE cifar_flow-lat4x16kl_seed2_online_rep0 complete n 67700 accuracy {'all': 0.896, 'density': 0.868, 'boundary': 0.948, 'random': 0.91}
+SUMMARY 212 /300; 212 complete
+START cifar_flow_seed2_online repeat 1 pixel
+DONE cifar_flow_seed2_online_rep1 complete n 500 accuracy {'all': 0.908, 'pixel': 0.908}
+SUMMARY 213 /300; 213 complete
+START cifar_flow-lat4x16kl_seed2_online repeat 1 primary
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep1 n 10000 used 231.4 budget 1569.4
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep1 n 20000 used 462.7 budget 1569.4
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep1 n 30000 used 694.1 budget 1569.4
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep1 n 40000 used 925.5 budget 1569.4
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep1 n 50000 used 1156.9 budget 1569.4
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep1 n 60000 used 1388.3 budget 1569.4
+DONE cifar_flow-lat4x16kl_seed2_online_rep1 complete n 67700 accuracy {'all': 0.8968, 'density': 0.874, 'boundary': 0.96, 'random': 0.912}
+SUMMARY 214 /300; 214 complete
+START cifar_flow_seed2_online repeat 2 pixel
+DONE cifar_flow_seed2_online_rep2 complete n 500 accuracy {'all': 0.904, 'pixel': 0.904}
+SUMMARY 215 /300; 215 complete
+START cifar_flow-lat4x16kl_seed2_online repeat 2 primary
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep2 n 10000 used 231.3 budget 1569.5
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep2 n 20000 used 462.7 budget 1569.5
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep2 n 30000 used 694.0 budget 1569.5
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep2 n 40000 used 925.4 budget 1569.5
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep2 n 50000 used 1156.7 budget 1569.5
+PROGRESS cifar_flow-lat4x16kl_seed2_online_rep2 n 60000 used 1388.0 budget 1569.5
+DONE cifar_flow-lat4x16kl_seed2_online_rep2 complete n 67700 accuracy {'all': 0.8968, 'density': 0.862, 'boundary': 0.946, 'random': 0.892}
+SUMMARY 216 /300; 216 complete
+START cifar_diffusion_seed3_online repeat 0 pixel
+DONE cifar_diffusion_seed3_online_rep0 complete n 500 accuracy {'all': 0.882, 'pixel': 0.882}
+SUMMARY 217 /300; 217 complete
+START cifar_diffusion-lat4x16kl_seed3_online repeat 0 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 10000 used 233.0 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 20000 used 466.0 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 30000 used 699.0 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 40000 used 932.1 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 50000 used 1165.1 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 60000 used 1398.1 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 70000 used 1631.2 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 80000 used 1864.3 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 90000 used 2097.3 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 100000 used 2330.3 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 110000 used 2563.4 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 120000 used 2796.5 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep0 n 130000 used 3029.6 budget 3191.1
+DONE cifar_diffusion-lat4x16kl_seed3_online_rep0 complete n 136800 accuracy {'all': 0.8935, 'density': 0.842, 'boundary': 0.938, 'random': 0.902}
+SUMMARY 218 /300; 218 complete
+START cifar_diffusion_seed3_online repeat 1 pixel
+DONE cifar_diffusion_seed3_online_rep1 complete n 500 accuracy {'all': 0.908, 'pixel': 0.908}
+SUMMARY 219 /300; 219 complete
+START cifar_diffusion-lat4x16kl_seed3_online repeat 1 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 10000 used 233.0 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 20000 used 466.0 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 30000 used 699.0 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 40000 used 932.0 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 50000 used 1165.1 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 60000 used 1398.1 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 70000 used 1631.2 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 80000 used 1864.2 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 90000 used 2097.2 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 100000 used 2330.2 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 110000 used 2563.2 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 120000 used 2796.3 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep1 n 130000 used 3029.4 budget 3191.1
+DONE cifar_diffusion-lat4x16kl_seed3_online_rep1 complete n 136800 accuracy {'all': 0.8941, 'density': 0.854, 'boundary': 0.96, 'random': 0.912}
+SUMMARY 220 /300; 220 complete
+START cifar_diffusion_seed3_online repeat 2 pixel
+DONE cifar_diffusion_seed3_online_rep2 complete n 500 accuracy {'all': 0.918, 'pixel': 0.918}
+SUMMARY 221 /300; 221 complete
+START cifar_diffusion-lat4x16kl_seed3_online repeat 2 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 10000 used 233.0 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 20000 used 466.0 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 30000 used 698.9 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 40000 used 931.9 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 50000 used 1164.8 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 60000 used 1397.8 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 70000 used 1630.8 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 80000 used 1863.7 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 90000 used 2096.7 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 100000 used 2329.7 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 110000 used 2562.6 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 120000 used 2795.6 budget 3191.1
+PROGRESS cifar_diffusion-lat4x16kl_seed3_online_rep2 n 130000 used 3028.6 budget 3191.1
+DONE cifar_diffusion-lat4x16kl_seed3_online_rep2 complete n 136900 accuracy {'all': 0.8928, 'density': 0.84, 'boundary': 0.944, 'random': 0.89}
+SUMMARY 222 /300; 222 complete
+START cifar_flow_seed3_online repeat 0 pixel
+DONE cifar_flow_seed3_online_rep0 complete n 500 accuracy {'all': 0.896, 'pixel': 0.896}
+SUMMARY 223 /300; 223 complete
+START cifar_flow-lat4x16kl_seed3_online repeat 0 primary
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep0 n 10000 used 231.3 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep0 n 20000 used 462.6 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep0 n 30000 used 694.0 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep0 n 40000 used 925.3 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep0 n 50000 used 1156.6 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep0 n 60000 used 1387.9 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep0 n 70000 used 1619.3 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep0 n 80000 used 1850.6 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep0 n 90000 used 2082.0 budget 2200.6
+DONE cifar_flow-lat4x16kl_seed3_online_rep0 complete n 95000 accuracy {'all': 0.8928, 'density': 0.85, 'boundary': 0.914, 'random': 0.902}
+SUMMARY 224 /300; 224 complete
+START cifar_flow_seed3_online repeat 1 pixel
+DONE cifar_flow_seed3_online_rep1 complete n 500 accuracy {'all': 0.91, 'pixel': 0.91}
+SUMMARY 225 /300; 225 complete
+START cifar_flow-lat4x16kl_seed3_online repeat 1 primary
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep1 n 10000 used 231.3 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep1 n 20000 used 462.6 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep1 n 30000 used 693.9 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep1 n 40000 used 925.2 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep1 n 50000 used 1156.5 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep1 n 60000 used 1387.8 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep1 n 70000 used 1619.1 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep1 n 80000 used 1850.4 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep1 n 90000 used 2081.7 budget 2200.6
+DONE cifar_flow-lat4x16kl_seed3_online_rep1 complete n 95000 accuracy {'all': 0.8916, 'density': 0.838, 'boundary': 0.962, 'random': 0.902}
+SUMMARY 226 /300; 226 complete
+START cifar_flow_seed3_online repeat 2 pixel
+DONE cifar_flow_seed3_online_rep2 complete n 500 accuracy {'all': 0.904, 'pixel': 0.904}
+SUMMARY 227 /300; 227 complete
+START cifar_flow-lat4x16kl_seed3_online repeat 2 primary
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep2 n 10000 used 231.3 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep2 n 20000 used 462.6 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep2 n 30000 used 693.9 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep2 n 40000 used 925.2 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep2 n 50000 used 1156.5 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep2 n 60000 used 1387.8 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep2 n 70000 used 1619.1 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep2 n 80000 used 1850.4 budget 2200.6
+PROGRESS cifar_flow-lat4x16kl_seed3_online_rep2 n 90000 used 2081.7 budget 2200.6
+DONE cifar_flow-lat4x16kl_seed3_online_rep2 complete n 95000 accuracy {'all': 0.8915, 'density': 0.846, 'boundary': 0.94, 'random': 0.902}
+SUMMARY 228 /300; 228 complete
+START cifar_diffusion_seed4_online repeat 0 pixel
+DONE cifar_diffusion_seed4_online_rep0 complete n 500 accuracy {'all': 0.876, 'pixel': 0.876}
+SUMMARY 229 /300; 229 complete
+START cifar_diffusion-lat4x16kl_seed4_online repeat 0 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep0 n 10000 used 232.9 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep0 n 20000 used 465.7 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep0 n 30000 used 698.6 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep0 n 40000 used 931.5 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep0 n 50000 used 1164.4 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep0 n 60000 used 1397.4 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep0 n 70000 used 1630.3 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep0 n 80000 used 1863.2 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep0 n 90000 used 2096.1 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep0 n 100000 used 2329.1 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep0 n 110000 used 2562.1 budget 2566.3
+DONE cifar_diffusion-lat4x16kl_seed4_online_rep0 complete n 110100 accuracy {'all': 0.8926, 'density': 0.886, 'boundary': 0.946, 'random': 0.912}
+SUMMARY 230 /300; 230 complete
+START cifar_diffusion_seed4_online repeat 1 pixel
+DONE cifar_diffusion_seed4_online_rep1 complete n 500 accuracy {'all': 0.896, 'pixel': 0.896}
+SUMMARY 231 /300; 231 complete
+START cifar_diffusion-lat4x16kl_seed4_online repeat 1 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep1 n 10000 used 232.9 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep1 n 20000 used 465.8 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep1 n 30000 used 698.7 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep1 n 40000 used 931.6 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep1 n 50000 used 1164.5 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep1 n 60000 used 1397.4 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep1 n 70000 used 1630.4 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep1 n 80000 used 1863.3 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep1 n 90000 used 2096.2 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep1 n 100000 used 2329.2 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep1 n 110000 used 2562.2 budget 2566.3
+DONE cifar_diffusion-lat4x16kl_seed4_online_rep1 complete n 110100 accuracy {'all': 0.8932, 'density': 0.858, 'boundary': 0.952, 'random': 0.88}
+SUMMARY 232 /300; 232 complete
+START cifar_diffusion_seed4_online repeat 2 pixel
+DONE cifar_diffusion_seed4_online_rep2 complete n 500 accuracy {'all': 0.906, 'pixel': 0.906}
+SUMMARY 233 /300; 233 complete
+START cifar_diffusion-lat4x16kl_seed4_online repeat 2 primary
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep2 n 10000 used 232.9 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep2 n 20000 used 465.8 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep2 n 30000 used 698.7 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep2 n 40000 used 931.6 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep2 n 50000 used 1164.6 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep2 n 60000 used 1397.5 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep2 n 70000 used 1630.4 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep2 n 80000 used 1863.3 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep2 n 90000 used 2096.2 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep2 n 100000 used 2329.0 budget 2566.3
+PROGRESS cifar_diffusion-lat4x16kl_seed4_online_rep2 n 110000 used 2561.9 budget 2566.3
+DONE cifar_diffusion-lat4x16kl_seed4_online_rep2 complete n 110100 accuracy {'all': 0.8927, 'density': 0.846, 'boundary': 0.944, 'random': 0.882}
+SUMMARY 234 /300; 234 complete
+START cifar_flow_seed4_online repeat 0 pixel
+DONE cifar_flow_seed4_online_rep0 complete n 500 accuracy {'all': 0.882, 'pixel': 0.882}
+SUMMARY 235 /300; 235 complete
+START cifar_flow-lat4x16kl_seed4_online repeat 0 primary
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep0 n 10000 used 231.3 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep0 n 20000 used 462.7 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep0 n 30000 used 694.1 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep0 n 40000 used 925.4 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep0 n 50000 used 1156.8 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep0 n 60000 used 1388.2 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep0 n 70000 used 1619.5 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep0 n 80000 used 1850.9 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep0 n 90000 used 2082.2 budget 2167.6
+DONE cifar_flow-lat4x16kl_seed4_online_rep0 complete n 93600 accuracy {'all': 0.8905, 'density': 0.842, 'boundary': 0.932, 'random': 0.906}
+SUMMARY 236 /300; 236 complete
+START cifar_flow_seed4_online repeat 1 pixel
+DONE cifar_flow_seed4_online_rep1 complete n 500 accuracy {'all': 0.914, 'pixel': 0.914}
+SUMMARY 237 /300; 237 complete
+START cifar_flow-lat4x16kl_seed4_online repeat 1 primary
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep1 n 10000 used 231.3 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep1 n 20000 used 462.7 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep1 n 30000 used 694.0 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep1 n 40000 used 925.4 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep1 n 50000 used 1156.7 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep1 n 60000 used 1388.1 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep1 n 70000 used 1619.5 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep1 n 80000 used 1850.8 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep1 n 90000 used 2082.2 budget 2167.6
+DONE cifar_flow-lat4x16kl_seed4_online_rep1 complete n 93600 accuracy {'all': 0.8897, 'density': 0.848, 'boundary': 0.96, 'random': 0.882}
+SUMMARY 238 /300; 238 complete
+START cifar_flow_seed4_online repeat 2 pixel
+DONE cifar_flow_seed4_online_rep2 complete n 500 accuracy {'all': 0.89, 'pixel': 0.89}
+SUMMARY 239 /300; 239 complete
+START cifar_flow-lat4x16kl_seed4_online repeat 2 primary
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep2 n 10000 used 231.4 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep2 n 20000 used 462.7 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep2 n 30000 used 694.1 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep2 n 40000 used 925.5 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep2 n 50000 used 1156.8 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep2 n 60000 used 1388.2 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep2 n 70000 used 1619.5 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep2 n 80000 used 1850.9 budget 2167.6
+PROGRESS cifar_flow-lat4x16kl_seed4_online_rep2 n 90000 used 2082.3 budget 2167.6
+DONE cifar_flow-lat4x16kl_seed4_online_rep2 complete n 93600 accuracy {'all': 0.8898, 'density': 0.844, 'boundary': 0.94, 'random': 0.906}
+SUMMARY 240 /300; 240 complete
+START fashion_diffusion_seed0_online repeat 0 pixel
+DONE fashion_diffusion_seed0_online_rep0 complete n 500 accuracy {'all': 0.924, 'pixel': 0.924}
+SUMMARY 241 /300; 241 complete
+START fashion_diffusion-lat1x16kl_seed0_online repeat 0 secondary
+DONE fashion_diffusion-lat1x16kl_seed0_online_rep0 complete n 1400 accuracy {'all': 0.9143, 'density': 0.962, 'boundary': 0.98, 'random': 0.914}
+SUMMARY 242 /300; 242 complete
+START fashion_diffusion_seed0_online repeat 1 pixel
+DONE fashion_diffusion_seed0_online_rep1 complete n 500 accuracy {'all': 0.902, 'pixel': 0.902}
+SUMMARY 243 /300; 243 complete
+START fashion_diffusion-lat1x16kl_seed0_online repeat 1 secondary
+DONE fashion_diffusion-lat1x16kl_seed0_online_rep1 complete n 1400 accuracy {'all': 0.9193, 'density': 0.964, 'boundary': 0.986, 'random': 0.922}
+SUMMARY 244 /300; 244 complete
+START fashion_diffusion_seed0_online repeat 2 pixel
+DONE fashion_diffusion_seed0_online_rep2 complete n 500 accuracy {'all': 0.934, 'pixel': 0.934}
+SUMMARY 245 /300; 245 complete
+START fashion_diffusion-lat1x16kl_seed0_online repeat 2 secondary
+DONE fashion_diffusion-lat1x16kl_seed0_online_rep2 complete n 1400 accuracy {'all': 0.92, 'density': 0.968, 'boundary': 0.984, 'random': 0.92}
+SUMMARY 246 /300; 246 complete
+START fashion_flow_seed0_online repeat 0 pixel
+DONE fashion_flow_seed0_online_rep0 complete n 500 accuracy {'all': 0.912, 'pixel': 0.912}
+SUMMARY 247 /300; 247 complete
+START fashion_flow-lat1x16kl_seed0_online repeat 0 secondary
+SUMMARY 248 /300; 247 complete
+START fashion_flow_seed0_online repeat 1 pixel
+DONE fashion_flow_seed0_online_rep1 complete n 500 accuracy {'all': 0.904, 'pixel': 0.904}
+SUMMARY 249 /300; 248 complete
+START fashion_flow-lat1x16kl_seed0_online repeat 1 secondary
+SUMMARY 250 /300; 248 complete
+START fashion_flow_seed0_online repeat 2 pixel
+DONE fashion_flow_seed0_online_rep2 complete n 500 accuracy {'all': 0.922, 'pixel': 0.922}
+SUMMARY 251 /300; 249 complete
+START fashion_flow-lat1x16kl_seed0_online repeat 2 secondary
+SUMMARY 252 /300; 249 complete
+START fashion_diffusion_seed1_online repeat 0 pixel
+DONE fashion_diffusion_seed1_online_rep0 complete n 500 accuracy {'all': 0.93, 'pixel': 0.93}
+SUMMARY 253 /300; 250 complete
+START fashion_diffusion-lat1x16kl_seed1_online repeat 0 secondary
+SUMMARY 254 /300; 250 complete
+START fashion_diffusion_seed1_online repeat 1 pixel
+DONE fashion_diffusion_seed1_online_rep1 complete n 500 accuracy {'all': 0.918, 'pixel': 0.918}
+SUMMARY 255 /300; 251 complete
+START fashion_diffusion-lat1x16kl_seed1_online repeat 1 secondary
+SUMMARY 256 /300; 251 complete
+START fashion_diffusion_seed1_online repeat 2 pixel
+DONE fashion_diffusion_seed1_online_rep2 complete n 500 accuracy {'all': 0.92, 'pixel': 0.92}
+SUMMARY 257 /300; 252 complete
+START fashion_diffusion-lat1x16kl_seed1_online repeat 2 secondary
+SUMMARY 258 /300; 252 complete
+START fashion_flow_seed1_online repeat 0 pixel
+DONE fashion_flow_seed1_online_rep0 complete n 500 accuracy {'all': 0.914, 'pixel': 0.914}
+SUMMARY 259 /300; 253 complete
+START fashion_flow-lat1x16kl_seed1_online repeat 0 secondary
+DONE fashion_flow-lat1x16kl_seed1_online_rep0 complete n 1200 accuracy {'all': 0.9142, 'density': 0.96, 'boundary': 0.978, 'random': 0.91}
+SUMMARY 260 /300; 254 complete
+START fashion_flow_seed1_online repeat 1 pixel
+DONE fashion_flow_seed1_online_rep1 complete n 500 accuracy {'all': 0.892, 'pixel': 0.892}
+SUMMARY 261 /300; 255 complete
+START fashion_flow-lat1x16kl_seed1_online repeat 1 secondary
+DONE fashion_flow-lat1x16kl_seed1_online_rep1 complete n 1200 accuracy {'all': 0.9167, 'density': 0.954, 'boundary': 0.968, 'random': 0.918}
+SUMMARY 262 /300; 256 complete
+START fashion_flow_seed1_online repeat 2 pixel
+DONE fashion_flow_seed1_online_rep2 complete n 500 accuracy {'all': 0.918, 'pixel': 0.918}
+SUMMARY 263 /300; 257 complete
+START fashion_flow-lat1x16kl_seed1_online repeat 2 secondary
+DONE fashion_flow-lat1x16kl_seed1_online_rep2 complete n 1200 accuracy {'all': 0.915, 'density': 0.956, 'boundary': 0.97, 'random': 0.92}
+SUMMARY 264 /300; 258 complete
+START fashion_diffusion_seed2_online repeat 0 pixel
+DONE fashion_diffusion_seed2_online_rep0 complete n 500 accuracy {'all': 0.922, 'pixel': 0.922}
+SUMMARY 265 /300; 259 complete
+START fashion_diffusion-lat1x16kl_seed2_online repeat 0 secondary
+DONE fashion_diffusion-lat1x16kl_seed2_online_rep0 complete n 1000 accuracy {'all': 0.909, 'density': 0.942, 'boundary': 0.964, 'random': 0.92}
+SUMMARY 266 /300; 260 complete
+START fashion_diffusion_seed2_online repeat 1 pixel
+DONE fashion_diffusion_seed2_online_rep1 complete n 500 accuracy {'all': 0.898, 'pixel': 0.898}
+SUMMARY 267 /300; 261 complete
+START fashion_diffusion-lat1x16kl_seed2_online repeat 1 secondary
+DONE fashion_diffusion-lat1x16kl_seed2_online_rep1 complete n 1000 accuracy {'all': 0.911, 'density': 0.948, 'boundary': 0.968, 'random': 0.906}
+SUMMARY 268 /300; 262 complete
+START fashion_diffusion_seed2_online repeat 2 pixel
+DONE fashion_diffusion_seed2_online_rep2 complete n 500 accuracy {'all': 0.912, 'pixel': 0.912}
+SUMMARY 269 /300; 263 complete
+START fashion_diffusion-lat1x16kl_seed2_online repeat 2 secondary
+DONE fashion_diffusion-lat1x16kl_seed2_online_rep2 complete n 1000 accuracy {'all': 0.914, 'density': 0.956, 'boundary': 0.968, 'random': 0.916}
+SUMMARY 270 /300; 264 complete
+START fashion_flow_seed2_online repeat 0 pixel
+DONE fashion_flow_seed2_online_rep0 complete n 500 accuracy {'all': 0.922, 'pixel': 0.922}
+SUMMARY 271 /300; 265 complete
+START fashion_flow-lat1x16kl_seed2_online repeat 0 secondary
+DONE fashion_flow-lat1x16kl_seed2_online_rep0 complete n 1300 accuracy {'all': 0.9092, 'density': 0.958, 'boundary': 0.976, 'random': 0.924}
+SUMMARY 272 /300; 266 complete
+START fashion_flow_seed2_online repeat 1 pixel
+DONE fashion_flow_seed2_online_rep1 complete n 500 accuracy {'all': 0.9, 'pixel': 0.9}
+SUMMARY 273 /300; 267 complete
+START fashion_flow-lat1x16kl_seed2_online repeat 1 secondary
+DONE fashion_flow-lat1x16kl_seed2_online_rep1 complete n 1300 accuracy {'all': 0.9108, 'density': 0.96, 'boundary': 0.972, 'random': 0.908}
+SUMMARY 274 /300; 268 complete
+START fashion_flow_seed2_online repeat 2 pixel
+DONE fashion_flow_seed2_online_rep2 complete n 500 accuracy {'all': 0.918, 'pixel': 0.918}
+SUMMARY 275 /300; 269 complete
+START fashion_flow-lat1x16kl_seed2_online repeat 2 secondary
+DONE fashion_flow-lat1x16kl_seed2_online_rep2 complete n 1300 accuracy {'all': 0.9062, 'density': 0.954, 'boundary': 0.978, 'random': 0.904}
+SUMMARY 276 /300; 270 complete
+START fashion_diffusion_seed3_online repeat 0 pixel
+DONE fashion_diffusion_seed3_online_rep0 complete n 500 accuracy {'all': 0.914, 'pixel': 0.914}
+SUMMARY 277 /300; 271 complete
+START fashion_diffusion-lat1x16kl_seed3_online repeat 0 secondary
+DONE fashion_diffusion-lat1x16kl_seed3_online_rep0 complete n 4400 accuracy {'all': 0.9055, 'density': 0.958, 'boundary': 0.98, 'random': 0.906}
+SUMMARY 278 /300; 272 complete
+START fashion_diffusion_seed3_online repeat 1 pixel
+DONE fashion_diffusion_seed3_online_rep1 complete n 500 accuracy {'all': 0.914, 'pixel': 0.914}
+SUMMARY 279 /300; 273 complete
+START fashion_diffusion-lat1x16kl_seed3_online repeat 1 secondary
+DONE fashion_diffusion-lat1x16kl_seed3_online_rep1 complete n 4400 accuracy {'all': 0.9055, 'density': 0.962, 'boundary': 0.982, 'random': 0.916}
+SUMMARY 280 /300; 274 complete
+START fashion_diffusion_seed3_online repeat 2 pixel
+DONE fashion_diffusion_seed3_online_rep2 complete n 500 accuracy {'all': 0.924, 'pixel': 0.924}
+SUMMARY 281 /300; 275 complete
+START fashion_diffusion-lat1x16kl_seed3_online repeat 2 secondary
+DONE fashion_diffusion-lat1x16kl_seed3_online_rep2 complete n 4400 accuracy {'all': 0.9086, 'density': 0.968, 'boundary': 0.988, 'random': 0.922}
+SUMMARY 282 /300; 276 complete
+START fashion_flow_seed3_online repeat 0 pixel
+DONE fashion_flow_seed3_online_rep0 complete n 500 accuracy {'all': 0.9, 'pixel': 0.9}
+SUMMARY 283 /300; 277 complete
+START fashion_flow-lat1x16kl_seed3_online repeat 0 secondary
+DONE fashion_flow-lat1x16kl_seed3_online_rep0 complete n 1200 accuracy {'all': 0.9158, 'density': 0.956, 'boundary': 0.976, 'random': 0.928}
+SUMMARY 284 /300; 278 complete
+START fashion_flow_seed3_online repeat 1 pixel
+DONE fashion_flow_seed3_online_rep1 complete n 500 accuracy {'all': 0.914, 'pixel': 0.914}
+SUMMARY 285 /300; 279 complete
+START fashion_flow-lat1x16kl_seed3_online repeat 1 secondary
+DONE fashion_flow-lat1x16kl_seed3_online_rep1 complete n 1200 accuracy {'all': 0.9208, 'density': 0.966, 'boundary': 0.972, 'random': 0.918}
+SUMMARY 286 /300; 280 complete
+START fashion_flow_seed3_online repeat 2 pixel
+DONE fashion_flow_seed3_online_rep2 complete n 500 accuracy {'all': 0.924, 'pixel': 0.924}
+SUMMARY 287 /300; 281 complete
+START fashion_flow-lat1x16kl_seed3_online repeat 2 secondary
+DONE fashion_flow-lat1x16kl_seed3_online_rep2 complete n 1200 accuracy {'all': 0.9108, 'density': 0.946, 'boundary': 0.968, 'random': 0.928}
+SUMMARY 288 /300; 282 complete
+START fashion_diffusion_seed4_online repeat 0 pixel
+DONE fashion_diffusion_seed4_online_rep0 complete n 500 accuracy {'all': 0.924, 'pixel': 0.924}
+SUMMARY 289 /300; 283 complete
+START fashion_diffusion-lat1x16kl_seed4_online repeat 0 secondary
+DONE fashion_diffusion-lat1x16kl_seed4_online_rep0 complete n 1200 accuracy {'all': 0.9058, 'density': 0.948, 'boundary': 0.98, 'random': 0.924}
+SUMMARY 290 /300; 284 complete
+START fashion_diffusion_seed4_online repeat 1 pixel
+DONE fashion_diffusion_seed4_online_rep1 complete n 500 accuracy {'all': 0.906, 'pixel': 0.906}
+SUMMARY 291 /300; 285 complete
+START fashion_diffusion-lat1x16kl_seed4_online repeat 1 secondary
+DONE fashion_diffusion-lat1x16kl_seed4_online_rep1 complete n 1200 accuracy {'all': 0.9125, 'density': 0.948, 'boundary': 0.974, 'random': 0.908}
+SUMMARY 292 /300; 286 complete
+START fashion_diffusion_seed4_online repeat 2 pixel
+DONE fashion_diffusion_seed4_online_rep2 complete n 500 accuracy {'all': 0.926, 'pixel': 0.926}
+SUMMARY 293 /300; 287 complete
+START fashion_diffusion-lat1x16kl_seed4_online repeat 2 secondary
+DONE fashion_diffusion-lat1x16kl_seed4_online_rep2 complete n 1200 accuracy {'all': 0.9108, 'density': 0.958, 'boundary': 0.972, 'random': 0.932}
+SUMMARY 294 /300; 288 complete
+START fashion_flow_seed4_online repeat 0 pixel
+DONE fashion_flow_seed4_online_rep0 complete n 500 accuracy {'all': 0.906, 'pixel': 0.906}
+SUMMARY 295 /300; 289 complete
+START fashion_flow-lat1x16kl_seed4_online repeat 0 secondary
+DONE fashion_flow-lat1x16kl_seed4_online_rep0 complete n 1000 accuracy {'all': 0.907, 'density': 0.932, 'boundary': 0.962, 'random': 0.916}
+SUMMARY 296 /300; 290 complete
+START fashion_flow_seed4_online repeat 1 pixel
+DONE fashion_flow_seed4_online_rep1 complete n 500 accuracy {'all': 0.904, 'pixel': 0.904}
+SUMMARY 297 /300; 291 complete
+START fashion_flow-lat1x16kl_seed4_online repeat 1 secondary
+DONE fashion_flow-lat1x16kl_seed4_online_rep1 complete n 1000 accuracy {'all': 0.904, 'density': 0.948, 'boundary': 0.962, 'random': 0.906}
+SUMMARY 298 /300; 292 complete
+START fashion_flow_seed4_online repeat 2 pixel
+DONE fashion_flow_seed4_online_rep2 complete n 500 accuracy {'all': 0.92, 'pixel': 0.92}
+SUMMARY 299 /300; 293 complete
+START fashion_flow-lat1x16kl_seed4_online repeat 2 secondary
+DONE fashion_flow-lat1x16kl_seed4_online_rep2 complete n 1000 accuracy {'all': 0.917, 'density': 0.96, 'boundary': 0.976, 'random': 0.92}
+SUMMARY 300 /300; 294 complete
+SUMMARY 300 /300; 294 complete
+ALL COMPLETE

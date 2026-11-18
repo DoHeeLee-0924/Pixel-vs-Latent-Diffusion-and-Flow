@@ -2,8 +2,11 @@
 """BloodMNIST time-to-target experiment under the project's fixed online protocol.
 
 Pixel Flow and Pixel Diffusion first run independently until the first measured
-crossing of 95% of the real-image *strict* CNN score.  After both pixel runs
-reach the target, their slower training time becomes the AE-latent time cap.
+crossing of 95% of the real-image raw argmax CNN accuracy.  This is the same
+primary criterion used by the MNIST, FashionMNIST, and CIFAR experiments.
+After both pixel runs reach the target, their slower training time becomes the
+AE-latent time cap.  The confidence-gated strict accuracy and unknown rate are
+recorded as secondary recognisability diagnostics, never as the stop rule.
 Every row records training wall time only: AE fitting, evaluation, and storage
 are measured separately and excluded from the time-to-target value.
 """
@@ -53,20 +56,27 @@ def pixel_done_path(method: str, seed: int) -> Path:
     return RESULTS / f"{DATASET}_{method}_pixel_seed{seed}.done.json"
 
 
-def time_cap(arguments: argparse.Namespace) -> tuple[float, str]:
+def time_cap(arguments: argparse.Namespace, raw_target: float) -> tuple[float, str]:
     if arguments.space == "pixel":
         return arguments.pixel_cap_hours * 3600, "pixel_operational_guard"
     reached = []
     for method in ("diffusion", "flow"):
-        path = pixel_done_path(method, arguments.seed)
+        # Use the first measured raw crossing, not the terminal status.  This
+        # also permits a transparent re-analysis of the earlier strict-gated
+        # BloodMNIST CSVs without treating their later terminal time as a raw
+        # time-to-target measurement.
+        path = RESULTS / f"{DATASET}_{method}_pixel_seed{arguments.seed}.csv"
         if not path.exists():
-            raise RuntimeError(f"Latent run requires completed Pixel {method}: {path}")
-        record = json.loads(path.read_text(encoding="utf-8"))
-        if record.get("status") != "reached":
+            raise RuntimeError(f"Latent run requires a completed Pixel {method} CSV: {path}")
+        with path.open(newline="", encoding="utf-8") as handle:
+            rows = list(csv.DictReader(handle))
+        crossing = next((row for row in rows
+                         if float(row["raw_argmax_accuracy"]) >= raw_target), None)
+        if crossing is None:
             raise RuntimeError(
-                f"Latent cap cannot be defined: Pixel {method} status is {record.get('status')!r}, not 'reached'.")
-        reached.append(float(record["train_seconds"]))
-    return max(reached), "max_pixel_target_time"
+                f"Latent cap cannot be defined: Pixel {method} has no measured raw crossing of {raw_target:.4%}.")
+        reached.append(float(crossing["train_seconds"]))
+    return max(reached), "max_pixel_raw_target_time"
 
 
 def write_grid(images: torch.Tensor, labels: torch.Tensor, path: Path) -> None:
@@ -148,21 +158,25 @@ def main(arguments: argparse.Namespace) -> None:
     D, _L, net, method, space, batches, backbone = make_components(arguments, device)
     classifier = load_classifier(device)
     real = real_test_score(classifier, device)
-    target = float(real["strict_accuracy"]) * .95
-    expected = .910567045211792
-    if abs(target - expected) > 1e-7:
-        raise RuntimeError(f"Frozen CNN target changed unexpectedly: {target:.10f} vs expected {expected:.10f}")
-    cap_seconds, cap_kind = time_cap(arguments)
+    raw_target = float(real["raw_argmax_accuracy"]) * .95
+    strict_target = float(real["strict_accuracy"]) * .95
+    expected_raw = .930005806684494
+    if abs(raw_target - expected_raw) > 1e-7:
+        raise RuntimeError(f"Frozen CNN raw target changed unexpectedly: {raw_target:.10f} vs expected {expected_raw:.10f}")
+    cap_seconds, cap_kind = time_cap(arguments, raw_target)
     configuration = {
         "run": name, "dataset": "official BloodMNIST 28x28 RGB", "method": arguments.method,
         "space": arguments.space, "seed": arguments.seed, "backbone": backbone,
         "batch": arguments.batch, "max_steps": arguments.steps, "learning_rate": arguments.lr,
         "p_uncond": arguments.p_uncond, "ema_decay": arguments.ema,
         "space_config": space.config(), "prep_seconds": round(space.prep_seconds + getattr(batches, "encode_seconds", 0.0), 3),
-        "real_test_strict_accuracy": real["strict_accuracy"], "target_strict_accuracy": target,
-        "unknown_rule": f"maximum softmax confidence < {UNKNOWN_THRESHOLD:.2f} is unknown and incorrect",
+        "real_test_raw_argmax_accuracy": real["raw_argmax_accuracy"], "target_raw_argmax_accuracy": raw_target,
+        "real_test_strict_accuracy": real["strict_accuracy"], "target_strict_accuracy": strict_target,
+        "unknown_rule": f"maximum softmax confidence < {UNKNOWN_THRESHOLD:.2f} is unknown; strict accuracy is diagnostic only",
         "protocol": {
-            "target_fraction_of_real_strict_accuracy": .95, "evaluation_every_steps": arguments.eval_every,
+            "primary_target": "raw_argmax_accuracy", "target_fraction_of_real_raw_argmax_accuracy": .95,
+            "secondary_diagnostics": ["strict_accuracy", "unknown_rate", "known_only_accuracy"],
+            "evaluation_every_steps": arguments.eval_every,
             "generated_images_per_evaluation": arguments.n_eval, "classes": len(CLASS_NAMES),
             "sampling_nfe": arguments.nfe, "diffusion_sampler": "ddpm",
             "flow_sampler": "euler_sde", "flow_churn": .760,
@@ -181,7 +195,7 @@ def main(arguments: argparse.Namespace) -> None:
     from gm.unet import n_params
     from gm.utils import EMA, save_ckpt
 
-    print(f"[{name}] {backbone.upper()} {n_params(net) / 1e6:.2f}M params | target={target:.4%} | cap={cap_seconds / 60:.2f} min", flush=True)
+    print(f"[{name}] {backbone.upper()} {n_params(net) / 1e6:.2f}M params | raw target={raw_target:.4%} | cap={cap_seconds / 60:.2f} min", flush=True)
     evaluation_net = copy.deepcopy(net).eval()
     optimizer = torch.optim.AdamW(net.parameters(), lr=arguments.lr, betas=(.9, .999), weight_decay=0.0)
     ema = EMA(net, arguments.ema)
@@ -231,7 +245,7 @@ def main(arguments: argparse.Namespace) -> None:
             np.random.set_state(numpy_rng)
             random.setstate(python_rng)
         evaluation_seconds += time.perf_counter() - evaluation_started
-        if scored["strict_accuracy"] >= target:
+        if scored["raw_argmax_accuracy"] >= raw_target:
             status = "reached"
         elif elapsed >= cap_seconds:
             status = "time_limit"
@@ -241,7 +255,8 @@ def main(arguments: argparse.Namespace) -> None:
             "run": name, "dataset": DATASET, "method": arguments.method, "space": arguments.space,
             "seed": arguments.seed, "step": step, "train_seconds": elapsed,
             "evaluation_seconds_cumulative": evaluation_seconds, "storage_seconds_cumulative": storage_seconds,
-            "prep_seconds": configuration["prep_seconds"], "target_strict_accuracy": target,
+            "prep_seconds": configuration["prep_seconds"],
+            "target_raw_argmax_accuracy": raw_target, "target_strict_accuracy": strict_target,
             "strict_accuracy": scored["strict_accuracy"], "raw_argmax_accuracy": scored["raw_argmax_accuracy"],
             "unknown_rate": scored["unknown_rate"], "known_only_accuracy": scored["known_only_accuracy"],
             "classified_images": scored["classified_images"], "unknown_images": scored["unknown_images"],
@@ -261,9 +276,9 @@ def main(arguments: argparse.Namespace) -> None:
         temporary.replace(checkpoint)
         storage_seconds += time.perf_counter() - storage_started
         row["storage_seconds_cumulative"] = storage_seconds
-        print(f"[{name}] step={step} train={elapsed / 60:.2f}m strict={scored['strict_accuracy']:.3%} "
-              f"raw={scored['raw_argmax_accuracy']:.3%} unknown={scored['unknown_rate']:.3%} "
-              f"target={target:.3%} {status}", flush=True)
+        print(f"[{name}] step={step} train={elapsed / 60:.2f}m raw={scored['raw_argmax_accuracy']:.3%} "
+              f"raw_target={raw_target:.3%} strict={scored['strict_accuracy']:.3%} "
+              f"unknown={scored['unknown_rate']:.3%} {status}", flush=True)
         if status != "running":
             final = {**configuration, **row}
             atomic_json(RESULTS / f"{name}.done.json", final)

@@ -1,0 +1,23 @@
+   model  target_digit    n  accuracy  wrong_rate  unknown_rate  \
+5   DDPM             5  500      75.2         9.6          15.2   
+8   DDPM             8  500      71.0        11.4          17.6   
+9   DDPM             9  500      73.0         7.4          19.6   
+15    RF             5  500      75.2         5.8          19.0   
+18    RF             8  500      75.8         9.4          14.8   
+19    RF             9  500      75.6         3.6          20.8   
+
+    in_target_cluster_rate  mean_confidence  mean_target_cluster_dist  \
+5                     84.6             0.92                      1.78   
+8                     84.6             0.92                      1.78   
+9                     87.4             0.89                      1.91   
+15                    91.0             0.90                      1.40   
+18                    89.0             0.92                      1.42   
+19                    92.2             0.89                      1.49   
+
+    mean_nearest_cluster_dist  
+5                        1.34  
+8                        1.21  
+9                        1.44  
+15                       1.27  
+18                       1.13  
+19                       1.28  

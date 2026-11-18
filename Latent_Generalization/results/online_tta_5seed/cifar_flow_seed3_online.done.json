@@ -1,0 +1,18 @@
+{
+  "run": "cifar_flow_seed3_online",
+  "dataset": "cifar",
+  "method": "flow",
+  "space": "pixel",
+  "step": 45000,
+  "train_seconds": 7547.510478282347,
+  "eval_seconds": 4979.828873496503,
+  "storage_seconds": 6.018754896707833,
+  "prep_seconds": 0.0,
+  "target": 0.8936649999999999,
+  "accuracy": 0.8979,
+  "unknown": 0.0725,
+  "cap_seconds": 21600.0,
+  "status": "reached",
+  "eval_every_steps": 5000,
+  "n": 10000
+}

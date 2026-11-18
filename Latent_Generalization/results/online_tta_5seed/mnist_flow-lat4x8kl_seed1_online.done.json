@@ -1,0 +1,18 @@
+{
+  "run": "mnist_flow-lat4x8kl_seed1_online",
+  "dataset": "mnist",
+  "method": "flow",
+  "space": "latent",
+  "step": 2000,
+  "train_seconds": 139.25440794602036,
+  "eval_seconds": 117.40737245697528,
+  "storage_seconds": 1.064104437828064,
+  "prep_seconds": 430.4,
+  "target": 0.947055,
+  "accuracy": 0.961,
+  "unknown": 0.1494,
+  "cap_seconds": 188.32120420224965,
+  "status": "reached",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

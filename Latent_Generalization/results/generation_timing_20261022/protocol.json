@@ -1,0 +1,23 @@
+{
+  "training_seed": 0,
+  "batch": 100,
+  "n_per_repeat": 100,
+  "repeats": 3,
+  "warmup_batches": 1,
+  "steps": 100,
+  "guidance": 1,
+  "flow_churn": 0.76,
+  "diffusion_eta": 1,
+  "precision": "float32; TF32 follows cuda_setup",
+  "device": "NVIDIA RTX A6000",
+  "torch_version": "2.10.0+cu128",
+  "cuda": "12.8",
+  "excludes": [
+    "checkpoint load",
+    "representation setup",
+    "classification",
+    "disk save"
+  ],
+  "timing": "synchronized wall time; sample + decode + uint8 CPU return",
+  "shared_gpu": true
+}

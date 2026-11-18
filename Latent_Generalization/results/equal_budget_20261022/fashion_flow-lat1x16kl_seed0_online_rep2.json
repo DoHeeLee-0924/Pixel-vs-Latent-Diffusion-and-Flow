@@ -1,0 +1,7 @@
+{
+  "run": "fashion_flow-lat1x16kl_seed0_online",
+  "repeat": 2,
+  "group": "secondary",
+  "status": "training_target_not_reached",
+  "training_seconds": 355.0465242313221
+}

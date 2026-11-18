@@ -1,0 +1,469 @@
+{
+  "date": "2026-11-16",
+  "reference": {
+    "accuracy": 0.8965153115100317,
+    "n": 947,
+    "mse": null,
+    "confidence_q05": 0.7700788378715515,
+    "target": 0.8516895459345301,
+    "split": "validation",
+    "classifier": "/home/ldh3122/SCLAB_2026FW/Experience/imagenette/artifacts/classifier_256_resnet18_scratch_seed42_augmented/best.pt"
+  },
+  "pixel_hold": {
+    "reason": "User requested holding pixel and exploring latent first",
+    "timestamp": 1794541144.7225618,
+    "checkpoints": {
+      "flow": {
+        "step": 115000,
+        "train_seconds": 71234.50172514468,
+        "checkpoint": "/home/ldh3122/SCLAB_2026FW/Experience/imagenette/artifacts/automatic_v1/pixel_flow_latest.pt",
+        "target_reached": false
+      },
+      "diffusion": {
+        "step": 110000,
+        "train_seconds": 68142.5425432846,
+        "checkpoint": "/home/ldh3122/SCLAB_2026FW/Experience/imagenette/artifacts/automatic_v1/pixel_diffusion_latest.pt",
+        "target_reached": false
+      }
+    },
+    "latent_run": "/home/ldh3122/SCLAB_2026FW/Experience/imagenette/artifacts/latent_first_v1"
+  },
+  "reconstruction": {
+    "accuracy": 0.880675818373812,
+    "n": 947,
+    "mse": 0.004366213955386387,
+    "confidence_q05": 0.7062481045722961,
+    "target": 0.8516895459345301,
+    "below_target": false,
+    "note": "diagnostic only; does not stop latent training"
+  },
+  "ae_preparation": {
+    "status": "completed",
+    "seconds": 2206.935851080343,
+    "test_accessed": false,
+    "best_validation_objective": 0.004366213995953501
+  },
+  "models": [
+    {
+      "name": "pixel_flow",
+      "title": "Pixel Flow",
+      "space": "pixel",
+      "kind": "flow",
+      "record": {
+        "status": "not_reached_continuing",
+        "step": 110000,
+        "train_seconds": 68137.80915550329,
+        "target": 0.8516895459345301,
+        "scan": {
+          "accuracy": 0.841,
+          "unknown": 0.109,
+          "n": 1000,
+          "per_class_accuracy": [
+            0.9200000166893005,
+            0.9700000286102295,
+            0.9200000166893005,
+            0.49000000953674316,
+            0.800000011920929,
+            0.8899999856948853,
+            0.8600000143051147,
+            0.7599999904632568,
+            0.8899999856948853,
+            0.9100000262260437
+          ],
+          "evaluation_seconds": 1173.853598587215
+        },
+        "confirm": null,
+        "cap_seconds": null,
+        "cap_source": null,
+        "cap_overshoot_seconds": 0.0,
+        "nfe": 100,
+        "params": 9264835,
+        "timestamp": 1794524735.8043866
+      },
+      "diag": {
+        "step": 110000,
+        "train_seconds": 68137.80915550329,
+        "seeds": [
+          31001,
+          31002,
+          31003,
+          31004,
+          31005
+        ],
+        "accuracies": [
+          0.841,
+          0.841,
+          0.843,
+          0.835,
+          0.835
+        ],
+        "mean_accuracy": 0.8390000000000001,
+        "sd_accuracy": 0.0037416573867739447,
+        "mean_unknown": 0.11699999999999999,
+        "evaluation_seconds": 5865.959895284846
+      },
+      "final": {
+        "step": 115000,
+        "train_seconds": 71234.50172514468,
+        "checkpoint": "/home/ldh3122/SCLAB_2026FW/Experience/imagenette/artifacts/automatic_v1/pixel_flow_latest.pt",
+        "target_reached": false
+      }
+    },
+    {
+      "name": "pixel_diffusion",
+      "title": "Pixel Diffusion",
+      "space": "pixel",
+      "kind": "diffusion",
+      "record": {
+        "status": "not_reached_continuing",
+        "step": 110000,
+        "train_seconds": 68142.5425432846,
+        "target": 0.8516895459345301,
+        "scan": {
+          "accuracy": 0.821,
+          "unknown": 0.145,
+          "n": 1000,
+          "per_class_accuracy": [
+            0.9100000262260437,
+            0.9300000071525574,
+            0.8700000047683716,
+            0.49000000953674316,
+            0.7400000095367432,
+            0.8999999761581421,
+            0.8600000143051147,
+            0.6899999976158142,
+            0.8899999856948853,
+            0.9300000071525574
+          ],
+          "evaluation_seconds": 1175.066843783483
+        },
+        "confirm": null,
+        "cap_seconds": null,
+        "cap_source": null,
+        "cap_overshoot_seconds": 0.0,
+        "nfe": 100,
+        "params": 9264835,
+        "timestamp": 1794534888.1070426
+      },
+      "diag": {
+        "step": 110000,
+        "train_seconds": 68142.5425432846,
+        "seeds": [
+          31001,
+          31002,
+          31003,
+          31004,
+          31005
+        ],
+        "accuracies": [
+          0.829,
+          0.824,
+          0.841,
+          0.825,
+          0.824
+        ],
+        "mean_accuracy": 0.8286,
+        "sd_accuracy": 0.007231873892705824,
+        "mean_unknown": 0.1312,
+        "evaluation_seconds": 5868.404436644167
+      },
+      "final": {
+        "step": 110000,
+        "train_seconds": 68142.5425432846,
+        "checkpoint": "/home/ldh3122/SCLAB_2026FW/Experience/imagenette/artifacts/automatic_v1/pixel_diffusion_latest.pt",
+        "target_reached": false
+      }
+    },
+    {
+      "name": "latent_flow",
+      "title": "Latent Flow",
+      "space": "latent",
+      "kind": "flow",
+      "record": {
+        "status": "reached",
+        "step": 270000,
+        "train_seconds": 17122.705575263128,
+        "target": 0.8516895459345301,
+        "scan": {
+          "accuracy": 0.856,
+          "unknown": 0.106,
+          "n": 1000,
+          "per_class_accuracy": [
+            0.9700000286102295,
+            0.9300000071525574,
+            0.9100000262260437,
+            0.6299999952316284,
+            0.7699999809265137,
+            0.8799999952316284,
+            0.949999988079071,
+            0.75,
+            0.8700000047683716,
+            0.8999999761581421
+          ],
+          "evaluation_seconds": 97.7469287905842
+        },
+        "confirm": {
+          "accuracy": 0.8529,
+          "unknown": 0.0998,
+          "n": 10000,
+          "per_class_accuracy": [
+            0.9660000205039978,
+            0.9330000281333923,
+            0.925000011920929,
+            0.6510000228881836,
+            0.7649999856948853,
+            0.8080000281333923,
+            0.9210000038146973,
+            0.8019999861717224,
+            0.8709999918937683,
+            0.8870000243186951
+          ],
+          "evaluation_seconds": 976.3336532153189
+        },
+        "cap_seconds": 71234.50172514468,
+        "cap_source": "paused_pixel_flow_elapsed_NOT_time_to_target",
+        "cap_overshoot_seconds": 0.0,
+        "nfe": 100,
+        "params": 9929028,
+        "timestamp": 1794644869.2204127
+      },
+      "diag": {
+        "step": 270000,
+        "train_seconds": 17122.705575263128,
+        "seeds": [
+          31001,
+          31002,
+          31003,
+          31004,
+          31005
+        ],
+        "accuracies": [
+          0.847,
+          0.849,
+          0.857,
+          0.858,
+          0.849
+        ],
+        "mean_accuracy": 0.852,
+        "sd_accuracy": 0.00509901951359279,
+        "mean_unknown": 0.0986,
+        "evaluation_seconds": 489.32657810486853
+      },
+      "final": {
+        "status": "reached",
+        "step": 270000,
+        "train_seconds": 17122.705575263128,
+        "target": 0.8516895459345301,
+        "scan": {
+          "accuracy": 0.856,
+          "unknown": 0.106,
+          "n": 1000,
+          "per_class_accuracy": [
+            0.9700000286102295,
+            0.9300000071525574,
+            0.9100000262260437,
+            0.6299999952316284,
+            0.7699999809265137,
+            0.8799999952316284,
+            0.949999988079071,
+            0.75,
+            0.8700000047683716,
+            0.8999999761581421
+          ],
+          "evaluation_seconds": 97.7469287905842
+        },
+        "confirm": {
+          "accuracy": 0.8529,
+          "unknown": 0.0998,
+          "n": 10000,
+          "per_class_accuracy": [
+            0.9660000205039978,
+            0.9330000281333923,
+            0.925000011920929,
+            0.6510000228881836,
+            0.7649999856948853,
+            0.8080000281333923,
+            0.9210000038146973,
+            0.8019999861717224,
+            0.8709999918937683,
+            0.8870000243186951
+          ],
+          "evaluation_seconds": 976.3336532153189
+        },
+        "cap_seconds": 71234.50172514468,
+        "cap_source": "paused_pixel_flow_elapsed_NOT_time_to_target",
+        "cap_overshoot_seconds": 0.0,
+        "nfe": 100,
+        "params": 9929028,
+        "timestamp": 1794644869.2204127
+      }
+    },
+    {
+      "name": "latent_diffusion",
+      "title": "Latent Diffusion",
+      "space": "latent",
+      "kind": "diffusion",
+      "record": {
+        "status": "reached",
+        "step": 610000,
+        "train_seconds": 38217.28809874505,
+        "target": 0.8516895459345301,
+        "scan": {
+          "accuracy": 0.856,
+          "unknown": 0.093,
+          "n": 1000,
+          "per_class_accuracy": [
+            0.949999988079071,
+            0.9200000166893005,
+            0.9399999976158142,
+            0.6499999761581421,
+            0.8100000023841858,
+            0.800000011920929,
+            0.9200000166893005,
+            0.75,
+            0.8899999856948853,
+            0.9300000071525574
+          ],
+          "evaluation_seconds": 98.82843213714659
+        },
+        "confirm": {
+          "accuracy": 0.8533,
+          "unknown": 0.094,
+          "n": 10000,
+          "per_class_accuracy": [
+            0.9539999961853027,
+            0.9390000104904175,
+            0.9200000166893005,
+            0.6190000176429749,
+            0.7950000166893005,
+            0.7879999876022339,
+            0.9269999861717224,
+            0.7770000100135803,
+            0.9129999876022339,
+            0.9010000228881836
+          ],
+          "evaluation_seconds": 987.0430238582194
+        },
+        "cap_seconds": 68142.5425432846,
+        "cap_source": "paused_pixel_diffusion_elapsed_NOT_time_to_target",
+        "cap_overshoot_seconds": 0.0,
+        "nfe": 100,
+        "params": 9929028,
+        "timestamp": 1794716519.6307397
+      },
+      "diag": {
+        "step": 610000,
+        "train_seconds": 38217.28809874505,
+        "seeds": [
+          31001,
+          31002,
+          31003,
+          31004,
+          31005
+        ],
+        "accuracies": [
+          0.865,
+          0.849,
+          0.855,
+          0.868,
+          0.858
+        ],
+        "mean_accuracy": 0.859,
+        "sd_accuracy": 0.0076485292703891835,
+        "mean_unknown": 0.09119999999999999,
+        "evaluation_seconds": 494.822507314384
+      },
+      "final": {
+        "status": "reached",
+        "step": 610000,
+        "train_seconds": 38217.28809874505,
+        "target": 0.8516895459345301,
+        "scan": {
+          "accuracy": 0.856,
+          "unknown": 0.093,
+          "n": 1000,
+          "per_class_accuracy": [
+            0.949999988079071,
+            0.9200000166893005,
+            0.9399999976158142,
+            0.6499999761581421,
+            0.8100000023841858,
+            0.800000011920929,
+            0.9200000166893005,
+            0.75,
+            0.8899999856948853,
+            0.9300000071525574
+          ],
+          "evaluation_seconds": 98.82843213714659
+        },
+        "confirm": {
+          "accuracy": 0.8533,
+          "unknown": 0.094,
+          "n": 10000,
+          "per_class_accuracy": [
+            0.9539999961853027,
+            0.9390000104904175,
+            0.9200000166893005,
+            0.6190000176429749,
+            0.7950000166893005,
+            0.7879999876022339,
+            0.9269999861717224,
+            0.7770000100135803,
+            0.9129999876022339,
+            0.9010000228881836
+          ],
+          "evaluation_seconds": 987.0430238582194
+        },
+        "cap_seconds": 68142.5425432846,
+        "cap_source": "paused_pixel_diffusion_elapsed_NOT_time_to_target",
+        "cap_overshoot_seconds": 0.0,
+        "nfe": 100,
+        "params": 9929028,
+        "timestamp": 1794716519.6307397
+      }
+    }
+  ],
+  "original_example_paths": [
+    "train/n01440764/n01440764_26569.JPEG",
+    "train/n02102040/n02102040_1028.JPEG",
+    "train/n02979186/ILSVRC2012_val_00034395.JPEG",
+    "train/n03000684/n03000684_12878.JPEG",
+    "train/n03028079/n03028079_9453.JPEG",
+    "train/n03394916/n03394916_58554.JPEG",
+    "train/n03417042/n03417042_6298.JPEG",
+    "train/n03425413/n03425413_32995.JPEG",
+    "train/n03445777/n03445777_4998.JPEG",
+    "train/n03888257/n03888257_15096.JPEG"
+  ],
+  "source_sha256": {
+    "manifests/split.json": "60bc6978df40b24af338d5a1730b0dd870001010ff1ac07e6482b0f2c1a37433",
+    "artifacts/automatic_v1/reference.json": "02f8a55b85ad1240ff4567c41926dcf58dacd5f574650e9e0301f7d929343439",
+    "artifacts/automatic_v1/pixel_hold.json": "306688280200221a84d67614d7f32c9895dd265175901c652fe56d30db6e15be",
+    "artifacts/latent_first_v1/reconstruction.json": "474bddfcf92de9d587cf96e52ed1826271308a3ab9c99409e15b1c73ec0692d7",
+    "artifacts/ae_256_z4x64_w64_seed42/done.json": "8ac27028b33dc9c89c09aa889e7f07e37c8172dbe436f3e55461356c8a928e69",
+    "artifacts/automatic_v1/pixel_flow.json": "e148ca9e3a250191fe3781dea09021fa4a587f65d79a5455b9084ed30be52d47",
+    "artifacts/automatic_v1/plateau/pixel_flow/step_000110000/summary.json": "4a632815756a9cbcd9ef034c493e95479f57313d4a873552d528aef4dae7d158",
+    "artifacts/automatic_v1/pixel_flow_latest.png": "ddc01298888694a730be49b1ffc56ab6c372108ebc76af526a9fe155596f7a38",
+    "artifacts/automatic_v1/pixel_diffusion.json": "4f093ac0e7a61d696cdacf949ce72a6c5c3e2554e713495cf4f0e9c33b14fad3",
+    "artifacts/automatic_v1/plateau/pixel_diffusion/step_000110000/summary.json": "7807b26f4562a07691da028d444c3ddc5835ecbad5a7e98160d0d2b736fec507",
+    "artifacts/automatic_v1/pixel_diffusion_latest.png": "5f39fac598581c23f25fc6b4433eff6fa5651b28751f2e4c22010b417efce09a",
+    "artifacts/latent_first_v1/latent_flow.json": "928ad406d847fae64a962d88cd16a90282d5fc03ec12a26e0b893b33f5546225",
+    "artifacts/latent_first_v1/plateau/latent_flow/step_000270000/summary.json": "e23cb57ade60d223fa9d1a6feb6d72cb29647a202a061b364a143c4c28e20a69",
+    "artifacts/latent_first_v1/latent_flow_latest.png": "c92a70408325a8909dc9e8c7b5033e4bcac436810d01bc3387f633b7d4eaa773",
+    "artifacts/latent_first_v1/latent_diffusion.json": "56387d41618384a213b22d3277faab6bcde1559beeba1684edf72725ad173b6a",
+    "artifacts/latent_first_v1/plateau/latent_diffusion/step_000610000/summary.json": "2af88436dba2c7fdb0de54189be6087b3e40a1cf670de5a4748f056468fc34e1",
+    "artifacts/latent_first_v1/latent_diffusion_latest.png": "34f30600e5db19a263d531f849b990511774901fdc2482c29252de512d32c463",
+    "data/imagenette2-320/train/n01440764/n01440764_26569.JPEG": "58711fd31a9552a7f057e2c8026cf4e2d6406db0ead94e0d38e266f244f77df5",
+    "data/imagenette2-320/train/n02102040/n02102040_1028.JPEG": "41b11aac2b95185f0296304070155f3d540e39927702251089929a2e5c01cef0",
+    "data/imagenette2-320/train/n02979186/ILSVRC2012_val_00034395.JPEG": "0567dc29d8d07972ff734367d33998d153bd3beb1660cf62b304d336f5674c8d",
+    "data/imagenette2-320/train/n03000684/n03000684_12878.JPEG": "7f48ccad6381f9d2fc1c4d723c2b4c628a6aa57c2405a7a0ad8321d4d1b7ff39",
+    "data/imagenette2-320/train/n03028079/n03028079_9453.JPEG": "8d5b1c54c8a9d2acf0867a4cf505437dd883548cfd64e6c187fb2a3c107ffa65",
+    "data/imagenette2-320/train/n03394916/n03394916_58554.JPEG": "340c4957fdf746d5b4bec20624f7da4eef025667d0618953446349f3ce93dc07",
+    "data/imagenette2-320/train/n03417042/n03417042_6298.JPEG": "ff7d75b0e626a868d04a001063f14db07ac8b9ea54bb9e2802d70865168f316f",
+    "data/imagenette2-320/train/n03425413/n03425413_32995.JPEG": "2ffba9cc63b87654494ba14d8b70ac16083e3fb0536ffb1a5fada815d99da084",
+    "data/imagenette2-320/train/n03445777/n03445777_4998.JPEG": "e8a227e91e888b688dc27202f8e3e592a52985f41c34e910fc2bed3683994ddd",
+    "data/imagenette2-320/train/n03888257/n03888257_15096.JPEG": "dc144091351850819bfc086192216af26e7a365cb546cb396fe17d6a8fdc2da2"
+  },
+  "script_sha256": "4d360b2b8bd0c95507ad77164dd877609e1fb0907a91c412188166110430608a",
+  "generation_image_selection": "first 20 of the original saved 40; no quality-based selection"
+}

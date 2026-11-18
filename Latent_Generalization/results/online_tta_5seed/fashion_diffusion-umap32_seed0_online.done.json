@@ -1,0 +1,18 @@
+{
+  "run": "fashion_diffusion-umap32_seed0_online",
+  "dataset": "fashion",
+  "method": "diffusion",
+  "space": "umap",
+  "step": 21594,
+  "train_seconds": 355.01402302552015,
+  "eval_seconds": 91.43395383562893,
+  "storage_seconds": 5.294850029982626,
+  "prep_seconds": 114.7,
+  "target": 0.903735,
+  "accuracy": 0.6319,
+  "unknown": 0.2575,
+  "cap_seconds": 355.0105508705601,
+  "status": "time_limit",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

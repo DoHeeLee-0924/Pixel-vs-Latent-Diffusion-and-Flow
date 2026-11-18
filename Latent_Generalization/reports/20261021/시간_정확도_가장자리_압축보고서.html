@@ -1,0 +1,548 @@
+<html lang="ko"><meta charset="utf-8"><body><section class="p0"><h1>학습시간·정확도·가장자리 효과 요약</h1>
+<p><strong>5개 학습 seed 통합 결과 | 2026-10-21 | 압축 보고서</strong></p>
+<h2>핵심 결론</h2>
+<ul>
+<li><strong>MNIST:</strong> AE와 UMAP은 확산·흐름 모두 5/5회 목표 도달. UMAP의 픽셀 대비 학습시간은 확산 약 38%, 흐름 약 23%였다.</li>
+<li><strong>Fashion-MNIST:</strong> AE 1×16²는 두 방법 각각 4/5회 도달했지만 시간 이득은 작았다. 안정적인 속도 개선으로 보기 어렵다.</li>
+<li><strong>CIFAR-10:</strong> 잠재공간 중 AE 4×16²만 두 방법 모두 5/5회 도달. 픽셀 대비 시간은 확산 약 75%, 흐름 약 80%였다.</li>
+<li><strong>가장자리:</strong> 클래스 경계 방향으로 갈 때 실패가 증가하는 현상은 40조건 중 38조건에서 5개 seed 모두 재현됐다. 단순히 밀도가 낮아지는 방향에서는 31조건이었다.</li>
+</ul>
+<h2>비교 기준</h2>
+<table>
+<thead>
+<tr>
+  <th>항목</th>
+  <th>기준</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>실험 규모</td>
+  <td>시간·정확도: 46조건 × 5 seed = 230회 / 경계: 40잠재조건 × 5 seed = 200모델</td>
+</tr>
+<tr>
+  <td>목표 정확도</td>
+  <td>실제 테스트 이미지 분류 정확도 × 0.95</td>
+</tr>
+<tr>
+  <td>데이터별 목표</td>
+  <td>MNIST 94.7055% / Fashion 90.3735% / CIFAR 89.3665%</td>
+</tr>
+<tr>
+  <td>중단 기준</td>
+  <td>목표에 처음 도달한 평가 시점 또는 시간 상한</td>
+</tr>
+<tr>
+  <td>시간 상한</td>
+  <td>같은 데이터·seed의 픽셀 확산/흐름 중 더 긴 목표 도달 학습시간</td>
+</tr>
+<tr>
+  <td>평가 간격</td>
+  <td>MNIST·Fashion 1,000 step / CIFAR 5,000 step; 평가당 10,000장</td>
+</tr>
+<tr>
+  <td>완료 결과</td>
+  <td>목표 도달 99회 / 시간 상한 내 미도달 131회</td>
+</tr>
+</tbody>
+</table>
+<h2>시간을 읽을 때 주의할 점</h2>
+<p><strong>시간은 학습시간만</strong>이며 분류 평가·저장·표현공간 준비는 제외한다. 따라서 실제 총 실행시간의 단축률과 같지 않다. 주기적으로 평가하므로 정확한 최초 도달 시각이 아니라 <strong>처음 확인된 도달 시각</strong>이다.</p>
+<p>다음 표의 도달시간은 <strong>성공한 seed만의 평균 ± 표본 표준편차</strong>다. 미도달을 빠른 실행으로 해석하지 않도록 도달 횟수를 함께 표시했다. 종료 정확도는 성공·미도달을 포함한 <strong>5개 seed 전체의 종료 시점 평균 ± 표준편차</strong>이며, 동일 시간에 측정한 정확도는 아니다.</p>
+<p><strong>종합 판단:</strong> MNIST의 시간 이득은 여러 잠재공간에서 재현됐고, CIFAR에서는 특정 AE 구조에 한정됐다. 시간 목표 달성과 별개로 클래스 경계의 생성 실패는 남아 있다.</p>
+</section><section class="p1"><h1>전체 조건의 시간·정확도</h1>
+<table>
+<thead>
+<tr>
+  <th>데이터</th>
+  <th>공간</th>
+  <th>방법</th>
+  <th>도달</th>
+  <th>도달 학습시간(분)</th>
+  <th>종료 정확도(%)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>MNIST</td>
+  <td>AE 1×16² KL</td>
+  <td>확산</td>
+  <td>5/5</td>
+  <td>1.51 ± 0.19</td>
+  <td>95.41 ± 0.16</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>AE 2×8²</td>
+  <td>확산</td>
+  <td>5/5</td>
+  <td>1.85 ± 0.21</td>
+  <td>96.65 ± 0.17</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>AE 2×8² KL</td>
+  <td>확산</td>
+  <td>5/5</td>
+  <td>1.85 ± 0.20</td>
+  <td>96.86 ± 0.09</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>AE 4×8² KL</td>
+  <td>확산</td>
+  <td>5/5</td>
+  <td>1.99 ± 0.32</td>
+  <td>96.09 ± 0.29</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>패치PCA 2×8²</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>77.43 ± 0.30</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>UMAP 32</td>
+  <td>확산</td>
+  <td>5/5</td>
+  <td>1.21 ± 0.35</td>
+  <td>94.87 ± 0.09</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>픽셀</td>
+  <td>확산</td>
+  <td>5/5</td>
+  <td>3.15 ± 0.09</td>
+  <td>96.48 ± 0.24</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>AE 1×16² KL</td>
+  <td>흐름</td>
+  <td>5/5</td>
+  <td>1.47 ± 0.08</td>
+  <td>95.72 ± 0.22</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>AE 2×8²</td>
+  <td>흐름</td>
+  <td>5/5</td>
+  <td>1.95 ± 0.28</td>
+  <td>96.77 ± 0.16</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>AE 2×8² KL</td>
+  <td>흐름</td>
+  <td>5/5</td>
+  <td>1.88 ± 0.19</td>
+  <td>96.75 ± 0.19</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>AE 4×8² KL</td>
+  <td>흐름</td>
+  <td>5/5</td>
+  <td>1.90 ± 0.34</td>
+  <td>96.13 ± 0.22</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>패치PCA 2×8²</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>77.24 ± 0.19</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>UMAP 32</td>
+  <td>흐름</td>
+  <td>5/5</td>
+  <td>0.72 ± 0.11</td>
+  <td>94.98 ± 0.21</td>
+</tr>
+<tr>
+  <td>MNIST</td>
+  <td>픽셀</td>
+  <td>흐름</td>
+  <td>5/5</td>
+  <td>3.18 ± 0.11</td>
+  <td>96.66 ± 0.16</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>AE 1×16² KL</td>
+  <td>확산</td>
+  <td>4/5</td>
+  <td>5.64 ± 0.67</td>
+  <td>90.56 ± 0.25</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>AE 2×8²</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>89.50 ± 0.32</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>AE 2×8² KL</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>89.91 ± 0.18</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>AE 4×8² KL</td>
+  <td>확산</td>
+  <td>1/5</td>
+  <td>5.92</td>
+  <td>90.10 ± 0.26</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>패치PCA 2×8²</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>57.49 ± 0.51</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>UMAP 32</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>63.29 ± 0.17</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>픽셀</td>
+  <td>확산</td>
+  <td>5/5</td>
+  <td>5.94 ± 0.07</td>
+  <td>91.39 ± 0.47</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>AE 1×16² KL</td>
+  <td>흐름</td>
+  <td>4/5</td>
+  <td>5.95 ± 0.11</td>
+  <td>90.45 ± 0.19</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>AE 2×8²</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>89.41 ± 0.35</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>AE 2×8² KL</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>89.74 ± 0.23</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>AE 4×8² KL</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>90.07 ± 0.27</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>패치PCA 2×8²</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>57.33 ± 0.31</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>UMAP 32</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>63.78 ± 0.30</td>
+</tr>
+<tr>
+  <td>Fashion</td>
+  <td>픽셀</td>
+  <td>흐름</td>
+  <td>5/5</td>
+  <td>5.94 ± 0.12</td>
+  <td>91.47 ± 0.14</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>전역PCA 1024</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>23.46 ± 0.29</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>AE 12×8² KL</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>78.79 ± 0.43</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>AE 16×8² KL</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>79.87 ± 0.42</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>AE 1×32² KL</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>88.11 ± 0.39</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>AE 3×16² KL</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>88.55 ± 0.41</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>AE 4×16² KL</td>
+  <td>확산</td>
+  <td>5/5</td>
+  <td>89.61 ± 8.16</td>
+  <td>89.70 ± 0.20</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>패치PCA 4×8²</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>36.33 ± 0.34</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>UMAP 32</td>
+  <td>확산</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>15.47 ± 0.20</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>픽셀</td>
+  <td>확산</td>
+  <td>5/5</td>
+  <td>121.03 ± 10.40</td>
+  <td>89.65 ± 0.08</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>전역PCA 1024</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>22.11 ± 0.27</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>AE 12×8² KL</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>78.80 ± 0.31</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>AE 16×8² KL</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>80.22 ± 0.53</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>AE 1×32² KL</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>87.51 ± 0.42</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>AE 3×16² KL</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>88.15 ± 0.27</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>AE 4×16² KL</td>
+  <td>흐름</td>
+  <td>5/5</td>
+  <td>95.75 ± 5.64</td>
+  <td>89.47 ± 0.08</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>패치PCA 4×8²</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>35.67 ± 0.33</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>UMAP 32</td>
+  <td>흐름</td>
+  <td>0/5</td>
+  <td>—</td>
+  <td>15.32 ± 0.14</td>
+</tr>
+<tr>
+  <td>CIFAR</td>
+  <td>픽셀</td>
+  <td>흐름</td>
+  <td>5/5</td>
+  <td>120.40 ± 7.80</td>
+  <td>89.67 ± 0.14</td>
+</tr>
+</tbody>
+</table>
+<p><strong>± = seed 간 표본 표준편차.</strong> 도달시간은 성공 seed만, 정확도는 5개 seed 전체. —는 0/5 미도달. AE 표기는 채널×공간크기²이며 KL은 KL 정규화를 뜻한다.</p>
+</section><section class="p2"><h1>중심부·외곽·클래스 경계의 생성 실패</h1>
+<h2>무엇을 가장자리로 봤는가</h2>
+<p>2차원 투영 대신 <strong>원래 latent 좌표</strong>에서 측정했다. 같은 클래스 실제 표본의 5-NN 평균 거리로 밀도를, 다른 클래스까지의 상대 거리로 경계를 정의했다. 클래스별 순위 하위 20%(Q1)와 상위 20%(Q5)를 비교했다.</p>
+<ul>
+<li><strong>밀도:</strong> Q1 = 밀집부, Q5 = 희박한 외곽. 기하학적 중심에서의 반경을 직접 측정한 것은 아니다.</li>
+<li><strong>경계:</strong> Q1 = 같은 클래스 내부, Q5 = 다른 클래스에 상대적으로 가까운 쪽. 점수 = d_same / (d_same + d_other).</li>
+<li><strong>실패율 = unknown + 오분류.</strong> unknown은 실제 테스트 신뢰도의 하위 5% 임계 미만, 오분류는 임계 이상이면서 목표 클래스와 불일치다.</li>
+</ul>
+<h2>대표 조건: Q1 → Q5 실패율</h2>
+<table>
+<thead>
+<tr>
+  <th>조건</th>
+  <th>축</th>
+  <th>실패율(%)</th>
+  <th>증가폭(pp)</th>
+  <th>증가 seed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+  <td>MNIST UMAP 32 확산</td>
+  <td>밀도</td>
+  <td>6.2 → 48.3</td>
+  <td>+42.1 ± 1.6</td>
+  <td>5/5</td>
+</tr>
+<tr>
+  <td>MNIST UMAP 32 확산</td>
+  <td>경계</td>
+  <td>6.7 → 47.4</td>
+  <td>+40.7 ± 2.4</td>
+  <td>5/5</td>
+</tr>
+<tr>
+  <td>MNIST UMAP 32 흐름</td>
+  <td>밀도</td>
+  <td>8.0 → 45.3</td>
+  <td>+37.3 ± 2.1</td>
+  <td>5/5</td>
+</tr>
+<tr>
+  <td>MNIST UMAP 32 흐름</td>
+  <td>경계</td>
+  <td>8.7 → 47.1</td>
+  <td>+38.4 ± 3.2</td>
+  <td>5/5</td>
+</tr>
+<tr>
+  <td>Fashion AE 2×8² KL 확산</td>
+  <td>밀도</td>
+  <td>8.8 → 26.6</td>
+  <td>+17.8 ± 2.6</td>
+  <td>5/5</td>
+</tr>
+<tr>
+  <td>Fashion AE 2×8² KL 확산</td>
+  <td>경계</td>
+  <td>3.8 → 32.2</td>
+  <td>+28.4 ± 1.5</td>
+  <td>5/5</td>
+</tr>
+<tr>
+  <td>Fashion AE 2×8² KL 흐름</td>
+  <td>밀도</td>
+  <td>8.3 → 27.8</td>
+  <td>+19.5 ± 2.0</td>
+  <td>5/5</td>
+</tr>
+<tr>
+  <td>Fashion AE 2×8² KL 흐름</td>
+  <td>경계</td>
+  <td>3.9 → 30.7</td>
+  <td>+26.8 ± 2.2</td>
+  <td>5/5</td>
+</tr>
+<tr>
+  <td>CIFAR AE 4×16² KL 확산</td>
+  <td>밀도</td>
+  <td>13.8 → 17.7</td>
+  <td>+3.9 ± 3.3</td>
+  <td>5/5</td>
+</tr>
+<tr>
+  <td>CIFAR AE 4×16² KL 확산</td>
+  <td>경계</td>
+  <td>7.9 → 22.0</td>
+  <td>+14.1 ± 2.9</td>
+  <td>5/5</td>
+</tr>
+<tr>
+  <td>CIFAR AE 4×16² KL 흐름</td>
+  <td>밀도</td>
+  <td>11.8 → 13.9</td>
+  <td>+2.1 ± 2.5</td>
+  <td>4/5</td>
+</tr>
+<tr>
+  <td>CIFAR AE 4×16² KL 흐름</td>
+  <td>경계</td>
+  <td>11.3 → 19.6</td>
+  <td>+8.3 ± 2.8</td>
+  <td>5/5</td>
+</tr>
+</tbody>
+</table>
+<h2>해석과 한계</h2>
+<p><strong>MNIST UMAP:</strong> 확산의 경계 내부→경계에서 실패율은 6.7%→47.4%로 증가했다. unknown은 6.7%→37.9%, 오분류는 0.0%→9.5%였다. 사용자가 관찰한 “내부에서는 잘 생성되고 경계에서 unknown·오분류가 늘어난다”는 현상이 5개 seed에서 재현됐다.</p>
+<p><strong>CIFAR AE 4×16²:</strong> 희박한 외곽의 효과보다 클래스 경계 효과가 더 컸다. 따라서 “중심에서 멀다”와 “다른 클래스에 가깝다”는 구분해서 해석해야 한다. 전역 PCA 두 방법은 경계 증가가 각각 2/5 seed에 그쳤고, 전반적으로 실패율이 높았다.</p>
+<p><strong>범위:</strong> 경계 평가는 모델당 1,000장(총 200,000장), 실제 기준은 클래스당 100장이다. 표현공간·기준 표본·생성 난수는 고정하고 학습 seed만 바꿨다. 결과는 Q1/Q5 차이이며 모든 중간 구간에서 단조 증가하거나 경계가 실패의 원인임을 입증하지 않는다. TTA 정확도는 unknown 중 정답을 맞힌 표본도 포함하므로 여기의 정상 생성률과 다르다.</p>
+<p><strong>자료:</strong> 2026-10-20 종합 보고서의 <code>tta_all_runs.csv</code>, <code>boundary_5seed_summary.csv</code>를 재집계했다. 자세한 seed별 표·생성물은 기존 종합 보고서에 수록했다.</p>
+</section></body></html>

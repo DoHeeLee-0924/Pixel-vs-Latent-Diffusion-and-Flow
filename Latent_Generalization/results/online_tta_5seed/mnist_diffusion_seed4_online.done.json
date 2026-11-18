@@ -1,0 +1,18 @@
+{
+  "run": "mnist_diffusion_seed4_online",
+  "dataset": "mnist",
+  "method": "diffusion",
+  "space": "pixel",
+  "step": 1000,
+  "train_seconds": 187.0774147985503,
+  "eval_seconds": 556.7295509763062,
+  "storage_seconds": 0.10718794167041779,
+  "prep_seconds": 0.0,
+  "target": 0.947055,
+  "accuracy": 0.9671,
+  "unknown": 0.1414,
+  "cap_seconds": 21600.0,
+  "status": "reached",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

@@ -1,0 +1,14 @@
+{
+  "run": "cifar_flow-lat12x8kl_seed1_online",
+  "dataset": "cifar",
+  "method": "flow",
+  "shape": [
+    12,
+    8,
+    8
+  ],
+  "dim": 768,
+  "checkpoint": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/online_tta_5seed/cifar_flow-lat12x8kl_seed1_online_latest.pt",
+  "step": 155011,
+  "tta_status": "time_limit"
+}

@@ -1,0 +1,7 @@
+done mnist_diffusion-umap32
+done mnist_flow-umap32
+done fashion_diffusion-lat2x8kl
+done fashion_flow-lat2x8kl
+done cifar_diffusion-lat4x16kl
+done cifar_flow-lat4x16kl
+pages 10

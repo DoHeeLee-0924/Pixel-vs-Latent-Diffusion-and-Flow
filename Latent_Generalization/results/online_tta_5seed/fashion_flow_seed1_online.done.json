@@ -1,0 +1,18 @@
+{
+  "run": "fashion_flow_seed1_online",
+  "dataset": "fashion",
+  "method": "flow",
+  "space": "pixel",
+  "step": 2000,
+  "train_seconds": 353.56089713424444,
+  "eval_seconds": 1109.5165598392487,
+  "storage_seconds": 0.8275181809440255,
+  "prep_seconds": 0.0,
+  "target": 0.903735,
+  "accuracy": 0.9143,
+  "unknown": 0.1005,
+  "cap_seconds": 21600.0,
+  "status": "reached",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

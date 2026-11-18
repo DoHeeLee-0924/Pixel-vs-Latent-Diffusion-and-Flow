@@ -1,0 +1,18 @@
+{
+  "run": "cifar_flow-lat3x16kl_seed4_online",
+  "dataset": "cifar",
+  "method": "flow",
+  "space": "latent",
+  "step": 111974,
+  "train_seconds": 7546.47896341607,
+  "eval_seconds": 4568.406646059826,
+  "storage_seconds": 15.462026974186301,
+  "prep_seconds": 348.8,
+  "target": 0.8936649999999999,
+  "accuracy": 0.883,
+  "unknown": 0.0812,
+  "cap_seconds": 7546.446645779535,
+  "status": "time_limit",
+  "eval_every_steps": 5000,
+  "n": 10000
+}

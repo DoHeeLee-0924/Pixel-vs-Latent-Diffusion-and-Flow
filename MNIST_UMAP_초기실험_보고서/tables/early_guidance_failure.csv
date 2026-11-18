@@ -1,0 +1,8 @@
+﻿모델,λ,정확도 (%),unknown (%),굴곡도
+DDPM_CenterGuided,0.2,24.5,46.5,1.142
+DDPM_CenterGuided,1,14.5,47.0,1.211
+DDPM_CenterGuided,2,11.5,49.0,1.379
+DDPM_CenterGuided,4,9.0,47.5,1.305
+DDPM_CenterGuided,6,8.0,49.0,1.338
+DDPM_NoCenter,0,41.0,16.0,2.573
+RF_NoCenter,0,62.0,27.0,1.046

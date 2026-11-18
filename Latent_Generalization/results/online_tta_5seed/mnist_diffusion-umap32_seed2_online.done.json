@@ -1,0 +1,18 @@
+{
+  "run": "mnist_diffusion-umap32_seed2_online",
+  "dataset": "mnist",
+  "method": "diffusion",
+  "space": "umap",
+  "step": 5000,
+  "train_seconds": 65.83478038571775,
+  "eval_seconds": 23.165880221873522,
+  "storage_seconds": 3.348402594216168,
+  "prep_seconds": 97.7,
+  "target": 0.947055,
+  "accuracy": 0.949,
+  "unknown": 0.1564,
+  "cap_seconds": 202.08716459199786,
+  "status": "reached",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

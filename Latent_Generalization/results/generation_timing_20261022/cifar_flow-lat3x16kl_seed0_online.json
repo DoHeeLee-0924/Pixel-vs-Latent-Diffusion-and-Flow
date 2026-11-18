@@ -1,0 +1,79 @@
+{
+  "run": "cifar_flow-lat3x16kl_seed0_online",
+  "dataset": "cifar",
+  "method": "flow",
+  "space": "latent",
+  "step": 99657,
+  "warmup_seconds": 3.039291212335229,
+  "measurements": [
+    {
+      "sample_seconds": 2.2709788121283054,
+      "decode_seconds": 0.005196507088840008,
+      "return_seconds": 0.00011443346738815308,
+      "total_seconds": 2.2762897526845336,
+      "output_shape": [
+        100,
+        3,
+        32,
+        32
+      ],
+      "stats": {
+        "nfe": 100,
+        "steps": 100,
+        "sampler": "euler_sde",
+        "clip_frac": 1.5885416487435578e-05,
+        "out_of_range": 0.2625781297683716,
+        "x0_absmax": 5.258081436157227
+      },
+      "repeat": 0,
+      "gpu_before": "NVIDIA RTX A6000, GPU-1a4fc568-149b-75f5-ce30-30646e70030c, 70, 98 %, 4740 MiB, 1755 MHz, 296.55 W",
+      "gpu_after": "NVIDIA RTX A6000, GPU-1a4fc568-149b-75f5-ce30-30646e70030c, 72, 99 %, 4740 MiB, 1755 MHz, 297.34 W"
+    },
+    {
+      "sample_seconds": 2.271600744687021,
+      "decode_seconds": 0.005198253318667412,
+      "return_seconds": 0.00011337269097566605,
+      "total_seconds": 2.276912370696664,
+      "output_shape": [
+        100,
+        3,
+        32,
+        32
+      ],
+      "stats": {
+        "nfe": 100,
+        "steps": 100,
+        "sampler": "euler_sde",
+        "clip_frac": 1.1718750283762347e-06,
+        "out_of_range": 0.25502604246139526,
+        "x0_absmax": 4.907984733581543
+      },
+      "repeat": 1,
+      "gpu_before": "NVIDIA RTX A6000, GPU-1a4fc568-149b-75f5-ce30-30646e70030c, 72, 99 %, 4740 MiB, 1755 MHz, 291.38 W",
+      "gpu_after": "NVIDIA RTX A6000, GPU-1a4fc568-149b-75f5-ce30-30646e70030c, 73, 99 %, 4740 MiB, 1755 MHz, 298.25 W"
+    },
+    {
+      "sample_seconds": 2.272287988103926,
+      "decode_seconds": 0.005193494260311127,
+      "return_seconds": 0.00011664070188999176,
+      "total_seconds": 2.2775981230661273,
+      "output_shape": [
+        100,
+        3,
+        32,
+        32
+      ],
+      "stats": {
+        "nfe": 100,
+        "steps": 100,
+        "sampler": "euler_sde",
+        "clip_frac": 2.291666738528875e-05,
+        "out_of_range": 0.2629166841506958,
+        "x0_absmax": 5.661344528198242
+      },
+      "repeat": 2,
+      "gpu_before": "NVIDIA RTX A6000, GPU-1a4fc568-149b-75f5-ce30-30646e70030c, 73, 99 %, 4740 MiB, 1755 MHz, 298.25 W",
+      "gpu_after": "NVIDIA RTX A6000, GPU-1a4fc568-149b-75f5-ce30-30646e70030c, 74, 98 %, 4740 MiB, 1755 MHz, 298.18 W"
+    }
+  ]
+}

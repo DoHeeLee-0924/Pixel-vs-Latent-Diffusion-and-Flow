@@ -1,0 +1,5 @@
+run,dataset,method,space,step,train_seconds,eval_seconds,storage_seconds,prep_seconds,target,accuracy,unknown,cap_seconds,status,eval_every_steps,n
+mnist_diffusion-pca2x8_seed4_online,mnist,diffusion,pca,1000,65.43404539301991,58.55136724282056,0.0,0.4,0.947055,0.7107,0.883,190.86217819992453,running,1000,10000
+mnist_diffusion-pca2x8_seed4_online,mnist,diffusion,pca,2000,108.50518980901688,114.82426300924271,0.11883584037423134,0.4,0.947055,0.7596,0.8679,190.86217819992453,running,1000,10000
+mnist_diffusion-pca2x8_seed4_online,mnist,diffusion,pca,3000,151.04515753034502,171.09280884545296,0.8883182667195797,0.4,0.947055,0.7659,0.8669,190.86217819992453,running,1000,10000
+mnist_diffusion-pca2x8_seed4_online,mnist,diffusion,pca,3936,190.86849184148014,227.40112484805286,1.641770233400166,0.4,0.947055,0.7734,0.8635,190.86217819992453,time_limit,1000,10000

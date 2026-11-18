@@ -1,0 +1,4 @@
+﻿model,n,accuracy,wrong,unknown,in_cluster,path_len,tortuosity
+DDPM_CenterGuided,250,84.8,3.5,11.7,95.71,9.22,1.18
+DDPM_NoCenter,50,67.58,17.53,14.89,70.68,14.68,2.73
+RF_NoCenter,50,82.25,5.64,12.11,89.28,8.58,1.05

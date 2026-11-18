@@ -1,0 +1,14 @@
+{
+  "run": "mnist_diffusion-umap32_seed2_online",
+  "dataset": "mnist",
+  "method": "diffusion",
+  "shape": [
+    32,
+    1,
+    1
+  ],
+  "dim": 32,
+  "checkpoint": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/online_tta_5seed/mnist_diffusion-umap32_seed2_online_latest.pt",
+  "step": 5000,
+  "tta_status": "reached"
+}

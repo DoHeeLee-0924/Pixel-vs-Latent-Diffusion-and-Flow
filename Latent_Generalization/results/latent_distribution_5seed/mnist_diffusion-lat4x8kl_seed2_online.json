@@ -1,0 +1,14 @@
+{
+  "run": "mnist_diffusion-lat4x8kl_seed2_online",
+  "dataset": "mnist",
+  "method": "diffusion",
+  "shape": [
+    4,
+    8,
+    8
+  ],
+  "dim": 256,
+  "checkpoint": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/online_tta_5seed/mnist_diffusion-lat4x8kl_seed2_online_latest.pt",
+  "step": 2000,
+  "tta_status": "reached"
+}

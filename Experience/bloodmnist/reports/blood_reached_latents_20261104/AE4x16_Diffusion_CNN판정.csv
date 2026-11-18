@@ -1,0 +1,41 @@
+condition_class,sample_column,predicted_class,confidence,decision
+Basophil,1,Basophil,0.962275,정상 분류
+Basophil,2,Basophil,0.976786,정상 분류
+Basophil,3,Basophil,0.601497,unknown
+Basophil,4,Basophil,0.957946,정상 분류
+Basophil,5,Basophil,0.753065,unknown
+Eosinophil,1,Eosinophil,0.954902,정상 분류
+Eosinophil,2,Eosinophil,0.959745,정상 분류
+Eosinophil,3,Eosinophil,0.962213,정상 분류
+Eosinophil,4,Eosinophil,0.957722,정상 분류
+Eosinophil,5,Eosinophil,0.960559,정상 분류
+Erythroblast,1,Erythroblast,0.983240,정상 분류
+Erythroblast,2,Erythroblast,0.888773,정상 분류
+Erythroblast,3,Erythroblast,0.958901,정상 분류
+Erythroblast,4,Erythroblast,0.959350,정상 분류
+Erythroblast,5,Erythroblast,0.975443,정상 분류
+Immature granulocyte,1,Immature granulocyte,0.949326,정상 분류
+Immature granulocyte,2,Immature granulocyte,0.573032,unknown
+Immature granulocyte,3,Immature granulocyte,0.922384,정상 분류
+Immature granulocyte,4,Immature granulocyte,0.947799,정상 분류
+Immature granulocyte,5,Immature granulocyte,0.954550,정상 분류
+Lymphocyte,1,Lymphocyte,0.963394,정상 분류
+Lymphocyte,2,Lymphocyte,0.962562,정상 분류
+Lymphocyte,3,Lymphocyte,0.952025,정상 분류
+Lymphocyte,4,Lymphocyte,0.958541,정상 분류
+Lymphocyte,5,Lymphocyte,0.948061,정상 분류
+Monocyte,1,Monocyte,0.497393,unknown
+Monocyte,2,Monocyte,0.975175,정상 분류
+Monocyte,3,Monocyte,0.950984,정상 분류
+Monocyte,4,Monocyte,0.938327,정상 분류
+Monocyte,5,Monocyte,0.953912,정상 분류
+Neutrophil,1,Neutrophil,0.962255,정상 분류
+Neutrophil,2,Neutrophil,0.950397,정상 분류
+Neutrophil,3,Neutrophil,0.895310,정상 분류
+Neutrophil,4,Neutrophil,0.958023,정상 분류
+Neutrophil,5,Neutrophil,0.970447,정상 분류
+Platelet,1,Platelet,0.956644,정상 분류
+Platelet,2,Platelet,0.950489,정상 분류
+Platelet,3,Platelet,0.945742,정상 분류
+Platelet,4,Platelet,0.956239,정상 분류
+Platelet,5,Platelet,0.953689,정상 분류

@@ -1,0 +1,18 @@
+{
+  "run": "cifar_diffusion-umap32_seed1_online",
+  "dataset": "cifar",
+  "method": "diffusion",
+  "space": "umap",
+  "step": 547265,
+  "train_seconds": 7147.43632854335,
+  "eval_seconds": 504.53663408756256,
+  "storage_seconds": 83.48951016552746,
+  "prep_seconds": 184.8,
+  "target": 0.8936649999999999,
+  "accuracy": 0.1566,
+  "unknown": 0.5872,
+  "cap_seconds": 7147.433485999703,
+  "status": "time_limit",
+  "eval_every_steps": 5000,
+  "n": 10000
+}

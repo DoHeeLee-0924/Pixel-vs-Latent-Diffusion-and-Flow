@@ -1,0 +1,14 @@
+{
+  "run": "cifar_diffusion-gpca1024_seed4_online",
+  "dataset": "cifar",
+  "method": "diffusion",
+  "shape": [
+    1024,
+    1,
+    1
+  ],
+  "dim": 1024,
+  "checkpoint": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/online_tta_5seed/cifar_diffusion-gpca1024_seed4_online_latest.pt",
+  "step": 411550,
+  "tta_status": "time_limit"
+}

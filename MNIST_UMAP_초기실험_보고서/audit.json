@@ -1,0 +1,21 @@
+{
+  "date": "2026-10-30",
+  "new_training": false,
+  "center_rows": 400,
+  "guidance_rows": 350,
+  "unique_keys": true,
+  "five_seeds_per_condition": true,
+  "guidance_components_sum_100": true,
+  "guidance_summary_matches_raw": true,
+  "paired_t_matches_raw": true,
+  "merged_matches_worker_union": true,
+  "inputs": {
+    "MNIST_UMAP_초기실험_모음/04_결과표/generalization_repeated_results.csv": "b5fae25769305250c064e4432fea6a7fd83239f4c6fd91dc60f6f4e85c97d9cb",
+    "MNIST_UMAP_초기실험_모음/04_결과표/paired_tests_fixed_lambda_vs_rf.csv": "39172fb75fa61d1fb6a0e75619c50c6718bdbf91718fa9674a1553a845379ca2",
+    "MNIST_UMAP_초기실험_모음/04_결과표/generalized_center_guidance_results.csv": "3f88c21df4f6631940f116f722ff0f9c6a00889a50c4f06e132f1092a46c98a0",
+    "MNIST_UMAP_초기실험_모음/04_결과표/Center_DDPM_Generalized_100k_v2_merged_results.csv": "a5703d56efd4d5b8b4b575eb599f001d972f4b99793114522f8fd41d0dcd5c9a",
+    "MNIST_UMAP_초기실험_모음/01_UMAP_DDPM_RF/2026.06.10.ipynb": "4ce2ea36feff50bc9a49276ca9dececb64c9fe12281ca067caeae1e4ec7b2efe",
+    "MNIST_UMAP_초기실험_모음/02_Center_Loss/2026.07.16_final report.ipynb": "b57ecc68014befb7d765e0b0bc2d6e5f9951820ce6cf01747fb8f297bcfebf63",
+    "MNIST_UMAP_초기실험_모음/06_당시실행코드_참고/run_long_center_ddpm_generalized_v2.py": "09512a63e470f37c20150903b156cb1d03499dbf74fa19b329d0c8354a706042"
+  }
+}

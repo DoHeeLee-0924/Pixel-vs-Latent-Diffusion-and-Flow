@@ -1,0 +1,18 @@
+{
+  "run": "fashion_flow-lat2x8_seed0_online",
+  "dataset": "fashion",
+  "method": "flow",
+  "space": "latent",
+  "step": 7605,
+  "train_seconds": 355.05660382378846,
+  "eval_seconds": 456.52629890758544,
+  "storage_seconds": 1.4761884342879057,
+  "prep_seconds": 437.8,
+  "target": 0.903735,
+  "accuracy": 0.894,
+  "unknown": 0.1112,
+  "cap_seconds": 355.0105508705601,
+  "status": "time_limit",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

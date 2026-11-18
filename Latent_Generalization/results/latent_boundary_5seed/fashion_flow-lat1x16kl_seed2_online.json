@@ -1,0 +1,67 @@
+{
+  "run": "fashion_flow-lat1x16kl_seed2_online",
+  "dataset": "fashion",
+  "method": "flow",
+  "dim": 256,
+  "n": 1000,
+  "threshold": 0.6196833848953247,
+  "tta_status": "reached",
+  "normal": 0.855,
+  "unknown": 0.099,
+  "wrong": 0.046,
+  "other_closer_fraction": 0.269,
+  "metrics": {
+    "density": {
+      "failure": {
+        "low": 0.06,
+        "high": 0.275,
+        "delta": 0.21500000000000002,
+        "ci_low": 0.15500000000000005,
+        "ci_high": 0.275,
+        "positive_classes": 9
+      },
+      "unknown": {
+        "low": 0.045,
+        "high": 0.19,
+        "delta": 0.14500000000000002,
+        "ci_low": 0.09,
+        "ci_high": 0.20499999999999996,
+        "positive_classes": 9
+      },
+      "wrong": {
+        "low": 0.015,
+        "high": 0.085,
+        "delta": 0.07,
+        "ci_low": 0.030000000000000002,
+        "ci_high": 0.11,
+        "positive_classes": 5
+      }
+    },
+    "boundary": {
+      "failure": {
+        "low": 0.035,
+        "high": 0.315,
+        "delta": 0.28,
+        "ci_low": 0.22,
+        "ci_high": 0.345,
+        "positive_classes": 10
+      },
+      "unknown": {
+        "low": 0.02,
+        "high": 0.2,
+        "delta": 0.18000000000000002,
+        "ci_low": 0.125,
+        "ci_high": 0.235,
+        "positive_classes": 10
+      },
+      "wrong": {
+        "low": 0.015,
+        "high": 0.115,
+        "delta": 0.1,
+        "ci_low": 0.05999999999999999,
+        "ci_high": 0.14500000000000002,
+        "positive_classes": 7
+      }
+    }
+  }
+}

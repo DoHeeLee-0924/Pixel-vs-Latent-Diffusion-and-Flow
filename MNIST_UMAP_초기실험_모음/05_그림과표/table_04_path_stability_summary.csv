@@ -1,0 +1,3 @@
+﻿Model,Mean path length,Mean tortuosity,Mean final-to-target distance,In-target cluster rate (%),Mean improvement to target
+DDPM,10.59,1.54,1.57,88.4,7.67
+RF,8.64,1.05,1.45,89.0,7.88

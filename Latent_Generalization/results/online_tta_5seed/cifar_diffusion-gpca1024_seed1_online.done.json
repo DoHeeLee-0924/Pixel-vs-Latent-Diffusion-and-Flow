@@ -1,0 +1,18 @@
+{
+  "run": "cifar_diffusion-gpca1024_seed1_online",
+  "dataset": "cifar",
+  "method": "diffusion",
+  "space": "gpca",
+  "step": 517582,
+  "train_seconds": 7147.4448805544525,
+  "eval_seconds": 427.75738563388586,
+  "storage_seconds": 76.44873700104654,
+  "prep_seconds": 2.9,
+  "target": 0.8936649999999999,
+  "accuracy": 0.2379,
+  "unknown": 0.3945,
+  "cap_seconds": 7147.433485999703,
+  "status": "time_limit",
+  "eval_every_steps": 5000,
+  "n": 10000
+}

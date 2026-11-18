@@ -1,0 +1,14 @@
+{
+  "run": "cifar_flow-pca4x8_seed2_online",
+  "dataset": "cifar",
+  "method": "flow",
+  "shape": [
+    4,
+    8,
+    8
+  ],
+  "dim": 256,
+  "checkpoint": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/online_tta_5seed/cifar_flow-pca4x8_seed2_online_latest.pt",
+  "step": 170539,
+  "tta_status": "time_limit"
+}

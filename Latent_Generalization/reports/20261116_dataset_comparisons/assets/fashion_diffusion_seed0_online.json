@@ -1,0 +1,68 @@
+{
+  "run": "fashion_diffusion_seed0_online",
+  "checkpoint": "/home/ldh3122/SCLAB_2026FW/Latent_Generalization/checkpoints/online_tta_20261010/fashion_diffusion_seed0_online_latest.pt",
+  "step": 2000,
+  "cfg": {
+    "name": "fashion_diffusion_seed0_online",
+    "dataset": "fashion",
+    "method": "diffusion",
+    "seed": 0,
+    "steps": 100000000,
+    "batch": 128,
+    "lr": 0.0002,
+    "p_uncond": 0.1,
+    "warmup": 1500,
+    "max_minutes": null,
+    "ckpt_every_min": null,
+    "base": 128,
+    "num_res": 2,
+    "dropout": 0.1,
+    "backbone": "unet",
+    "mlp_width": 1152,
+    "mlp_depth": 6,
+    "params": 39626625,
+    "method_cfg": {
+      "kind": "diffusion",
+      "T": 1000,
+      "schedule": "cosine",
+      "pred": "v",
+      "zero_snr": true,
+      "x0_clip": 1.0,
+      "abar_first": 0.9999586939811707,
+      "abar_last": 0.0,
+      "beta_min": 4.128422369831242e-05,
+      "beta_max": 1.0
+    },
+    "space": "pixel",
+    "space_cfg": {
+      "space": "pixel",
+      "shape": [
+        1,
+        32,
+        32
+      ],
+      "x_clip": 1.0
+    },
+    "kl": 0.0,
+    "prep_seconds": 0.0,
+    "ema_decay": 0.9999,
+    "amp": true,
+    "torch": "2.10.0+cu128",
+    "guide_cfg": null,
+    "gpu": "NVIDIA RTX A6000",
+    "online_protocol": {
+      "target_fraction": 0.95,
+      "eval_every_steps": 1000,
+      "n": 10000,
+      "nfe": 100,
+      "cap_seconds": 21600.0,
+      "cap_kind": "pixel_guard",
+      "timing": "training only, includes first-step startup; evaluation/prep/storage excluded"
+    }
+  },
+  "checkpoint_sha256": "e792735c6d21f7a98c1c96de012a6612b5173d565bb2cae57538f2ec3d4f5fcb",
+  "preview_seed": 0,
+  "preview_n": 20,
+  "preview_batch": 20,
+  "note": "New inference preview; official accuracy is the archived 10000-image evaluation, not these 20 images."
+}

@@ -1,0 +1,18 @@
+{
+  "run": "cifar_diffusion_seed3_online",
+  "dataset": "cifar",
+  "method": "diffusion",
+  "space": "pixel",
+  "step": 45000,
+  "train_seconds": 8195.612377081066,
+  "eval_seconds": 5495.587029952556,
+  "storage_seconds": 5.855193175375462,
+  "prep_seconds": 0.0,
+  "target": 0.8936649999999999,
+  "accuracy": 0.8977,
+  "unknown": 0.0708,
+  "cap_seconds": 21600.0,
+  "status": "reached",
+  "eval_every_steps": 5000,
+  "n": 10000
+}

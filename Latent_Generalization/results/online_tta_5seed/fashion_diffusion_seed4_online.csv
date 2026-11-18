@@ -1,0 +1,3 @@
+run,dataset,method,space,step,train_seconds,eval_seconds,storage_seconds,prep_seconds,target,accuracy,unknown,cap_seconds,status,eval_every_steps,n
+fashion_diffusion_seed4_online,fashion,diffusion,pixel,1000,189.70057689025998,556.113583217375,0.0,0.0,0.903735,0.8793,0.1629,21600.0,running,1000,10000
+fashion_diffusion_seed4_online,fashion,diffusion,pixel,2000,355.992437293753,1107.1505942894146,0.10554232075810432,0.0,0.903735,0.9118,0.1082,21600.0,reached,1000,10000

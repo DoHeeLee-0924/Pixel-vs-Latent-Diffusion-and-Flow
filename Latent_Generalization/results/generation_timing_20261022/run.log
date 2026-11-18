@@ -1,0 +1,94 @@
+[W1022 10:57:34.914289964 Context.cpp:534] Warning: torch.backends.cuda.preferred_blas_library is an experimental feature. If you see any error or unexpected behavior when this flag is set please file an issue on GitHub. (function operator())
+START 1 46 mnist_flow-lat4x8kl_seed0_online
+DONE mnist_flow-lat4x8kl_seed0_online [1.053, 1.059, 0.891]
+START 2 46 mnist_flow-lat2x8kl_seed0_online
+DONE mnist_flow-lat2x8kl_seed0_online [0.726, 0.73, 0.731]
+START 3 46 cifar_flow-lat12x8kl_seed0_online
+DONE cifar_flow-lat12x8kl_seed0_online [0.732, 0.729, 0.728]
+START 4 46 fashion_flow-lat2x8kl_seed0_online
+DONE fashion_flow-lat2x8kl_seed0_online [0.726, 0.73, 0.724]
+START 5 46 mnist_diffusion-lat4x8kl_seed0_online
+DONE mnist_diffusion-lat4x8kl_seed0_online [0.738, 0.739, 0.74]
+START 6 46 mnist_flow_seed0_online
+DONE mnist_flow_seed0_online [5.78, 5.79, 5.8]
+START 7 46 cifar_diffusion-lat12x8kl_seed0_online
+DONE cifar_diffusion-lat12x8kl_seed0_online [0.754, 0.755, 0.757]
+START 8 46 cifar_flow-lat3x16kl_seed0_online
+DONE cifar_flow-lat3x16kl_seed0_online [2.276, 2.277, 2.278]
+START 9 46 fashion_flow_seed0_online
+DONE fashion_flow_seed0_online [5.847, 5.851, 5.858]
+START 10 46 fashion_flow-pca2x8_seed0_online
+DONE fashion_flow-pca2x8_seed0_online [0.738, 0.74, 0.738]
+START 11 46 cifar_diffusion-umap32_seed0_online
+DONE cifar_diffusion-umap32_seed0_online [0.105, 0.103, 0.103]
+START 12 46 cifar_flow_seed0_online
+DONE cifar_flow_seed0_online [5.862, 5.867, 5.876]
+START 13 46 fashion_flow-umap32_seed0_online
+DONE fashion_flow-umap32_seed0_online [0.088, 0.088, 0.088]
+START 14 46 cifar_diffusion-lat16x8kl_seed0_online
+DONE cifar_diffusion-lat16x8kl_seed0_online [0.768, 0.767, 0.768]
+START 15 46 cifar_diffusion-lat4x16kl_seed0_online
+DONE cifar_diffusion-lat4x16kl_seed0_online [2.315, 2.315, 2.316]
+START 16 46 fashion_flow-lat1x16kl_seed0_online
+DONE fashion_flow-lat1x16kl_seed0_online [2.299, 2.3, 2.3]
+START 17 46 mnist_diffusion-pca2x8_seed0_online
+DONE mnist_diffusion-pca2x8_seed0_online [0.759, 0.76, 0.759]
+START 18 46 mnist_diffusion_seed0_online
+DONE mnist_diffusion_seed0_online [5.907, 5.907, 5.912]
+START 19 46 fashion_flow-lat4x8kl_seed0_online
+DONE fashion_flow-lat4x8kl_seed0_online [0.75, 0.75, 0.75]
+START 20 46 fashion_diffusion_seed0_online
+DONE fashion_diffusion_seed0_online [5.922, 5.925, 5.929]
+START 21 46 cifar_flow-umap32_seed0_online
+DONE cifar_flow-umap32_seed0_online [0.089, 0.087, 0.089]
+START 22 46 cifar_diffusion-lat3x16kl_seed0_online
+DONE cifar_diffusion-lat3x16kl_seed0_online [2.328, 2.328, 2.327]
+START 23 46 cifar_diffusion-pca4x8_seed0_online
+DONE cifar_diffusion-pca4x8_seed0_online [0.764, 0.764, 0.765]
+START 24 46 fashion_diffusion-umap32_seed0_online
+DONE fashion_diffusion-umap32_seed0_online [0.104, 0.103, 0.103]
+START 25 46 mnist_diffusion-lat2x8_seed0_online
+DONE mnist_diffusion-lat2x8_seed0_online [0.767, 0.767, 0.766]
+START 26 46 fashion_diffusion-lat2x8_seed0_online
+DONE fashion_diffusion-lat2x8_seed0_online [0.766, 0.766, 0.767]
+START 27 46 fashion_diffusion-lat4x8kl_seed0_online
+DONE fashion_diffusion-lat4x8kl_seed0_online [0.767, 0.766, 0.768]
+START 28 46 fashion_flow-lat2x8_seed0_online
+DONE fashion_flow-lat2x8_seed0_online [0.75, 0.75, 0.749]
+START 29 46 mnist_flow-umap32_seed0_online
+DONE mnist_flow-umap32_seed0_online [0.087, 0.088, 0.088]
+START 30 46 fashion_diffusion-lat2x8kl_seed0_online
+DONE fashion_diffusion-lat2x8kl_seed0_online [0.765, 0.765, 0.766]
+START 31 46 cifar_flow-gpca1024_seed0_online
+DONE cifar_flow-gpca1024_seed0_online [0.092, 0.094, 0.092]
+START 32 46 mnist_diffusion-lat1x16kl_seed0_online
+DONE mnist_diffusion-lat1x16kl_seed0_online [2.316, 2.316, 2.316]
+START 33 46 cifar_flow-lat1x32kl_seed0_online
+DONE cifar_flow-lat1x32kl_seed0_online [5.902, 5.905, 5.918]
+START 34 46 mnist_flow-lat2x8_seed0_online
+DONE mnist_flow-lat2x8_seed0_online [0.753, 0.753, 0.753]
+START 35 46 cifar_diffusion_seed0_online
+DONE cifar_diffusion_seed0_online [5.935, 5.935, 5.938]
+START 36 46 mnist_diffusion-lat2x8kl_seed0_online
+DONE mnist_diffusion-lat2x8kl_seed0_online [0.771, 0.77, 0.769]
+START 37 46 cifar_diffusion-gpca1024_seed0_online
+DONE cifar_diffusion-gpca1024_seed0_online [0.11, 0.11, 0.109]
+START 38 46 mnist_flow-lat1x16kl_seed0_online
+DONE mnist_flow-lat1x16kl_seed0_online [2.311, 2.312, 2.312]
+START 39 46 cifar_flow-lat4x16kl_seed0_online
+DONE cifar_flow-lat4x16kl_seed0_online [2.316, 2.316, 2.315]
+START 40 46 cifar_flow-pca4x8_seed0_online
+DONE cifar_flow-pca4x8_seed0_online [0.747, 0.748, 0.748]
+START 41 46 cifar_diffusion-lat1x32kl_seed0_online
+DONE cifar_diffusion-lat1x32kl_seed0_online [5.939, 5.943, 5.946]
+START 42 46 cifar_flow-lat16x8kl_seed0_online
+DONE cifar_flow-lat16x8kl_seed0_online [0.756, 0.756, 0.756]
+START 43 46 fashion_diffusion-lat1x16kl_seed0_online
+DONE fashion_diffusion-lat1x16kl_seed0_online [2.33, 2.33, 2.33]
+START 44 46 mnist_diffusion-umap32_seed0_online
+DONE mnist_diffusion-umap32_seed0_online [0.103, 0.103, 0.103]
+START 45 46 fashion_diffusion-pca2x8_seed0_online
+DONE fashion_diffusion-pca2x8_seed0_online [0.765, 0.766, 0.764]
+START 46 46 mnist_flow-pca2x8_seed0_online
+DONE mnist_flow-pca2x8_seed0_online [0.747, 0.748, 0.747]
+COMPLETE

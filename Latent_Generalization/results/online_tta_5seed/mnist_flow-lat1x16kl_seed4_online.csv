@@ -1,0 +1,2 @@
+run,dataset,method,space,step,train_seconds,eval_seconds,storage_seconds,prep_seconds,target,accuracy,unknown,cap_seconds,status,eval_every_steps,n
+mnist_flow-lat1x16kl_seed4_online,mnist,flow,latent,1000,84.4878806117922,201.53387650474906,0.0,408.9,0.947055,0.9579,0.1559,190.86217819992453,reached,1000,10000

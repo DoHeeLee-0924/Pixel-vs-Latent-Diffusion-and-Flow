@@ -1,0 +1,18 @@
+{
+  "run": "cifar_diffusion-pca4x8_seed3_online",
+  "dataset": "cifar",
+  "method": "diffusion",
+  "space": "pca",
+  "step": 168477,
+  "train_seconds": 8195.620796788484,
+  "eval_seconds": 1921.0481890151277,
+  "storage_seconds": 25.526792081072927,
+  "prep_seconds": 1.6,
+  "target": 0.8936649999999999,
+  "accuracy": 0.3623,
+  "unknown": 0.3382,
+  "cap_seconds": 8195.612377081066,
+  "status": "time_limit",
+  "eval_every_steps": 5000,
+  "n": 10000
+}

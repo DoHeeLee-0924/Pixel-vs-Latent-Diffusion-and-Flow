@@ -1,0 +1,18 @@
+{
+  "run": "fashion_diffusion-pca2x8_seed2_online",
+  "dataset": "fashion",
+  "method": "diffusion",
+  "space": "pca",
+  "step": 7120,
+  "train_seconds": 369.0775043796748,
+  "eval_seconds": 456.3027807287872,
+  "storage_seconds": 6.2590398052707314,
+  "prep_seconds": 0.7,
+  "target": 0.903735,
+  "accuracy": 0.5763,
+  "unknown": 0.6685,
+  "cap_seconds": 369.0472760461271,
+  "status": "time_limit",
+  "eval_every_steps": 1000,
+  "n": 10000
+}

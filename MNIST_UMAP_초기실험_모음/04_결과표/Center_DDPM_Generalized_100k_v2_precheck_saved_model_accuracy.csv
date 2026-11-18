@@ -1,0 +1,5 @@
+﻿experiment_name,name,model_type,path,max_steps,ddim_steps,rf_nfe,n_eval_per_class,accuracy
+Center_DDPM_Generalized_100k_v2,DDPM existing centerloss,ddpm,/home/ldh3122/SCLAB_2026FW/saved_models/ddpm_umap_centerloss.pt,100000,150,80,100,88.2
+Center_DDPM_Generalized_100k_v2,RF existing centerloss,rf,/home/ldh3122/SCLAB_2026FW/saved_models/rf_umap_centerloss.pt,100000,150,80,100,88.0
+Center_DDPM_Generalized_100k_v2,DDPM strict v2 NoCenter ratio100 seed0,ddpm,/home/ldh3122/SCLAB_2026FW/saved_models/Center_DDPM_Generalized_100k_v2_ddpm_nocenter_ratio100_seed0_steps100000_ddim150.pt,100000,150,80,100,73.4
+Center_DDPM_Generalized_100k_v2,RF strict v2 NoCenter ratio100 seed0,rf,/home/ldh3122/SCLAB_2026FW/saved_models/Center_DDPM_Generalized_100k_v2_rf_nocenter_ratio100_seed0_steps100000_nfe80.pt,100000,150,80,100,89.8

@@ -1,0 +1,46 @@
+{
+  "dataset": "official BloodMNIST 28x28 RGB independent test split",
+  "space": {
+    "space": "latent",
+    "shape": [
+      12,
+      8,
+      8
+    ],
+    "z_ch": 12,
+    "z_hw": 8,
+    "downsamples": 2,
+    "compression": 4.0,
+    "x_clip": 3.839,
+    "latent_scale": 1.0,
+    "ae_seconds": 104.5,
+    "recon_ceiling": null
+  },
+  "evaluation": {
+    "test_images": 3421,
+    "region": "central native 28x28; the 32x32 reflect-padding border is excluded",
+    "classifier": "frozen ResNet-9 seed 42",
+    "unknown_rule": "maximum softmax confidence < 0.80 is unknown and incorrect"
+  },
+  "real_test": {
+    "raw_argmax_accuracy": 0.9789535403251648,
+    "strict_accuracy": 0.9584916830062866,
+    "unknown_rate": 0.030985092744231224,
+    "known_only_accuracy": 0.9891402721405029,
+    "classified_images": 3315,
+    "unknown_images": 106
+  },
+  "ae_encode_decode_once": {
+    "raw_argmax_accuracy": 0.9713534116744995,
+    "strict_accuracy": 0.942706823348999,
+    "unknown_rate": 0.045016076415777206,
+    "known_only_accuracy": 0.9871441721916199,
+    "classified_images": 3267,
+    "unknown_images": 154,
+    "mse_model_range_minus1_to1": 0.0009448751111915979,
+    "mae_model_range_minus1_to1": 0.021321596924067467,
+    "psnr_db": 36.26685581871259,
+    "strict_accuracy_drop_from_real_percentage_points": 1.5784859657287598
+  },
+  "interpretation": "This measures label information retained by real images after one fixed AE round trip. It is a reconstruction diagnostic, not a mathematical upper bound on arbitrary generated images."
+}

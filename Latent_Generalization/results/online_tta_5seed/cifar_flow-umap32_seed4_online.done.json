@@ -1,0 +1,18 @@
+{
+  "run": "cifar_flow-umap32_seed4_online",
+  "dataset": "cifar",
+  "method": "flow",
+  "space": "umap",
+  "step": 472891,
+  "train_seconds": 7546.45914939791,
+  "eval_seconds": 350.6473592426628,
+  "storage_seconds": 71.28050443995744,
+  "prep_seconds": 135.4,
+  "target": 0.8936649999999999,
+  "accuracy": 0.1522,
+  "unknown": 0.5924,
+  "cap_seconds": 7546.446645779535,
+  "status": "time_limit",
+  "eval_every_steps": 5000,
+  "n": 10000
+}

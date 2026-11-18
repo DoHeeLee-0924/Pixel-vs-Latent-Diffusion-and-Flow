@@ -1,0 +1,14 @@
+{
+  "run": "fashion_flow-lat2x8kl_seed1_online",
+  "dataset": "fashion",
+  "method": "flow",
+  "shape": [
+    2,
+    8,
+    8
+  ],
+  "dim": 128,
+  "checkpoint": "/data/ldh3122/SCLAB_2026FW/Generate_Model/checkpoints/online_tta_5seed/fashion_flow-lat2x8kl_seed1_online_latest.pt",
+  "step": 6873,
+  "tta_status": "time_limit"
+}
