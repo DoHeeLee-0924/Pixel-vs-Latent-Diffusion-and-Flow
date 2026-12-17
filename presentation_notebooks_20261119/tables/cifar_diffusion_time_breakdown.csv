@@ -1,0 +1,3 @@
+﻿condition,kind,train,generation
+cifar_diffusion-lat4x16kl,Pixel,121.03222714006282,0.4942241592912211
+cifar_diffusion-lat4x16kl,Latent,89.6112560958229,31.870643795759726

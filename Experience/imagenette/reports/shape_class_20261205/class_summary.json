@@ -1,0 +1,242 @@
+[
+  {
+    "weights": "raw",
+    "class_name": "tench",
+    "20000": {
+      "correct": 7,
+      "n": 30
+    },
+    "50000": {
+      "correct": 4,
+      "n": 30
+    }
+  },
+  {
+    "weights": "raw",
+    "class_name": "English springer",
+    "20000": {
+      "correct": 11,
+      "n": 30
+    },
+    "50000": {
+      "correct": 14,
+      "n": 30
+    }
+  },
+  {
+    "weights": "raw",
+    "class_name": "cassette player",
+    "20000": {
+      "correct": 13,
+      "n": 30
+    },
+    "50000": {
+      "correct": 15,
+      "n": 30
+    }
+  },
+  {
+    "weights": "raw",
+    "class_name": "chain saw",
+    "20000": {
+      "correct": 0,
+      "n": 30
+    },
+    "50000": {
+      "correct": 2,
+      "n": 30
+    }
+  },
+  {
+    "weights": "raw",
+    "class_name": "church",
+    "20000": {
+      "correct": 13,
+      "n": 30
+    },
+    "50000": {
+      "correct": 2,
+      "n": 30
+    }
+  },
+  {
+    "weights": "raw",
+    "class_name": "French horn",
+    "20000": {
+      "correct": 3,
+      "n": 30
+    },
+    "50000": {
+      "correct": 1,
+      "n": 30
+    }
+  },
+  {
+    "weights": "raw",
+    "class_name": "garbage truck",
+    "20000": {
+      "correct": 5,
+      "n": 30
+    },
+    "50000": {
+      "correct": 5,
+      "n": 30
+    }
+  },
+  {
+    "weights": "raw",
+    "class_name": "gas pump",
+    "20000": {
+      "correct": 2,
+      "n": 30
+    },
+    "50000": {
+      "correct": 0,
+      "n": 30
+    }
+  },
+  {
+    "weights": "raw",
+    "class_name": "golf ball",
+    "20000": {
+      "correct": 26,
+      "n": 30
+    },
+    "50000": {
+      "correct": 28,
+      "n": 30
+    }
+  },
+  {
+    "weights": "raw",
+    "class_name": "parachute",
+    "20000": {
+      "correct": 17,
+      "n": 30
+    },
+    "50000": {
+      "correct": 14,
+      "n": 30
+    }
+  },
+  {
+    "weights": "ema",
+    "class_name": "tench",
+    "20000": {
+      "correct": 18,
+      "n": 30
+    },
+    "50000": {
+      "correct": 11,
+      "n": 30
+    }
+  },
+  {
+    "weights": "ema",
+    "class_name": "English springer",
+    "20000": {
+      "correct": 19,
+      "n": 30
+    },
+    "50000": {
+      "correct": 21,
+      "n": 30
+    }
+  },
+  {
+    "weights": "ema",
+    "class_name": "cassette player",
+    "20000": {
+      "correct": 23,
+      "n": 30
+    },
+    "50000": {
+      "correct": 21,
+      "n": 30
+    }
+  },
+  {
+    "weights": "ema",
+    "class_name": "chain saw",
+    "20000": {
+      "correct": 2,
+      "n": 30
+    },
+    "50000": {
+      "correct": 1,
+      "n": 30
+    }
+  },
+  {
+    "weights": "ema",
+    "class_name": "church",
+    "20000": {
+      "correct": 7,
+      "n": 30
+    },
+    "50000": {
+      "correct": 6,
+      "n": 30
+    }
+  },
+  {
+    "weights": "ema",
+    "class_name": "French horn",
+    "20000": {
+      "correct": 8,
+      "n": 30
+    },
+    "50000": {
+      "correct": 1,
+      "n": 30
+    }
+  },
+  {
+    "weights": "ema",
+    "class_name": "garbage truck",
+    "20000": {
+      "correct": 8,
+      "n": 30
+    },
+    "50000": {
+      "correct": 6,
+      "n": 30
+    }
+  },
+  {
+    "weights": "ema",
+    "class_name": "gas pump",
+    "20000": {
+      "correct": 1,
+      "n": 30
+    },
+    "50000": {
+      "correct": 0,
+      "n": 30
+    }
+  },
+  {
+    "weights": "ema",
+    "class_name": "golf ball",
+    "20000": {
+      "correct": 26,
+      "n": 30
+    },
+    "50000": {
+      "correct": 24,
+      "n": 30
+    }
+  },
+  {
+    "weights": "ema",
+    "class_name": "parachute",
+    "20000": {
+      "correct": 13,
+      "n": 30
+    },
+    "50000": {
+      "correct": 21,
+      "n": 30
+    }
+  }
+]

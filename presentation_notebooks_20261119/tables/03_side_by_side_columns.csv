@@ -1,0 +1,21 @@
+﻿dataset,method,seed,column,title,condition,reached_of_5,source
+mnist,diffusion,0,0,Pixel,mnist_diffusion,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_diffusion_seed0_online_rep0.npz
+mnist,diffusion,0,1,AE 1×16×16 +KL,mnist_diffusion-lat1x16kl,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_diffusion-lat1x16kl_seed0_online_rep0.npz
+mnist,diffusion,0,2,AE 2×8×8,mnist_diffusion-lat2x8,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_diffusion-lat2x8_seed0_online_rep0.npz
+mnist,diffusion,0,3,AE 2×8×8 +KL,mnist_diffusion-lat2x8kl,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_diffusion-lat2x8kl_seed0_online_rep0.npz
+mnist,diffusion,0,4,AE 4×8×8 +KL,mnist_diffusion-lat4x8kl,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_diffusion-lat4x8kl_seed0_online_rep0.npz
+mnist,diffusion,0,5,UMAP 32,mnist_diffusion-umap32,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_diffusion-umap32_seed0_online_rep0.npz
+mnist,flow,0,0,Pixel,mnist_flow,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_flow_seed0_online_rep0.npz
+mnist,flow,0,1,AE 1×16×16 +KL,mnist_flow-lat1x16kl,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_flow-lat1x16kl_seed0_online_rep0.npz
+mnist,flow,0,2,AE 2×8×8,mnist_flow-lat2x8,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_flow-lat2x8_seed0_online_rep0.npz
+mnist,flow,0,3,AE 2×8×8 +KL,mnist_flow-lat2x8kl,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_flow-lat2x8kl_seed0_online_rep0.npz
+mnist,flow,0,4,AE 4×8×8 +KL,mnist_flow-lat4x8kl,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_flow-lat4x8kl_seed0_online_rep0.npz
+mnist,flow,0,5,UMAP 32,mnist_flow-umap32,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/mnist_flow-umap32_seed0_online_rep0.npz
+fashion,diffusion,0,0,Pixel,fashion_diffusion,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/fashion_diffusion_seed0_online_rep0.npz
+fashion,diffusion,0,1,AE 1×16×16 +KL,fashion_diffusion-lat1x16kl,4,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/fashion_diffusion-lat1x16kl_seed0_online_rep0.npz
+fashion,flow,1,0,Pixel,fashion_flow,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/fashion_flow_seed1_online_rep0.npz
+fashion,flow,1,1,AE 1×16×16 +KL,fashion_flow-lat1x16kl,4,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/fashion_flow-lat1x16kl_seed1_online_rep0.npz
+cifar,diffusion,0,0,Pixel,cifar_diffusion,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/cifar_diffusion_seed0_online_rep0.npz
+cifar,diffusion,0,1,AE 4×16×16 +KL,cifar_diffusion-lat4x16kl,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/cifar_diffusion-lat4x16kl_seed0_online_rep0.npz
+cifar,flow,0,0,Pixel,cifar_flow,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/cifar_flow_seed0_online_rep0.npz
+cifar,flow,0,1,AE 4×16×16 +KL,cifar_flow-lat4x16kl,5,/home/ldh3122/SCLAB_2026FW/Latent_Generalization/results/equal_budget_20261022/cifar_flow-lat4x16kl_seed0_online_rep0.npz

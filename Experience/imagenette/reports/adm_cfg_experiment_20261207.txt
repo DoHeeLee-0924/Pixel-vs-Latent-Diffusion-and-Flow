@@ -1,0 +1,50 @@
+CFG 대조 실험 — 2026-12-07
+
+질문: 형태를 유지하면서 요청 클래스의 특징을 더 잘 반영할 수 있는가?
+기존 sampling_steps_v1 결과에서 100→250→1000단계가 CNN 일치율을
+높이지 못했으므로, 생성 단계는 100으로 고정한다.
+
+출발점: run/resume_step_000020000.pt의 raw 모델, EMA, optimizer, RNG.
+같은 source를 두 독립 조건으로 복제한다. 50,000 step 결과는 수정하지 않는다.
+control: 클래스 숨김 확률 0.
+cfg: 클래스 숨김 확률 0.1.
+두 모델 모두 클래스 embedding 10개에 null embedding 한 행을 추가한다.
+새 행의 초기값은 기존 열 클래스 embedding 평균; control에서는 사용하지 않는다.
+기존 optimizer moment는 유지하고 새 행의 moment만 0으로 초기화한다.
+
+두 조건에서 동일:
+- Imagenette64 기존 original 1,000장
+- batch16 / microbatch2, lr2e-4, AdamW weight decay0, grad clip1
+- source checkpoint 이후 같은 batch index, timestep, training noise RNG
+- label masking만 별도 CPU RNG(seed77101)로 생성해 다른 난수 흐름을 건드리지 않음
+- 기존 EMA를 유지하며 전체 누적 step 기준으로 업데이트
+- 20,000→30,000, 조건당 10,000step 추가; 25k/30k에서 평가
+- 원본 공식 guided-diffusion 구현과 학습 손실 유지
+
+평가:
+- EMA, 100단계 DDPM, seed31001/31002/31003, 각 100장
+- control: scale1 / cfg: scale1,1.5,2,3
+- 정의: eps_uncond + scale*(eps_cond-eps_uncond)
+- scale1은 조건부 예측 그대로이며, 생성 시 추가 강조가 없는 기준
+- 가이던스는 노이즈 예측 3채널에만 적용, learned variance는 conditional 유지
+- 같은 seed/초기 잡음/샘플 순서. 학습 RNG와 평가 RNG 분리
+- 클래스별 CNN 일치율, 전체 이미지 grid, 최근접 학습 이미지 저장
+- pixel variance와 최근접 일치 수는 다양성/암기 진단 보조값일 뿐,
+  의미적 다양성이나 형태 품질 점수가 아니다. 형태는 이미지로 별도 비교.
+- 평가용 CNN을 학습 손실이나 guidance에 사용하지 않음
+
+해석:
+control scale1 vs cfg scale1: label dropout 추가 학습의 영향.
+cfg scale1 vs cfg scale1.5/2/3: 같은 모델에서 생성 guidance 강도의 영향.
+20k vs control30k: 추가 학습 영향.
+단일 학습 seed의 탐색 실험이며, 여러 sampling seed는 학습 반복을 대체하지 않는다.
+
+실행 및 보관:
+GPU0는 다른 작업이 있으므로 GPU1에서 cfg25k→control25k→cfg30k→control30k 순서.
+각 조건 100step마다 optimizer/RNG 포함 latest.pt 원자적 저장.
+25k/30k의 raw/EMA weights 별도 보관. 원본 source 체크포인트 유지.
+결과 경로: /data/ldh3122/imagenette_official_adm64_v1/cfg_v1
+실행기: Experience/imagenette/scripts/adm_cfg_experiment.py --launch
+일시정지: 결과 경로에 STOP 파일 생성. 재개 전에 STOP 제거 후 동일 명령.
+조건별 status.json과 training.jsonl에 step/추가 학습 시간 기록.
+CFG 강도별 생성은 1회당 최대 두 번 모델 호출하므로 기존 평가보다 오래 걸린다.

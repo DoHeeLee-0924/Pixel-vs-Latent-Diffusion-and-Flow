@@ -15,8 +15,8 @@ MANIFEST = ROOT / "manifests" / "split.json"
 
 class Images(Dataset):
     def __init__(self, split="train", size=256):
-        if size not in (32, 256):
-            raise ValueError("This experiment supports paired 32 and 256 pixel views")
+        if size not in (32, 64, 256):
+            raise ValueError("This experiment supports paired 32, 64 and 256 pixel views")
         self.rows = json.loads(MANIFEST.read_text())["splits"][split]
         self.size = size
 
@@ -28,7 +28,7 @@ class Images(Dataset):
         with Image.open(DATA / row["path"]) as im:
             im = TF.resize(im.convert("RGB"), 256, InterpolationMode.BICUBIC)
             im = TF.center_crop(im, [256, 256])
-            if self.size == 32:
-                im = TF.resize(im, [32, 32], InterpolationMode.BICUBIC)
+            if self.size != 256:
+                im = TF.resize(im, [self.size, self.size], InterpolationMode.BICUBIC)
             x = TF.to_tensor(im) * 2 - 1
         return x, row["label"]

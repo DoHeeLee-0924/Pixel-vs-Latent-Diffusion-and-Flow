@@ -1,0 +1,75 @@
+Imagenette 64×64 공식 diffusion 대조 실험 — 2026-12-01 시작
+
+목적
+기존 생성 이미지의 형태 왜곡이 검증된 대규모 모델·diffusion 구현에서도
+나타나는지 확인한다. 여러 설정을 함께 바꾸는 대조 실험이며 단일 원인
+검증이나 논문의 ImageNet 전체 학습 재현은 아니다.
+
+공식 코드
+https://github.com/openai/guided-diffusion
+commit: 22e0df8183507e13a7813f8d38d51b072ca1e67c
+원본 저장소는 수정하지 않았다. 공식 모델, diffusion 손실 및 sampling을
+불러오고, 기존 데이터·기록·평가 방식에 맞춘 실행기를 추가했다.
+
+고정 조건
+- 기존 original64 입력 텐서 그대로: 10클래스 × 100장 = 1,000장
+- batch 16, 20,000 optimizer updates = 320,000장 노출
+  (복원추출하므로 각 이미지당 평균 320회이며 실제 횟수는 다름)
+- 데이터 추출 generator seed 1042, 초기화 seed 42
+- AdamW lr 0.0002, warmup 1,000 step, weight_decay 0, gradient clip 1
+- 기존과 같은 초기 warmup 포함 EMA decay 최대 0.9999
+- 5,000/10,000/15,000/20,000 step 평가
+- raw와 EMA 각각 seed 31001/31002/31003, 각 100장
+- 기존 frozen CNN, 동일한 64→256 평가 전처리
+- 학습 1,000장에 대한 CNN 정확도 78.0% (검증 정확도가 아님)
+- 평가 RNG 분리. 순수 학습 시간과 평가 시간 별도 기록
+- 100 step마다 재개 가능한 checkpoint, 평가 시점별 raw/EMA 보관
+
+변경 조건 및 공식 설정에서의 조정
+- 기존 약 12.24M → 공식 ADM 295,144,134 파라미터
+- base192, channel multipliers (1,2,3,4), residual blocks3
+- attention32/16/8, head channels64, scale-shift norm, residual up/down
+- 공식 epsilon 예측 + learned-range variance, cosine 1,000 timestep
+- 공식 class conditional을 1,000→10클래스로 조정
+- class dropout 없음, classifier guidance 없음, 사전학습 가중치 없음
+- FP32; effective batch16을 microbatch2 × 8로 누적
+- 기존의 optimizer/EMA schedule을 유지하므로 공식 논문의 전체 recipe와 다름
+- 생성은 공식 respaced DDPM 100step. 기존 sampler와 내부 구현은 다름
+- 평가 seed 번호는 같지만 알고리즘과 호출 크기가 달라 동일 잡음 궤적을
+  보장하지 않는다. 같은 seed의 샘플을 동일한 내용의 그림으로 해석하지 않는다.
+
+비교 기준
+/data/ldh3122/imagenette_fourier_v1/pixel_runs/original/diffusion
+동일 step의 raw/EMA, 동일 3개 seed 평균과 편차를 비교한다.
+CNN 정확도 외에 전체 100장 grid에서 대상 형태·구조를 확인하고,
+최근접 학습 이미지도 함께 보아 암기 가능성을 점검한다.
+최근접 PSNR과 CNN 정확도만으로 일반화나 시각적 품질을 확정하지 않는다.
+이번 실험은 1,000장 진단이다. 개선되면 데이터 전체와 모델 크기/학습
+설정 분리 실험으로 확장하고, 이후 128/256 해상도를 검토한다.
+
+검증 및 실행
+GPU1(RTX A6000)에서 원본 attention 순전파/역전파 정상.
+전체 모델 effective batch16 학습 2step, EMA 및 100step 생성 검증 통과.
+원본 guided-diffusion 수정이나 attention 대체 없이 실행 가능했다.
+cuBLASLt backend 사용. smoke peak allocated memory 약 21.7 GiB.
+본 학습은 GPU1에서 백그라운드 실행. GPU0 기존 작업은 건드리지 않음.
+
+실행기: Experience/imagenette/scripts/official_adm64.py
+결과: /data/ldh3122/imagenette_official_adm64_v1/run
+현재 상태: 위 경로의 status.json / pipeline.log / training.jsonl
+최초 평가 전에는 생성 품질 개선 여부를 판단할 수 없다.
+
+재개: 같은 Python 환경에서 official_adm64.py --launch
+정상 일시정지: /data/ldh3122/imagenette_official_adm64_v1/STOP 파일 생성
+재개 전에 STOP 제거. 실행기는 latest.pt에서 optimizer와 RNG까지 복원한다.
+
+2026-12-04 추가 학습
+사용자 승인으로 20,000 step에서 총 50,000 step까지 연장.
+명령: official_adm64.py --launch --max-steps 50000
+모델·학습률·데이터·평가 seed·100단계 생성 설정은 동일하게 유지.
+원본 config.json의 20,000 step은 최초 계획 기록으로 보존하며,
+변경된 총 학습량은 run/extension_50000.json에 별도 기록한다.
+20,000 step의 optimizer/RNG 포함 전체 체크포인트는
+run/resume_step_000020000.pt에 보존. 이후 latest.pt는 원자적으로 교체된다.
+25,000/30,000/35,000/40,000/45,000/50,000 step마다 기존과 동일한 평가.
+train_seconds는 이전 20,000 step의 시간을 포함한 누적 순수 학습 시간이다.

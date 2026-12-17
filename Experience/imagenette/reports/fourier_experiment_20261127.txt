@@ -1,0 +1,53 @@
+Imagenette Fourier 보조 손실 비교 — 2026-11-27
+
+같은 원본 1,000장, 64x64, 확장 U-Net을 사용하는 탐색 실험이다.
+대상 crop/배경 제거는 적용하지 않는다. Pixel에서 우선 진행하며 latent 실험은 포함하지 않는다.
+
+먼저 기존 원본 실험의 20,000step EMA 체크포인트를 사용했다.
+학습 이미지 중 클래스별 10장, 총 100장에 고정 노이즈 seed41001을 사용하고
+노이즈 시간 .1,.3,.5,.7,.9에서 깨끗한 이미지 추정 오차를 측정했다.
+FFT 주파수 반경을 <.125, [.125,.25), >=.25 cycles/pixel로 나누었다.
+각 대역의 계수당 오차를 같은 대역의 원본 신호 에너지로 나눈 상대 오차를 기록했다.
+두 모델/다섯 시간 평균 상대 오차: 저주파0.09384, 중주파0.41429, 고주파0.58149.
+이 결과에 따라 고주파 대역의 가중치를 2, 나머지를 1로 정하고,
+전체 주파수 계수에 대한 평균 가중치가 1이 되도록 정규화했다.
+이 측정은 고주파가 형태 붕괴의 원인이라는 증거가 아니다.
+고주파 신호 자체가 작으며 노이즈에서 복원하기 어렵다는 영향도 있다.
+두 모델의 native time은 같은 SNR로 정렬한 시간이 아니다.
+
+비교 조건 (각 조건에 diffusion/flow, 총 6회 새 학습)
+original: 기존 velocity/v-prediction MSE만 사용.
+uniform: 기존 손실 + 0.25 * 깨끗한 이미지 추정의 균일 complex FFT MSE.
+spectral: 기존 손실 + 0.25 * 고주파 가중 complex FFT MSE.
+uniform FFT MSE는 Parseval 정리에 따라 clean-image pixel MSE와 같다.
+따라서 uniform 대조군은 단순 보조 손실/시간 가중 변화 효과를 분리하기 위해 포함했다.
+full fft2(norm=ortho)를 사용하며 복소수 차이의 절댓값 제곱을 계산한다.
+크기 스펙트럼만 맞추는 손실이 아니며 위상 정보도 포함된다.
+깨끗한 이미지 추정에는 clipping을 적용하지 않는다.
+Flow: x_hat = x_t + (1-t)*v_hat. Diffusion v-prediction: x_hat=sa*x_t-s1m*v_hat.
+
+학습/평가
+20,000step, batch16, 초기 seed42, lr2e-4, warmup1000, EMA.9999.
+같은 초기 모델과 학습 샘플 순서를 사용하며 평가가 학습 RNG에 영향을 주지 않게 분리한다.
+5,000step씩 조건/방법을 교대한다. 100step마다 재개용 체크포인트를 저장한다.
+매 5,000step마다 raw/EMA 각각 3 seeds x100장을 생성한다.
+NFE100, CFG1, Flow euler_sde churn.760, Diffusion DDPM eta1.
+CNN 정확도, 생성 이미지, 최근접 학습 이미지 PSNR, 학습/평가 시간을 보관한다.
+EMA의 주파수별 paired denoising 오차도 같은 100장/시간/노이즈로 추적한다.
+최근접 PSNR은 암기 유사도를 나타내며 일반화 지표가 아니다.
+형태 개선 판단에는 실제 생성 이미지 검토가 필요하다.
+단일 학습 seed의 탐색 실험이며, 학습 비용은 추가 FFT 연산도 포함해 측정한다.
+
+검증
+GPU에서 Parseval 오차 1.79e-7.
+uniform 보조 손실과 직접 clean-image MSE 구현의 총 손실 차이: 두 모델 모두 0.
+두 모델 모두 spectral 손실과 역전파 gradient가 유한함을 확인했다.
+
+실행 위치
+/data/ldh3122/imagenette_fourier_v1/
+  diagnosis.json: 사전 진단과 고정 가중치 선택 근거
+  validation.json: 수치 검증
+  pixel_runs/status.json: 현재 조건/모델/step/학습 시간
+  pixel_runs/pipeline.log: 전체 학습 로그
+  pixel_runs/{original,uniform,spectral}/{flow,diffusion}/: 체크포인트/평가
+  source/: 실행 코드 사본

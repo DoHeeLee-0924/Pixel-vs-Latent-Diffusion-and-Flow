@@ -1,0 +1,3 @@
+﻿condition,kind,train,generation
+cifar_flow-lat4x16kl,Pixel,120.40354131832098,0.4927821195011751
+cifar_flow-lat4x16kl,Latent,95.75109282605038,25.101971082773264

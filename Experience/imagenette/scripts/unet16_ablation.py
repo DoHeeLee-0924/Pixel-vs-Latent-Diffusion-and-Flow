@@ -13,10 +13,17 @@ import automatic as a
 RUN = a.ROOT / 'artifacts' / 'pixel_unet16_v1'
 
 def main():
+    global RUN
     parser = argparse.ArgumentParser()
     parser.add_argument('--launch', action='store_true')
     parser.add_argument('--smoke', action='store_true')
+    parser.add_argument('--variant', choices=['structure','schedule','multiscale'], default='structure')
+    parser.add_argument('--gpu', default='1')
     opts = parser.parse_args()
+    if opts.variant != 'structure':
+        from highres_objectives import install, PROTOCOLS
+        install(a, opts.variant)
+        RUN = a.ROOT / 'artifacts' / f'pixel_unet16_{opts.variant}_v1'
     RUN.mkdir(parents=True, exist_ok=True)
     if opts.launch:
         with (RUN/'launch.lock').open('w') as lock:
@@ -24,9 +31,9 @@ def main():
             with (RUN/'pipeline.lock').open('a') as worker:
                 fcntl.flock(worker, fcntl.LOCK_EX | fcntl.LOCK_NB)
             with (RUN/'pipeline.log').open('a') as log:
-                proc = subprocess.Popen([sys.executable, '-u', __file__], stdin=subprocess.DEVNULL,
+                proc = subprocess.Popen([sys.executable, '-u', __file__, '--variant', opts.variant, '--gpu', opts.gpu], stdin=subprocess.DEVNULL,
                     stdout=log, stderr=subprocess.STDOUT, start_new_session=True,
-                    env=dict(os.environ, CUDA_VISIBLE_DEVICES='1'), cwd=a.PROJECT)
+                    env=dict(os.environ, CUDA_VISIBLE_DEVICES=opts.gpu), cwd=a.PROJECT)
             (RUN/'pid').write_text(str(proc.pid))
             print(json.dumps({'pid':proc.pid,'run':str(RUN)}))
         return
@@ -65,6 +72,10 @@ def main():
                 stop_policy='110000 steps each; CNN target recorded, not a visual-quality stop',
                 precision='float32',fixed_evaluation_seeds=[31001,31002,31003,31004,31005])
             cp=RUN/'config.json'
+            if opts.variant != 'structure':
+                config.update(variant=opts.variant, physical_gpu=opts.gpu, objective=PROTOCOLS[opts.variant],
+                    comparison='same expanded U-Net; change schedule OR multiscale loss; fresh seed42 initialization',
+                    objective_source_sha256=hashlib.sha256((a.ROOT/'scripts/highres_objectives.py').read_bytes()).hexdigest())
             if cp.exists() and json.loads(cp.read_text()) != config:
                 raise RuntimeError('Frozen configuration differs')
             a.write_json(cp,config)

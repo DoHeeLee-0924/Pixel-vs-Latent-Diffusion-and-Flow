@@ -1,0 +1,57 @@
+﻿condition,kind,mean,std,count
+cifar_diffusion-lat4x16kl,Latent density,86.76,1.6994116628998446,5
+cifar_diffusion-lat4x16kl,Latent interior score,94.86666666666666,0.32659863237109577,5
+cifar_diffusion-lat4x16kl,Latent random,89.86666666666667,0.6633249580710813,5
+cifar_diffusion-lat4x16kl,Pixel,89.73333333333333,0.6271629240742225,5
+cifar_flow-lat4x16kl,Latent density,85.73333333333333,1.164283279771531,5
+cifar_flow-lat4x16kl,Latent interior score,94.81333333333333,0.6805226749426521,5
+cifar_flow-lat4x16kl,Latent random,89.84,0.5569759619788186,5
+cifar_flow-lat4x16kl,Pixel,89.68,0.4381780460041342,5
+fashion_diffusion-lat1x16kl,Latent density,95.68333333333334,0.8006941432976333,4
+fashion_diffusion-lat1x16kl,Latent interior score,97.71666666666665,0.7951240294584343,4
+fashion_diffusion-lat1x16kl,Latent random,91.71666666666667,0.3458751648060734,4
+fashion_diffusion-lat1x16kl,Pixel,91.66666666666666,0.4145501801372825,4
+fashion_flow-lat1x16kl,Latent density,95.41666666666666,0.5029542354558206,4
+fashion_flow-lat1x16kl,Latent interior score,97.15,0.3584947956644691,4
+fashion_flow-lat1x16kl,Latent random,91.66666666666667,0.5577733510227213,4
+fashion_flow-lat1x16kl,Pixel,91.1,0.24645636680909963,4
+mnist_diffusion-lat1x16kl,Latent density,99.38666666666667,0.22310934040908134,5
+mnist_diffusion-lat1x16kl,Latent interior score,99.96000000000001,0.036514837167009644,5
+mnist_diffusion-lat1x16kl,Latent random,95.64,0.5880287218986695,5
+mnist_diffusion-lat1x16kl,Pixel,96.0,0.3231786571611017,5
+mnist_diffusion-lat2x8,Latent density,99.17333333333333,0.1977652929892274,5
+mnist_diffusion-lat2x8,Latent interior score,99.93333333333334,0.047140452079101745,5
+mnist_diffusion-lat2x8,Latent random,96.49333333333331,0.28905977851571674,5
+mnist_diffusion-lat2x8,Pixel,96.0,0.32317865716110405,5
+mnist_diffusion-lat2x8kl,Latent density,99.25333333333333,0.19663841605003493,5
+mnist_diffusion-lat2x8kl,Latent interior score,99.86666666666666,0.06666666666666776,5
+mnist_diffusion-lat2x8kl,Latent random,97.01333333333334,0.38122609214655273,5
+mnist_diffusion-lat2x8kl,Pixel,96.0,0.3231786571611003,5
+mnist_diffusion-lat4x8kl,Latent density,99.0,0.06666666666666643,5
+mnist_diffusion-lat4x8kl,Latent interior score,99.97333333333333,0.036514837167007215,5
+mnist_diffusion-lat4x8kl,Latent random,95.78666666666666,0.4093355048802232,5
+mnist_diffusion-lat4x8kl,Pixel,96.0,0.3231786571611032,5
+mnist_diffusion-umap32,Latent density,100.0,0.0,5
+mnist_diffusion-umap32,Latent interior score,100.0,0.0,5
+mnist_diffusion-umap32,Latent random,94.75999999999999,0.6121002096606881,5
+mnist_diffusion-umap32,Pixel,96.0,0.32317865716110394,5
+mnist_flow-lat1x16kl,Latent density,99.46666666666667,0.11547005383791961,5
+mnist_flow-lat1x16kl,Latent interior score,99.94666666666667,0.05577733510227448,5
+mnist_flow-lat1x16kl,Latent random,95.83999999999999,0.45849996970797796,5
+mnist_flow-lat1x16kl,Pixel,96.14666666666666,0.2512192490855518,5
+mnist_flow-lat2x8,Latent density,99.22666666666666,0.2772884579078095,5
+mnist_flow-lat2x8,Latent interior score,100.0,0.0,5
+mnist_flow-lat2x8,Latent random,96.49333333333334,0.292878435153175,5
+mnist_flow-lat2x8,Pixel,96.14666666666666,0.2512192490855529,5
+mnist_flow-lat2x8kl,Latent density,99.18666666666665,0.17256238807392585,5
+mnist_flow-lat2x8kl,Latent interior score,99.86666666666666,0.06666666666666554,5
+mnist_flow-lat2x8kl,Latent random,96.90666666666667,0.34189017079889106,5
+mnist_flow-lat2x8kl,Pixel,96.14666666666666,0.25121924908555054,5
+mnist_flow-lat4x8kl,Latent density,99.25333333333333,0.2375803957494153,5
+mnist_flow-lat4x8kl,Latent interior score,100.0,0.0,5
+mnist_flow-lat4x8kl,Latent random,95.83999999999999,0.44870183121236934,5
+mnist_flow-lat4x8kl,Pixel,96.14666666666666,0.2512192490855524,5
+mnist_flow-umap32,Latent density,100.0,0.0,5
+mnist_flow-umap32,Latent interior score,100.0,0.0,5
+mnist_flow-umap32,Latent random,94.24000000000001,0.29287843515318146,5
+mnist_flow-umap32,Pixel,96.14666666666666,0.25121924908554877,5

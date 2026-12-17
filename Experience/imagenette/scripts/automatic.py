@@ -124,7 +124,8 @@ def generated_score(net, method, clf, args, n, seed, threshold, ae=None, cache=N
     per_total = torch.zeros(10, dtype=torch.long)
     examples = []
     start = time.perf_counter()
-    shape = (3, 256, 256) if ae is None else (4, 64, 64)
+    side = getattr(args, "image_size", 256)
+    shape = (3, side, side) if ae is None else (4, 64, 64)
     kwargs = dict(sampler="ddpm", eta=1.) if method.NAME == "diffusion" else dict(sampler="euler_sde", churn=.760)
     for offset in range(0, n, args.batch):
         size = min(args.batch, n-offset)
@@ -179,9 +180,9 @@ def train_chunk(kind, space, clf, reference, args, ae=None, cache=None):
     torch.manual_seed(args.seed)
     if device.type == "cuda":
         torch.cuda.manual_seed_all(args.seed)
-    side, ch = (256, 3) if space == "pixel" else (64, 4)
+    side, ch = (getattr(args, "image_size", 256), 3) if space == "pixel" else (64, 4)
     net = UNet(in_ch=ch, base=args.base, mult=getattr(args, "mult", (1, 2, 2, 2)), num_res=2,
-               attn_res=(16, 8), img_size=side).to(device)
+               attn_res=getattr(args, "attn_res", (16,8)), img_size=side).to(device)
     optimizer = torch.optim.AdamW(net.parameters(), lr=2e-4, weight_decay=0.)
     ema = EMA(net, .9999)
     batch_rng = torch.Generator().manual_seed(1000+args.seed)
@@ -201,12 +202,12 @@ def train_chunk(kind, space, clf, reference, args, ae=None, cache=None):
             torch.cuda.set_rng_state(ck["cuda_rng"].cpu(), device)
         del ck
     method = Diffusion(device=device, x0_clip=1. if ae is None else None) if kind == "diffusion" else FlowMatching(device=device, x1_clip=1. if ae is None else None)
-    dataset = Images("train") if cache is None else None
+    dataset = Images("train", size=side) if cache is None else None
 
     def checkpoint():
         save(ckpath, dict(model=net.state_dict(), optimizer=optimizer.state_dict(), ema=ema.state_dict(),
                          architecture=dict(base=args.base, mult=list(getattr(args, "mult", (1,2,2,2))),
-                                           num_res=2, attn_res=[16,8], img_size=side, in_ch=ch),
+                                           num_res=2, attn_res=list(getattr(args, "attn_res", (16,8))), img_size=side, in_ch=ch),
                          step=step, train_seconds=seconds, batch_rng=batch_rng.get_state(), cpu_rng=torch.get_rng_state(),
                          cuda_rng=torch.cuda.get_rng_state(device) if device.type == "cuda" else None))
 

@@ -1,0 +1,23 @@
+{
+  "method": "Decision-equivalent threshold reconstructed from saved confidence ranks and exact recorded unknown counts across all completed runs. This is not a claim to recover the exact original real-test 5th percentile. All saved samples have the same classifications for any threshold in (lower_exclusive, upper_inclusive].",
+  "original_rule": "dataset-specific real-test max-softmax 5th percentile; unknown if confidence<threshold",
+  "thresholds": {
+    "mnist": {
+      "lower_exclusive": 0.8901219367980957,
+      "upper_inclusive": 0.8901220560073853,
+      "equivalent_threshold": 0.8901219964027405
+    },
+    "fashion": {
+      "lower_exclusive": 0.6196523308753967,
+      "upper_inclusive": 0.6197541952133179,
+      "equivalent_threshold": 0.6197032630443573
+    },
+    "cifar": {
+      "lower_exclusive": 0.47875258326530457,
+      "upper_inclusive": 0.478755384683609,
+      "equivalent_threshold": 0.4787539839744568
+    }
+  },
+  "completed_runs": 294,
+  "verified_metric_groups": 996
+}

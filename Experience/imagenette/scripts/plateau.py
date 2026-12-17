@@ -87,9 +87,9 @@ def diagnose(api, name, checkpoint, clf, reference, args, ae=None, cache=None):
     for dest in pending:
         ck = api.load(dest/'ema.pt')
         space, kind = name.split('_', 1)
-        side,ch = (256,3) if space=='pixel' else (64,4)
+        side,ch = (getattr(args, 'image_size', 256),3) if space=='pixel' else (64,4)
         net = api.UNet(in_ch=ch,base=args.base,mult=getattr(args, 'mult', (1,2,2,2)),num_res=2,
-                       attn_res=(16,8),img_size=side).to(args.device).eval()
+                       attn_res=getattr(args, 'attn_res', (16,8)),img_size=side).to(args.device).eval()
         net.load_state_dict(ck['ema'])
         method = (api.Diffusion(device=args.device,x0_clip=1. if ae is None else None) if kind=='diffusion'
                   else api.FlowMatching(device=args.device,x1_clip=1. if ae is None else None))
