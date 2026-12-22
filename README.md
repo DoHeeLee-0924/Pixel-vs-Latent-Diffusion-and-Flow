@@ -59,4 +59,4 @@ CNN이 요청한 클래스를 맞히더라도 이미지의 세부 묘사가 자�
 
 ---
 
-[전체 결과 보고서](presentation_report_20261119/발표결과_및_슬라이드수정_보고서.md) · [46개 조건 요약](presentation_report_20261119/TTA_46조건_요약.csv) · [발표 자료 PDF](presentation_revision/잠재공간_생성모델_발표_수정본.pdf)
+[전체 결과 보고서](presentation_report_20261119/발표결과_및_슬라이드수정_보고서.md) · [46개 조건 요약](presentation_report_20261119/TTA_46조건_요약.csv) · [발표 자료 PDF](presentation_revision/KKUSUM-Presentation.pdf)
